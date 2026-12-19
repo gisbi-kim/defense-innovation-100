@@ -1,0 +1,426 @@
+[
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 181,
+    "employeeYear": "2025",
+    "id": "c1-01",
+    "revenueKrw": 197.8,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중견기업",
+    "employeeCount": 344,
+    "employeeYear": "2026",
+    "id": "c1-02",
+    "revenueKrw": 1029,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중견기업",
+    "employeeCount": 147,
+    "employeeYear": "2025",
+    "id": "c1-03",
+    "revenueKrw": 596.3,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 40,
+    "employeeYear": "2025",
+    "id": "c1-04",
+    "revenueKrw": 58.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 56,
+    "employeeYear": "2026",
+    "id": "c1-05",
+    "revenueKrw": 18,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 4,
+    "employeeYear": "2026",
+    "id": "c1-06",
+    "revenueKrw": 14,
+    "revenueYear": "2024"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 156,
+    "employeeYear": "2025",
+    "id": "c1-07",
+    "revenueKrw": 407.1,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중견기업",
+    "employeeCount": 334,
+    "employeeYear": "2025",
+    "id": "c1-08",
+    "revenueKrw": 1858,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 127,
+    "employeeYear": "2025",
+    "id": "c1-09",
+    "revenueKrw": 60.9,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중견기업",
+    "employeeCount": 250,
+    "employeeYear": "2025",
+    "id": "c1-10",
+    "revenueKrw": 1394.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 299,
+    "employeeYear": "2025",
+    "id": "c1-11",
+    "revenueKrw": 974.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 247,
+    "employeeYear": "2025",
+    "id": "c1-12",
+    "revenueKrw": 829.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 16,
+    "employeeYear": "2025",
+    "id": "c1-13",
+    "revenueKrw": 26.1,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 79,
+    "employeeYear": "2025",
+    "id": "c1-14",
+    "revenueKrw": 133.7,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 26,
+    "employeeYear": "2025",
+    "id": "c1-15",
+    "revenueKrw": 83.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 44,
+    "employeeYear": "2025",
+    "id": "c1-16",
+    "revenueKrw": 62.3,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 83,
+    "employeeYear": "2025",
+    "id": "c1-17",
+    "revenueKrw": 359.1,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 35,
+    "employeeYear": "2026",
+    "id": "c1-18",
+    "revenueKrw": 146.2,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 36,
+    "employeeYear": "2025",
+    "id": "c2-01",
+    "revenueKrw": 52.8,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 79,
+    "employeeYear": "2025",
+    "id": "c2-02",
+    "revenueKrw": 105.7,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 201,
+    "employeeYear": "2025",
+    "id": "c2-03",
+    "revenueKrw": 339.8,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 87,
+    "employeeYear": "2026",
+    "id": "c2-04",
+    "revenueKrw": 92.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 419,
+    "employeeYear": "2026",
+    "id": "c2-05",
+    "revenueKrw": 276.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 76,
+    "employeeYear": "2026",
+    "id": "c2-06",
+    "revenueKrw": 126.9,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 16,
+    "employeeYear": "2026",
+    "id": "c2-07",
+    "revenueKrw": 12.1,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 247,
+    "employeeYear": "2026",
+    "id": "c2-08",
+    "revenueKrw": 579.9,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 37,
+    "employeeYear": "2026",
+    "id": "c2-09",
+    "revenueKrw": 19.9,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 31,
+    "employeeYear": "2026",
+    "id": "c2-10",
+    "revenueKrw": 41.3,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 17,
+    "employeeYear": "2026",
+    "id": "c2-11",
+    "revenueKrw": 17.3,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 91,
+    "employeeYear": "2026",
+    "id": "c2-12",
+    "revenueKrw": 66.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 222,
+    "employeeYear": "2026",
+    "id": "c2-13",
+    "revenueKrw": 102.9,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 9,
+    "employeeYear": "2026",
+    "id": "c2-14",
+    "revenueKrw": 29.4,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 34,
+    "employeeYear": "2026",
+    "id": "c2-15",
+    "revenueKrw": 24.2,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 9,
+    "employeeYear": "",
+    "id": "c2-16",
+    "revenueKrw": -1,
+    "revenueYear": ""
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 162,
+    "employeeYear": "2026",
+    "id": "c2-17",
+    "revenueKrw": 237.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 112,
+    "employeeYear": "2026",
+    "id": "c3-01",
+    "revenueKrw": 253.4,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 18,
+    "employeeYear": "2026",
+    "id": "c3-02",
+    "revenueKrw": 16.4,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 158,
+    "employeeYear": "2026",
+    "id": "c3-03",
+    "revenueKrw": 425,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 8,
+    "employeeYear": "2026",
+    "id": "c3-04",
+    "revenueKrw": -1,
+    "revenueYear": ""
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 95,
+    "employeeYear": "2026",
+    "id": "c3-05",
+    "revenueKrw": 102.1,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 35,
+    "employeeYear": "2026",
+    "id": "c3-06",
+    "revenueKrw": 6.8,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 65,
+    "employeeYear": "2026",
+    "id": "c3-07",
+    "revenueKrw": 26.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 29,
+    "employeeYear": "2026",
+    "id": "c3-08",
+    "revenueKrw": 24.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 186,
+    "employeeYear": "2026",
+    "id": "c3-09",
+    "revenueKrw": 112.2,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 244,
+    "employeeYear": "2026",
+    "id": "c3-10",
+    "revenueKrw": 57.4,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 82,
+    "employeeYear": "2026",
+    "id": "c3-11",
+    "revenueKrw": 110.2,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 45,
+    "employeeYear": "2026",
+    "id": "c3-12",
+    "revenueKrw": 36.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 52,
+    "employeeYear": "2026",
+    "id": "c3-13",
+    "revenueKrw": 24.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 31,
+    "employeeYear": "2026",
+    "id": "c3-14",
+    "revenueKrw": 63.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 77,
+    "employeeYear": "2026",
+    "id": "c3-15",
+    "revenueKrw": 117.6,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 40,
+    "employeeYear": "2026",
+    "id": "c3-16",
+    "revenueKrw": 92.4,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "스타트업·벤처",
+    "employeeCount": 57,
+    "employeeYear": "2026",
+    "id": "c3-17",
+    "revenueKrw": 37.5,
+    "revenueYear": "2025"
+  },
+  {
+    "companyScale": "중소기업",
+    "employeeCount": 193,
+    "employeeYear": "2026",
+    "id": "c3-18",
+    "revenueKrw": 820.8,
+    "revenueYear": "2025"
+  }
+]

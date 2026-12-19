@@ -1,0 +1,6359 @@
+[
+  {
+    "id": "c1-01",
+    "cohort": 1,
+    "year": 2022,
+    "name": "ANH스트럭쳐",
+    "englishName": "ANH Structure",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경남",
+    "cityDetail": "경남 진주시",
+    "proposedTech": "",
+    "summary": "탄소섬유 복합재 기반의 항공우주·방산 구조물 설계·해석 및 제작 전문기업으로, 우주 발사체용 복합재 추진제 탱크와 저피탐(스텔스) 무인기 기체·부품을 개발·공급하고 있습니다.",
+    "keyProducts": [
+      "복합재 추진제 탱크",
+      "저피탐 무인기 복합재 기체",
+      "항공기 복합재 구조물",
+      "특수임무기 레이돔·연료통"
+    ],
+    "tags": [
+      "첨단소재·복합재",
+      "우주추진·발사체",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "https://www.anhstructure.com/",
+    "articles": [
+      {
+        "title": "에이엔에이치스트럭쳐 '방산혁신기업 100' 선정",
+        "outlet": "국제신문",
+        "date": "2022-12-22",
+        "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20221222.99099007304"
+      },
+      {
+        "title": "ANH스트럭쳐, IPO 철회…수요예측 후 상장 계획 접어",
+        "outlet": "매일경제",
+        "date": "2026-11-26",
+        "url": "https://stock.mk.co.kr/news/view/1206828"
+      }
+    ],
+    "foundedYear": 2013,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 11월 코스닥 IPO 수요예측 후 시장 여건 등으로 상장 철회, 정상 영업중",
+    "totalFundingKrw": 201,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 약 201억 원 (Pre-IPO 포함, 2026년 코스닥 IPO 철회)",
+    "valuationSummary": "2026년 IPO 희망공모가 기준 예상 시총 약 1,157억~1,405억 원 (상장 철회)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 181,
+    "employeeYear": "2025",
+    "revenueKrw": 197.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-02",
+    "cohort": 1,
+    "year": 2022,
+    "name": "단암시스템즈",
+    "englishName": "Danam Systems",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "우주",
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안양시",
+    "proposedTech": "",
+    "summary": "유도무기 및 우주 발사체용 원격계측장비(텔레메트리), 위성항법수신기, 항재밍(전파방해 차단) 장치를 국산화·공급하는 항공전자·방산 통신·항법 전문기업입니다.",
+    "keyProducts": [
+      "발사체 원격계측장비(텔레메트리)",
+      "천무 항재밍 장치",
+      "위성항법수신기",
+      "장비 상태감시시스템(HUMS)"
+    ],
+    "tags": [
+      "우주추진·발사체",
+      "항법·자이로",
+      "전술통신·5G/FANET",
+      "전자전·재밍"
+    ],
+    "website": "https://www.danam.co.kr/sub/com/com02.asp?scrID=0000000204&pageNum=1&subNum=2&ssubNum=1",
+    "articles": [
+      {
+        "title": "우주·로봇·AI 등 '방산혁신기업100 프로젝트' 1기 업체 18곳 선정",
+        "outlet": "뉴스1",
+        "date": "2022-12-20",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/4899944"
+      },
+      {
+        "title": "\"미사일 부품\" 강자 단암시스템즈 \"英·佛 방산기업 납품 추진\"",
+        "outlet": "한국경제",
+        "date": "2026-03-03",
+        "url": "https://www.hankyung.com/article/2026030238291"
+      }
+    ],
+    "foundedYear": 2001,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 344,
+    "employeeYear": "2026",
+    "revenueKrw": 1029,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c1-03",
+    "cohort": 1,
+    "year": 2022,
+    "name": "제노코",
+    "englishName": "Genohco",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "우주",
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "361390",
+    "region": "경기",
+    "cityDetail": "경기 군포시",
+    "proposedTech": "",
+    "summary": "위성 탑재체(X밴드 송신기 등)와 위성지상국, 군 전술정보통신체계(TICN) 비접촉식 광전케이블 및 KF-21 항공전자 장비를 개발·공급하는 KAI 계열 우주·방산 통신 전문기업입니다.",
+    "keyProducts": [
+      "위성 탑재체(X밴드 송신기)",
+      "위성지상국 시스템",
+      "TICN 비접촉식 광전케이블",
+      "항공전자 장비·EGSE"
+    ],
+    "tags": [
+      "초소형위성",
+      "저궤도위성",
+      "위성통신·안테나",
+      "전술통신·5G/FANET",
+      "상장사"
+    ],
+    "website": "https://www.genohco.com/m/kr/invest/stock.php",
+    "articles": [
+      {
+        "title": "KAI, 항공우주 통신 기업 '제노코' 인수",
+        "outlet": "지디넷코리아",
+        "date": "2024-11-07",
+        "url": "https://zdnet.co.kr/view/?no=20241107155147"
+      },
+      {
+        "title": "[우주항공 룩업] 제노코, 위성·방산 수주 확대…한화·KAI 협업 주목",
+        "outlet": "블로터",
+        "date": "2026-03-15",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=656620"
+      }
+    ],
+    "foundedYear": 2004,
+    "operatingStatus": "피인수/자회사",
+    "operatingNote": "한국항공우주산업(KAI)이 2025년 7월 경영권 인수 완료(지분 50.22%, 자회사 편입), 코스닥 상장 유지",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2021, 공모 약 176억 / 2025 KAI 제3자배정 유증 약 190억)",
+    "valuationSummary": "시총 약 1,000억~1,300억 원대 (2026년 12월 보도 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 147,
+    "employeeYear": "2025",
+    "revenueKrw": 596.3,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c1-04",
+    "cohort": 1,
+    "year": 2022,
+    "name": "솔빛시스템",
+    "englishName": "SOLVIT System",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 송파구",
+    "proposedTech": "",
+    "summary": "군 통신 모델링·시뮬레이션(M&S)과 전파분석 디지털 트윈 기술에 AI를 결합해 대드론(C-UAS) 배치 최적화 도구, 온디바이스 엣지 AI 감시정찰 장비, 지능형 수색지원 시스템을 개발하는 국방 AI 전문기업입니다.",
+    "keyProducts": [
+      "대드론체계 계획 최적화(SOLVIT-Planner)",
+      "온디바이스 엣지 AI 감시정찰 임무장비",
+      "전파분석·군 통신 M&S",
+      "지능형 수색지원 시스템(SOLVIT-iSAR)"
+    ],
+    "tags": [
+      "합성데이터·M&S",
+      "XR·디지털트윈",
+      "안티드론",
+      "AI반도체·NPU"
+    ],
+    "website": "https://www.solvitsystem.co.kr/CompanyProfile",
+    "articles": [
+      {
+        "title": "솔빛시스템, 국산 엣지 AI 반도체 탑재한 감시정찰임무장비 개발",
+        "outlet": "산업일보",
+        "date": "2025-07-10",
+        "url": "https://kidd.co.kr/news/242399"
+      },
+      {
+        "title": "[KDS 2025] 솔빛시스템 김영구 대표, “디지털트윈과 AI로 대드론체계 정량화… 전장 통신부터 방어까지 '측정 가능한 안보'로”",
+        "outlet": "에이빙(AVING)",
+        "date": "2025-11-08",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1805877"
+      }
+    ],
+    "foundedYear": 2007,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 40,
+    "employeeYear": "2025",
+    "revenueKrw": 58.6,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-05",
+    "cohort": 1,
+    "year": 2022,
+    "name": "에스아이에이",
+    "englishName": "SI Analytics",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "쎄트렉아이 자회사로서 고해상도 EO(광학) 및 SAR(합성개구레이다) 인공위성 영상을 AI로 자동 판독·분석해 군사 정찰·안보 의사결정을 지원하는 국방·우주 AI 전문기업입니다.",
+    "keyProducts": [
+      "국방·안보 위성영상 AI 플랫폼(OVISION Int.)",
+      "위성영상 초해상도 솔루션(SuperX)",
+      "EO·SAR 표적 자동탐지 및 변화분석 AI"
+    ],
+    "tags": [
+      "위성영상·GEOINT",
+      "컴퓨터비전·AI감시",
+      "초소형위성",
+      "대전클러스터"
+    ],
+    "website": "https://si-analytics.ai/",
+    "articles": [
+      {
+        "title": "더 정확히 더 선명히···SIA, 방산 새로운 눈이 되다",
+        "outlet": "헬로디디",
+        "date": "2022-10-14",
+        "url": "https://www.hellodd.com/news/articleView.html?idxno=98717"
+      },
+      {
+        "title": "방사청, 올해 방산혁신기업 19개사 선정서 수여...총 100개사 발굴",
+        "outlet": "SPN 서울평양뉴스",
+        "date": "2026-12-18",
+        "url": "https://www.spnews.co.kr/news/articleView.html?idxno=113653"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "피인수/자회사",
+    "operatingNote": "쎄트렉아이 자회사(2018년 분사), 모회사 피인수(2021)로 한화에어로스페이스 손자회사 편입",
+    "totalFundingKrw": 227,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 약 227억 원 (Series A 20억·B 100억·Pre-IPO 107억)",
+    "valuationSummary": "비공개 (2021년 Series B 당시 직전 대비 2배 평가 보도)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 56,
+    "employeeYear": "2026",
+    "revenueKrw": 18,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c1-06",
+    "cohort": 1,
+    "year": 2022,
+    "name": "아이브스",
+    "englishName": "IVES",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 광진구",
+    "proposedTech": "",
+    "summary": "딥러닝 기반 지능형 영상·음원 복합 분석 기술을 바탕으로 군 부대용 음원 활용 AI 경계시스템, 저격 위치 및 총성 탐지 솔루션을 개발·공급하는 국방 AI 감시·경계 전문기업입니다.",
+    "keyProducts": [
+      "음원 활용 AI 경계시스템",
+      "지능형 CCTV 영상분석 솔루션",
+      "총성·이상음원 위치탐지 시스템"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "음향·지뢰탐지",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.ivstech.co.kr/",
+    "articles": [
+      {
+        "title": "아이브스, 국방 신산업분야 이끌어 갈 방산혁신기업100에 선정",
+        "outlet": "보안뉴스",
+        "date": "2023-01-17",
+        "url": "http://www.boannews.com/news/articleView.html?idxno=112790"
+      },
+      {
+        "title": "아이브스, 방사청 신속시범획득사업 수주",
+        "outlet": "보안뉴스",
+        "date": "2021-06-17",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=98382"
+      }
+    ],
+    "foundedYear": 2010,
+    "operatingStatus": "영업중",
+    "operatingNote": "설립 당시 사명 아이브스테크놀러지(현 아이브스)",
+    "totalFundingKrw": 146,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 146억 원 확인 (2021 Series B 76억 등)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 4,
+    "employeeYear": "2026",
+    "revenueKrw": 14,
+    "revenueYear": "2024",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-07",
+    "cohort": 1,
+    "year": 2022,
+    "name": "웨이비스",
+    "englishName": "WAVICE",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "전자전·사이버",
+      "공중·드론",
+      "우주"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "289930",
+    "region": "경기",
+    "cityDetail": "경기 화성시",
+    "proposedTech": "",
+    "summary": "국내 유일의 질화갈륨(GaN) RF 반도체 칩 양산 팹(Fab)을 보유한 IDM 기업으로, L-SAM 다기능레이더·방공무기체계·안티드론·전자전용 고출력 GaN 반도체 칩과 송수신 모듈을 개발·양산하고 있습니다.",
+    "keyProducts": [
+      "GaN RF HEMT·MMIC 칩",
+      "L-SAM MFR 고출력 증폭보드",
+      "X-대역 송수신 모듈(FEM)",
+      "고출력 RF 증폭기(HPA)"
+    ],
+    "tags": [
+      "GaN·전력반도체",
+      "레이더·RF",
+      "전자전·재밍",
+      "상장사"
+    ],
+    "website": "https://www.wavice.com/",
+    "articles": [
+      {
+        "title": "웨이비스, 64억원 규모 방산혁신기업 100 '차세대 방공무기체계 레이더용 X-대역 FEM 연구개발 과제' 수주",
+        "outlet": "뉴스와이어",
+        "date": "2024-11-05",
+        "url": "https://www.newswire.co.kr/newsRead.php?no=1000077"
+      },
+      {
+        "title": "웨이비스, 한화시스템과 265억 계약...L-SAM 핵심 부품 공급",
+        "outlet": "헬로티",
+        "date": "2025-04-28",
+        "url": "https://www.hellot.net/news/article.html?no=100774"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "2017년 기가레인에서 분사, 2024년 10월 코스닥 기술특례상장",
+    "totalFundingKrw": 840,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2024, 공모 약 224억 / 상장 전 누적 약 840억)",
+    "valuationSummary": "시총 약 840억~860억 원대 (2026년 12월 보도 기준, 공모가 시총 약 1,863억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 156,
+    "employeeYear": "2025",
+    "revenueKrw": 407.1,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c1-08",
+    "cohort": 1,
+    "year": 2022,
+    "name": "RFHIC",
+    "englishName": "RFHIC",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "전자전·사이버",
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "218410",
+    "region": "경기",
+    "cityDetail": "경기 과천시",
+    "proposedTech": "",
+    "summary": "질화갈륨(GaN) 기반 고출력 전력증폭기(PA) 및 레이더용 반도체 송수신 모듈(SSPA)을 개발·제조해 LIG넥스원·사브(SAAB)·레이시온 등 국내외 방산 체계기업에 공급하는 국방 RF 반도체 전문기업입니다.",
+    "keyProducts": [
+      "방산 레이더용 GaN 전력증폭기(HPA)",
+      "반도체형 송수신모듈(SSPA)",
+      "GaN RF 트랜지스터"
+    ],
+    "tags": [
+      "GaN·전력반도체",
+      "레이더·RF",
+      "전자전·재밍",
+      "상장사"
+    ],
+    "website": "https://rfhic.com/company/about-rfhic/",
+    "articles": [
+      {
+        "title": "RFHIC, LIG넥스원과 476억원 규모 방산 계약 체결",
+        "outlet": "지디넷코리아",
+        "date": "2025-06-18",
+        "url": "https://zdnet.co.kr/view/?no=20250618084326"
+      },
+      {
+        "title": "RFHIC 방산 수주 잔고 1480억…올 사상 최대 매출 도전장",
+        "outlet": "한국경제",
+        "date": "2025-09-14",
+        "url": "https://www.hankyung.com/article/2025091426991"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "2017년 9월 엔에이치스팩8호와 스팩합병으로 코스닥 상장",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2017 스팩합병 / 상장 전 누적 VC액 비공개)",
+    "valuationSummary": "시총 약 2조 1,000억~2조 1,500억 원대 (2026년 12월 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 334,
+    "employeeYear": "2025",
+    "revenueKrw": 1858,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c1-09",
+    "cohort": 1,
+    "year": 2022,
+    "name": "에스오에스랩",
+    "englishName": "SOS LAB",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "지상·기동",
+      "지휘통제·정보(ISR)",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "464080",
+    "region": "광주",
+    "cityDetail": "광주 북구",
+    "proposedTech": "",
+    "summary": "자율주행 및 국방 무인체계용 3D 고정형 라이다(LiDAR)와 멀티모달 센서 공간지능 플랫폼을 개발해 4족 보행 로봇 및 군·주요 보안시설 무인 경계·순찰 체계를 구축하는 기업입니다.",
+    "keyProducts": [
+      "3D 고정형 라이다(ML-X)",
+      "고해상도 2D/3D 라이다(GL)",
+      "라이다 기반 무인 경계·순찰 공간지능 플랫폼"
+    ],
+    "tags": [
+      "LiDAR·광학",
+      "사족보행",
+      "자율비행·주행",
+      "무인차량·UGV",
+      "상장사"
+    ],
+    "website": "https://soslab.co/investors/disclosure.php",
+    "articles": [
+      {
+        "title": "우주·로봇·AI 등 '방산혁신기업100 프로젝트' 1기 업체 18곳 선정",
+        "outlet": "뉴스1",
+        "date": "2022-12-20",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/4899944"
+      },
+      {
+        "title": "에스오에스랩, 美 4족 보행 로봇에 라이다 연동…무인 순찰시장 공략",
+        "outlet": "한국경제",
+        "date": "2026-12-03",
+        "url": "https://www.hankyung.com/article/202612037752i"
+      }
+    ],
+    "foundedYear": 2016,
+    "operatingStatus": "영업중",
+    "operatingNote": "2024년 6월 코스닥 기술특례상장",
+    "totalFundingKrw": 538,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2024, 공모 230억 / 상장 전 누적 약 538억)",
+    "valuationSummary": "시총 약 1,700억~1,730억 원대 (2026년 12월 보도 기준, 공모가 시총 약 2,009억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 127,
+    "employeeYear": "2025",
+    "revenueKrw": 60.9,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c1-10",
+    "cohort": 1,
+    "year": 2022,
+    "name": "대한광통신",
+    "englishName": "Taihan Fiberoptics Co., Ltd.",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "010170",
+    "region": "경기",
+    "cityDetail": "경기 안산시",
+    "proposedTech": "",
+    "summary": "VAD 공법 기반 이득매질 특수광섬유와 고출력 광섬유 레이저 발진 기술을 보유한 광통신·광소자 기업입니다. 드론 물리적 타격 및 안티드론 레이저 대공무기체계의 핵심 광섬유·모듈 국산화를 추진하고 있습니다.",
+    "keyProducts": [
+      "고출력 광섬유 레이저 발진기",
+      "VAD 공법 이득매질 광섬유",
+      "안티드론 레이저 무기용 광모듈"
+    ],
+    "tags": [
+      "광통신·레이저",
+      "안티드론",
+      "첨단소재·복합재",
+      "상장사"
+    ],
+    "website": "https://www.taihanfiber.com/main/main.html",
+    "articles": [
+      {
+        "title": "[ANDA 포커스] 대한광통신, 레이저용 특수광섬유 상용화…“4분기 납품 진행”",
+        "outlet": "뉴스핌",
+        "date": "2026-12-10",
+        "url": "https://www.newspim.com/news/view/20251024000225"
+      },
+      {
+        "title": "드론 잡는 '빛' 밝힌다···대한광통신, 레이저 대공무기체계 광섬유 국산화 추진",
+        "outlet": "서울파이낸스",
+        "date": "2025-10-21",
+        "url": "https://www.seoulfn.com/news/articleView.html?idxno=609540"
+      }
+    ],
+    "foundedYear": 1974,
+    "operatingStatus": "영업중",
+    "operatingNote": "구 대한전선 계열 분리(2017년 티에프오인더스트리 경영권 복귀), 자회사 티에프오네트웍스 흡수합병",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (1994년 11월 상장, 외부 VC 누적 투자액 미확인)",
+    "valuationSummary": "시총 약 2조 3,000억 원대 (KOSDAQ 기준 변동)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 250,
+    "employeeYear": "2025",
+    "revenueKrw": 1394.5,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c1-11",
+    "cohort": 1,
+    "year": 2022,
+    "name": "영풍전자",
+    "englishName": "YOUNG POONG ELECTRONICS CO., LTD.",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경남",
+    "cityDetail": "경남 창원시",
+    "proposedTech": "",
+    "summary": "정밀 제어 및 전력·항공전자 분야의 방산 전문기업으로 국방 드론용 비행제어시스템(FCC), 비행제어 SW, 초정밀 구동전력제어장치를 국산화하고 있습니다. 자폭형 드론 GANNET과 수리온·KF-21 등 유·무인 항공기 핵심 항전 장비를 공급합니다.",
+    "keyProducts": [
+      "국방 드론용 비행제어시스템(FCC)",
+      "구동전력제어장치",
+      "자폭형 드론 가넷(GANNET)",
+      "항공전자·항법장치"
+    ],
+    "tags": [
+      "자율비행·주행",
+      "유무인복합(MUM-T)",
+      "정밀모터·구동기",
+      "항법·자이로"
+    ],
+    "website": "http://ypelec.co.kr/",
+    "articles": [
+      {
+        "title": "창원시·영풍전자, 국방 드론 제어 기술로 해외시장 개척 협력",
+        "outlet": "천지일보",
+        "date": "2026-10-21",
+        "url": "https://www.newscj.com/news/articleView.html?idxno=3442141"
+      },
+      {
+        "title": "경남 방산기업 영풍전자, 창원 제2사업장 준공",
+        "outlet": "한국경제",
+        "date": "2025-03-05",
+        "url": "https://www.hankyung.com/article/202503054235h"
+      }
+    ],
+    "foundedYear": 1990,
+    "operatingStatus": "피인수/자회사",
+    "operatingNote": "1990년 유원전자로 설립, 1995년 영풍그룹 인수((주)영풍 100% 자회사), 2000년 영풍전자로 사명 변경",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / (주)영풍 100% 자회사",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 299,
+    "employeeYear": "2025",
+    "revenueKrw": 974.6,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-12",
+    "cohort": 1,
+    "year": 2022,
+    "name": "빅텍",
+    "englishName": "VICTEK Co., Ltd.",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버",
+      "해양·수중"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "065450",
+    "region": "인천",
+    "cityDetail": "인천 연수구",
+    "proposedTech": "",
+    "summary": "전자전시스템(EW), 군용 전원장치, 신호처리 및 LiDAR 센서 분야의 방산 전문기업입니다. 안티드론 및 해상 무인체계용 km급 정밀 탐색 라이다와 3D 라이다 기반 드론 탐지 통합 관제시스템 개발을 수행하고 있습니다.",
+    "keyProducts": [
+      "안티드론용 정밀 탐색 LiDAR",
+      "전자전시스템(EW)",
+      "군용 전원장치·고출력증폭기"
+    ],
+    "tags": [
+      "안티드론",
+      "LiDAR·광학",
+      "전자전·재밍",
+      "상장사"
+    ],
+    "website": "https://www.victek.co.kr/",
+    "articles": [
+      {
+        "title": "빅텍, '안티드론 핵심' km급 정밀 탐색 라이다 개발한다…“국내 방산 기술 고도화”",
+        "outlet": "프라임경제",
+        "date": "2024-12-04",
+        "url": "https://www.newsprime.co.kr/news/article/?no=665605"
+      },
+      {
+        "title": "빅텍, 라이다 통합 관제시스템 국산화 정부 과제 선정...\"드론 탐지 성능 대폭 향상\"",
+        "outlet": "뉴스핌",
+        "date": "2023-04-19",
+        "url": "https://www.newspim.com/news/view/20230419000373"
+      }
+    ],
+    "foundedYear": 1996,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2003년 2월 상장, 외부 VC 누적 투자액 미확인)",
+    "valuationSummary": "시총 약 820억~830억 원대 (KOSDAQ 기준 변동)",
+    "projectGrantAmountKrw": 57,
+    "projectGrantSummary": "전용 R&D 과제 총 57억 원 협약 (해상 무인체계용 정밀 탐색 라이다, 3년간)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 247,
+    "employeeYear": "2025",
+    "revenueKrw": 829.6,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-13",
+    "cohort": 1,
+    "year": 2022,
+    "name": "네스앤텍",
+    "englishName": "NES&TEC Co., Ltd.",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "독자 비행제어, 지상제어(GCS), 영상안정화 및 AI 기술을 융합한 무인항공기 시스템 전문기업입니다. 군 감시정찰용 소형 드론, 수직이착륙 무인기 및 모듈화 공격용 드론 등을 자체 개발해 군에 공급하고 있습니다.",
+    "keyProducts": [
+      "소형 감시정찰·공격용 드론(TW-200)",
+      "수직이착륙 무인항공기 체계",
+      "자율비행·지상제어 시스템(GCS)"
+    ],
+    "tags": [
+      "군집드론",
+      "자율비행·주행",
+      "유무인복합(MUM-T)",
+      "대전클러스터"
+    ],
+    "website": "http://www.nesnt.com/",
+    "articles": [
+      {
+        "title": "네스앤텍, DSK 2026서 공격용 드론 'TW-200' 소개 나서… \"모듈화 기술로 임무장치 다변화!\"",
+        "outlet": "에이빙뉴스",
+        "date": "2026-02-25",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1809015"
+      },
+      {
+        "title": "[방산혁신기업 (5)] 네스앤텍, 국산 드론의 경쟁력 선도하는 무인기 시스템 전문기업",
+        "outlet": "뉴스투데이",
+        "date": "2023-07-24",
+        "url": "https://www.news2day.co.kr/article/20230723500012"
+      }
+    ],
+    "foundedYear": 2010,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "Series A 투자 유치 (금액 비공개, TheVC 기준)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 16,
+    "employeeYear": "2025",
+    "revenueKrw": 26.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-14",
+    "cohort": 1,
+    "year": 2022,
+    "name": "(주)코모텍",
+    "englishName": "KOMOTEK Co., Ltd.",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "공중·드론",
+      "지상·기동",
+      "해양·수중"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "",
+    "summary": "정밀 AC 서보모터, 프레임리스 모터 및 특수 구동모터 원천기술을 보유한 모션 컨트롤 전문기업입니다. 자탄 드론용 모터, 수중자율기뢰탐색체 구동모터 등 드론·로봇·해양 무인체계용 고신뢰 구동기 솔루션을 개발합니다.",
+    "keyProducts": [
+      "드론용 초소형 저전압 서보모터",
+      "프레임리스 모터·특수모터",
+      "무인·방산용 정밀 구동기(액추에이터)"
+    ],
+    "tags": [
+      "정밀모터·구동기",
+      "유무인복합(MUM-T)",
+      "수중·해양무인"
+    ],
+    "website": "https://www.komotek.com/",
+    "articles": [
+      {
+        "title": "성남시, '방산 전쟁터' ADEX서 기술력과 계약 동시 격파",
+        "outlet": "전자신문",
+        "date": "2025-11-06",
+        "url": "https://www.etnews.com/20251106000484"
+      },
+      {
+        "title": "방위사업청, ANH스트럭쳐·코모텍 등 '방산혁신기업 100' 18개사 최초 선정",
+        "outlet": "기계신문",
+        "date": "2022-12-20",
+        "url": "https://www.mtnews.net/news/articleView.html?idxno=15118"
+      }
+    ],
+    "note": "1기 드론 선정 정밀 서보모터·구동모터 전문 법인(KOMOTEK). 3기 우주 코모텍(주)(COMOTECH)와 별개 기업입니다.",
+    "foundedYear": 1997,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 1월 100% 자회사 피엔피정밀 소규모 흡수합병",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "Series A 포함 총 4건 투자 유치 (금액 비공개, TheVC 기준)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 79,
+    "employeeYear": "2025",
+    "revenueKrw": 133.7,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-15",
+    "cohort": 1,
+    "year": 2022,
+    "name": "아이블포토닉스",
+    "englishName": "iBULe Photonics Co., Ltd.",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "해양·수중",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "인천",
+    "cityDetail": "인천 연수구",
+    "proposedTech": "",
+    "summary": "차세대 압전 단결정 소재 원천기술을 확보해 세계 최초로 양산에 성공한 첨단 소재·센서 기업입니다. 이를 적용해 함정·잠수함 및 수중무기체계용 고성능 수중음향센서(트랜스듀서)를 개발·공급하고 있습니다.",
+    "keyProducts": [
+      "압전 단결정 소재·웨이퍼",
+      "군수용 수중음향센서(소나 트랜스듀서)",
+      "고감도 초음파 센서 모듈"
+    ],
+    "tags": [
+      "음향·지뢰탐지",
+      "수중·해양무인",
+      "첨단소재·복합재"
+    ],
+    "website": "https://www.ibule.com/company/greet.php",
+    "articles": [
+      {
+        "title": "런던 해양박람회서 한국 소부장 기술 빛나다",
+        "outlet": "오마이뉴스",
+        "date": "2026-03-11",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003213916"
+      },
+      {
+        "title": "[방산혁신기업 (8)] '아이블포토닉스', 첨단 신소재인 '압전 단결정' 원천기술 확보하고 세계 최초로 양산에 성공",
+        "outlet": "뉴스투데이",
+        "date": "2024-07-09",
+        "url": "https://www.news2day.co.kr/article/20240709500224"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Seed",
+    "fundingSummary": "Seed 투자 유치 (2017년 1월, 금액 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 26,
+    "employeeYear": "2025",
+    "revenueKrw": 83.6,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-16",
+    "cohort": 1,
+    "year": 2022,
+    "name": "스탠더드시험연구소",
+    "englishName": "STANDARD Testing & Engineering Inc.",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "보안·신뢰성·시험평가",
+    "domains": [
+      "군수·시험/인프라",
+      "해양·수중"
+    ],
+    "valueChain": "시험·보안·인프라",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "가혹환경 성능검증 시험평가, 폭발·화재안전 해석 및 특수 화재진압시스템 전문기업입니다. 리튬이온배터리·ESS와 함정 등 특수 군사환경에 적용되는 압축공기포(CAFS) 화재진압시스템과 신뢰성 평가 기술을 공급합니다.",
+    "keyProducts": [
+      "압축공기포(CAFS) 기반 배터리·ESS 화재진압시스템",
+      "가혹환경 성능검증·신뢰성 시험평가",
+      "폭발·화재안전 유한요소해석 및 설계"
+    ],
+    "tags": [
+      "시험평가·인증",
+      "고출력배터리",
+      "대전클러스터"
+    ],
+    "website": "http://stdte.co.kr/",
+    "articles": [
+      {
+        "title": "우주·로봇·AI 등 '방산혁신기업100 프로젝트' 1기 업체 18곳 선정",
+        "outlet": "뉴스1",
+        "date": "2022-12-20",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/4899944"
+      },
+      {
+        "title": "'압축공기포'로 1분 만에 리튬이온배터리 화재 진압",
+        "outlet": "전자신문",
+        "date": "2022-11-17",
+        "url": "https://m.etnews.com/20221117000143?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D"
+      }
+    ],
+    "foundedYear": 2014,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 44,
+    "employeeYear": "2025",
+    "revenueKrw": 62.3,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-17",
+    "cohort": 1,
+    "year": 2022,
+    "name": "우리별",
+    "englishName": "WooriByul Co., Ltd.",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 김포시",
+    "proposedTech": "",
+    "summary": "지휘통제·통신, 감시정찰 및 우주·항공 분야 첨단 군 통신장비 전문기업입니다. 전술통신·위성통신 시스템과 항공감시(MLAT), 저궤도 큐브위성 핵심기술 개발을 통해 국방 네트워크 및 우주통신 역량을 고도화하고 있습니다.",
+    "keyProducts": [
+      "군 전술통신장비·지휘통제(C4I) 시스템",
+      "위성통신 단말·저궤도 위성 탑재체",
+      "다변측정 항공감시시스템(MLAT)"
+    ],
+    "tags": [
+      "전술통신·5G/FANET",
+      "위성통신·안테나",
+      "지휘통제·C4I",
+      "초소형위성"
+    ],
+    "website": "http://www.wooribyul.co.kr/",
+    "articles": [
+      {
+        "title": "대한민국의 떠오르는 통신 방산업체 (주)우리별",
+        "outlet": "김포신문",
+        "date": "2024-08-28",
+        "url": "https://www.igimpo.com/news/articleView.html?idxno=84341"
+      },
+      {
+        "title": "[방산혁신기업 (3)] 지휘통제·통신, 감시정찰, 우주·항공 분야에서 군이 요구하는 최상의 솔루션 제공하며 초일류 기업 지향하는 '우리별'",
+        "outlet": "뉴스투데이",
+        "date": "2023-06-14",
+        "url": "https://www.news2day.co.kr/article/20230614500064"
+      }
+    ],
+    "foundedYear": 2008,
+    "operatingStatus": "영업중",
+    "operatingNote": "2008년 우리별정보통신 설립 후 2011년 (주)우리별로 사명 변경",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "2026년 최대 150억 원 규모 투자 유치 추진 중 (납입 완료액 미확인)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 83,
+    "employeeYear": "2025",
+    "revenueKrw": 359.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c1-18",
+    "cohort": 1,
+    "year": 2022,
+    "name": "성신디펜스솔루션",
+    "englishName": "Seongshin Defense Solutions",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "해양·수중",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "",
+    "summary": "해군 함정 및 항공기의 피탐지율을 낮추는 적외선 감쇠장치(IRSS)와 소음 저감 장치 전문 방산기업입니다. 스텔스·열저감 및 방산 특수 유체·기계 엔지니어링 토탈 솔루션을 자체 개발·공급하고 있습니다.",
+    "keyProducts": [
+      "함정·항공기 적외선 감쇠장치(IRSS)",
+      "함정 소음·진동 저감장치",
+      "국방 특수배기·스텔스 엔지니어링 솔루션"
+    ],
+    "tags": [
+      "첨단소재·복합재",
+      "수중·해양무인",
+      "파워트레인·엔진"
+    ],
+    "website": "https://sungshinds.com/",
+    "articles": [
+      {
+        "title": "[KCEF & DIF 2023] 성신디펜스솔루션, 적외선 미사일에 의한 피탐지율 줄이는 IRSS 전시",
+        "outlet": "뉴스투데이",
+        "date": "2023-06-27",
+        "url": "https://m.news2day.co.kr/article/20230627500129"
+      },
+      {
+        "title": "성신디펜스솔루션, 제13회 국제해양방위산업전서 KRONOS 서브마린 소개해...",
+        "outlet": "에이빙뉴스",
+        "date": "2023-06-08",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1780092"
+      }
+    ],
+    "foundedYear": 2006,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 35,
+    "employeeYear": "2026",
+    "revenueKrw": 146.2,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-01",
+    "cohort": 2,
+    "year": 2023,
+    "name": "하나에이엠티",
+    "englishName": "Hana AMT",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "충북",
+    "cityDetail": "충북 청주시",
+    "proposedTech": "",
+    "summary": "유도탄 고체 추진제 점화 성능을 높이는 고성능 보론 분말과 마그네슘·알루미늄·티타늄 등 우주항공·방산용 금속 분말 및 3D 프린팅 적층제조 소재를 국산화해 공급하는 소재 전문 기업이다.",
+    "keyProducts": [
+      "고성능 보론(붕소) 분말",
+      "3D프린팅용 금속 분말",
+      "방산용 마그네슘·알루미늄 합금 분말"
+    ],
+    "tags": [
+      "우주추진·발사체",
+      "첨단소재·복합재",
+      "금속분말·적층제조"
+    ],
+    "website": "https://hanaamt.com/kr/",
+    "articles": [
+      {
+        "title": "AI·반도체 등 '방산혁신기업100 프로젝트' 제2기 업체 17곳 선정",
+        "outlet": "뉴스1",
+        "date": "2023-11-03",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/5219903"
+      },
+      {
+        "title": "'금속 분말' 국산화 강소기업!",
+        "outlet": "충청비즈",
+        "date": "2021-12-22",
+        "url": "http://www.cbiz.kr/news/articleView.html?idxno=22812"
+      }
+    ],
+    "foundedYear": 2010,
+    "operatingStatus": "영업중",
+    "operatingNote": "과거 주식양수도 계약을 통해 김홍물 대표 체제로 경영권 변경, 독립 영업 중",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 및 정부 R&D 중심",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 36,
+    "employeeYear": "2025",
+    "revenueKrw": 52.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-02",
+    "cohort": 2,
+    "year": 2023,
+    "name": "루미르",
+    "englishName": "Lumir",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "474170",
+    "region": "경기",
+    "cityDetail": "경기 용인시",
+    "proposedTech": "",
+    "summary": "주야간 전천후 지구 관측이 가능한 초소형 합성개구레이다(SAR) 위성체계와 탑재컴퓨터·영상자료처리장치 등 핵심 위성 전장품을 개발·제조하며 위성 영상 정보 서비스를 제공하는 우주·방산 기업이다.",
+    "keyProducts": [
+      "초고해상도 SAR 위성(LumirX)",
+      "위성 탑재컴퓨터·영상자료처리장치",
+      "C-밴드 SAR 임무 탑재체"
+    ],
+    "tags": [
+      "초소형위성",
+      "저궤도위성",
+      "위성영상·GEOINT",
+      "레이더·RF",
+      "상장사"
+    ],
+    "website": "https://lumir.space/",
+    "articles": [
+      {
+        "title": "루미르, 46억원 규모 '방산혁신기업 전용' 연구개발 과제 선정",
+        "outlet": "뉴스핌",
+        "date": "2024-11-01",
+        "url": "https://www.newspim.com/news/view/20241101000124"
+      },
+      {
+        "title": "루미르, 21일 코스닥 상장",
+        "outlet": "뉴스핌",
+        "date": "2024-10-21",
+        "url": "https://www.newspim.com/news/view/20241021000174"
+      }
+    ],
+    "foundedYear": 2009,
+    "operatingStatus": "영업중",
+    "operatingNote": "2024년 10월 코스닥 기술특례상장 (종목코드 474170)",
+    "totalFundingKrw": 405,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2024.10 공모 288억, 상장 전 VC 누적 약 405억)",
+    "valuationSummary": "시총 약 900억~1,000억 원대 (상장시 약 2,059억, 주가 변동)",
+    "projectGrantAmountKrw": 46,
+    "projectGrantSummary": "전용 R&D 과제 46억 원 선정 (초고해상도 SAR 신호발생·수신처리 장치)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 79,
+    "employeeYear": "2025",
+    "revenueKrw": 105.7,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-03",
+    "cohort": 2,
+    "year": 2023,
+    "name": "코난테크놀로지",
+    "englishName": "Konan Technology",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "402030",
+    "region": "서울",
+    "cityDetail": "서울 서초구",
+    "proposedTech": "",
+    "summary": "유무인 복합전투체계(MUM-T)용 강화학습 기반 AI 파일럿과 디지털트윈 실증, 국방 특화 생성형 AI 에이전트 및 지휘결심·훈련관리체계 솔루션을 개발·공급하는 국방 인공지능 전문 기업이다.",
+    "keyProducts": [
+      "유무인 복합전투 AI 파일럿",
+      "국방 생성형 AI 에이전트",
+      "훈련관리체계(TIMS) AI 솔루션",
+      "엣지 AI 비전·음성 알고리즘"
+    ],
+    "tags": [
+      "유무인복합(MUM-T)",
+      "LLM·AI에이전트",
+      "XR·디지털트윈",
+      "지휘통제·C4I",
+      "상장사"
+    ],
+    "website": "https://konantech.com/company/news/829",
+    "articles": [
+      {
+        "title": "코난테크놀로지, '2023 방산혁신기업 100' 선정",
+        "outlet": "파이낸셜뉴스",
+        "date": "2023-10-06",
+        "url": "https://www.fnnews.com/news/202310060933350698"
+      },
+      {
+        "title": "연이은 국방 사업 수주…코난테크놀로지, 'K-방산 AI' 리더십 굳힌다",
+        "outlet": "지디넷코리아",
+        "date": "2025-08-18",
+        "url": "https://zdnet.co.kr/view/?no=20250818105923"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "2022년 7월 코스닥 상장 (종목코드 402030), 2대 주주 SKT·전략주주 KAI",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2022.07 공모 300억, 상장 후 2025년 유증 약 290억)",
+    "valuationSummary": "시총 약 2,100억~2,200억 원대 (보도 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 201,
+    "employeeYear": "2025",
+    "revenueKrw": 339.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-04",
+    "cohort": 2,
+    "year": 2023,
+    "name": "다비오",
+    "englishName": "Dabeeo",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "0012G0",
+    "region": "서울",
+    "cityDetail": "서울 마포구",
+    "proposedTech": "",
+    "summary": "위성·항공·드론 영상에서 지상 객체를 자동 탐지하고 실시간 전장 변화를 반영한 3차원 작전환경을 구축하는 공간정보 AI 플랫폼 '어스아이(Eartheye)'를 개발·공급하는 기업으로 2026년 12월 코스닥에 상장했다.",
+    "keyProducts": [
+      "어스아이(Eartheye) 위성·항공 영상 AI 플랫폼",
+      "3차원(3D) 전장·작전환경 구축 시스템",
+      "지상 객체 자동 탐지·변화 분석 AI"
+    ],
+    "tags": [
+      "위성영상·GEOINT",
+      "컴퓨터비전·AI감시",
+      "XR·디지털트윈",
+      "지휘통제·C4I",
+      "상장사"
+    ],
+    "website": "https://dabeeo.com/news/845",
+    "articles": [
+      {
+        "title": "다비오, 방산혁신기업100 선정…공간정보 AI기술로 방산강국 도약 이끈다",
+        "outlet": "서울경제",
+        "date": "2023-10-12",
+        "url": "https://www.sedaily.com/article/13775277"
+      },
+      {
+        "title": "AI 위성영상 기업 다비오, 코스닥 상장 첫날 '따블' [마켓시그널]",
+        "outlet": "서울경제",
+        "date": "2026-12-18",
+        "url": "https://www.sedaily.com/article/20128315"
+      }
+    ],
+    "foundedYear": 2012,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 12월 18일 코스닥 신규 상장",
+    "totalFundingKrw": 369,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2026.12 공모 85억, 상장 전 VC 누적 약 369억)",
+    "valuationSummary": "시총 약 2,300억~2,500억 원대 (2026.12 상장 직후 보도 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 87,
+    "employeeYear": "2026",
+    "revenueKrw": 92.5,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-05",
+    "cohort": 2,
+    "year": 2023,
+    "name": "인피닉",
+    "englishName": "Infiniq",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 금천구",
+    "proposedTech": "",
+    "summary": "AI 모델 개발 플랫폼(AI-Studio)과 3D 전장 환경 합성데이터 기술을 기반으로 기동형 유무인 복합체계 지휘결심 지원시스템(AETEM), 해군 특화 LLM 및 국방 데이터 지능형 처리 솔루션을 개발하는 AI 기업이다.",
+    "keyProducts": [
+      "유무인 복합체계 지휘 결심시스템(AETEM)",
+      "국방 AI 플랫폼(AI-Studio)",
+      "해군 전용 LLM(Chat GHOST)",
+      "3D 전장 환경 제너레이터"
+    ],
+    "tags": [
+      "유무인복합(MUM-T)",
+      "LLM·AI에이전트",
+      "합성데이터·M&S",
+      "지휘통제·C4I",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://www.infiniq.co.kr/about/news/notice-126",
+    "articles": [
+      {
+        "title": "인피닉, '방산혁신기업100' 선정...\"AI 기술로 국방 돕겠다\"",
+        "outlet": "AI타임스",
+        "date": "2023-09-25",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=153920"
+      },
+      {
+        "title": "“군수 문서도 AI가 판독” 인피닉, 국방 수기 문서 지능형 데이터 처리 시스템 개발",
+        "outlet": "보안뉴스",
+        "date": "2026-08-05",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=145021"
+      }
+    ],
+    "foundedYear": 2005,
+    "operatingStatus": "영업중",
+    "operatingNote": "과거 상장 예심 자진 철회 후 Pre-IPO 투자 유치하며 코스닥 상장 재추진 중",
+    "totalFundingKrw": 330,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 약 330억 원 (2024년 Pre-IPO 150억 포함)",
+    "valuationSummary": "기업가치 약 2,000억 원 (2024년 Pre-IPO 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 419,
+    "employeeYear": "2026",
+    "revenueKrw": 276.5,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-06",
+    "cohort": 2,
+    "year": 2023,
+    "name": "웨이브피아",
+    "englishName": "Wavepia",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "전자전·사이버",
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 화성시",
+    "proposedTech": "",
+    "summary": "고주파·고출력 국방 레이더, 유도무기 탐색기, 피아식별기 및 위성통신에 적용되는 화합물 반도체(RF GaN-on-SiC) MMIC·RFIC 설계 및 패키징 솔루션을 제공하는 국방 반도체 전문 기업이다.",
+    "keyProducts": [
+      "국방·레이더용 GaN MMIC·RFIC",
+      "고출력 GaN-on-SiC 전력증폭기",
+      "유도무기 탐색기·피아식별기용 RF 반도체"
+    ],
+    "tags": [
+      "GaN·전력반도체",
+      "레이더·RF",
+      "위성통신·안테나",
+      "전자전·재밍"
+    ],
+    "website": "https://wavepia.com/company/aboutus/whoweare/",
+    "articles": [
+      {
+        "title": "AI·반도체 등 '방산혁신기업100 프로젝트' 제2기 업체 17곳 선정",
+        "outlet": "뉴스1",
+        "date": "2023-11-03",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/5219903"
+      },
+      {
+        "title": "메이슨캐피탈, 반도체기업 '웨이브피아'에 107억 투자",
+        "outlet": "딜사이트",
+        "date": "2026-10-28",
+        "url": "https://dealsite.co.kr/articles/print/171567"
+      }
+    ],
+    "foundedYear": 2014,
+    "operatingStatus": "영업중",
+    "operatingNote": "2028년 상반기 코스닥 상장예심 청구 목표로 IPO 추진 중",
+    "totalFundingKrw": 152,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 152억 원 (2026.10 Pre-IPO 107억 포함)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 76,
+    "employeeYear": "2026",
+    "revenueKrw": 126.9,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-07",
+    "cohort": 2,
+    "year": 2023,
+    "name": "쿠오핀",
+    "englishName": "Quopin",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "공중·드론",
+      "지상·기동",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "",
+    "summary": "독자 네트워크 프로세서 원천 기술을 바탕으로 군집드론·무인차량·무인함정 등 무인이동체의 고화질 영상을 유무선망에서 초저지연으로 전송·제어하는 시스템 반도체 및 송수신 모듈을 개발하는 팹리스 기업이다.",
+    "keyProducts": [
+      "초저지연 영상전송 시스템 반도체",
+      "네트워크 프로세서 기반 AV 전송 모듈",
+      "무인체계 원격 제어·관제 영상 송수신기"
+    ],
+    "tags": [
+      "유무인복합(MUM-T)",
+      "군집드론",
+      "전술통신·5G/FANET",
+      "무인차량·UGV",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://www.quopin.com/",
+    "articles": [
+      {
+        "title": "쿠오핀, 초저지연 영상전송 반도체 기술로 '방산혁신기업 100' 선정",
+        "outlet": "AI타임스",
+        "date": "2023-11-04",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=154906"
+      },
+      {
+        "title": "파블로항공-쿠오핀, 드론에 초저지연 영상전송 기술 융합",
+        "outlet": "AI타임스",
+        "date": "2025-08-27",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=201834"
+      }
+    ],
+    "foundedYear": 2004,
+    "operatingStatus": "영업중",
+    "operatingNote": "2020년 LG유플러스 등 4개사 전략적 지분투자(28%) 유치, 피인수 없이 독립 영업 중",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "2020년 Series A 지분투자 유치 (LG유플러스 등 4개사 지분 28%, 총액 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 16,
+    "employeeYear": "2026",
+    "revenueKrw": 12.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-08",
+    "cohort": 2,
+    "year": 2023,
+    "name": "마이크로인피니티",
+    "englishName": "Microinfinity",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "지상·기동",
+      "전자전·사이버"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 수원시",
+    "proposedTech": "",
+    "summary": "전파 교란을 방어하는 배열안테나 기반 GPS 항재밍 장치와 MEMS 관성측정장치(IMU), INS/GPS 통합항법 및 데이터링크를 개발·공급하며 방산혁신기업 절충교역을 통해 해외 유도무기 부품 수출을 달성한 항법·센서 기업이다.",
+    "keyProducts": [
+      "GPS 항재밍(Anti-Jamming) 수신기·배열안테나",
+      "MEMS 관성센서·관성측정장치(IMU)",
+      "INS/GPS 통합항법장치",
+      "전술 데이터링크"
+    ],
+    "tags": [
+      "항법·자이로",
+      "전자전·재밍",
+      "전술통신·5G/FANET",
+      "자율비행·주행"
+    ],
+    "website": "http://www.minfinity.com/bbs/board.php?bo_table=notice",
+    "articles": [
+      {
+        "title": "방산혁신기업 마이크로인피니티, 절충교역 통해 첫 수출 성과 달성",
+        "outlet": "에너지경제",
+        "date": "2024-10-07",
+        "url": "https://m.ekn.kr/view.php?key=20241007021151544"
+      },
+      {
+        "title": "AI·반도체 등 '방산혁신기업100 프로젝트' 제2기 업체 17곳 선정",
+        "outlet": "뉴스1",
+        "date": "2023-11-03",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/5219903"
+      }
+    ],
+    "foundedYear": 2001,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 10월 노앤파트너스 150억 원 투자 유치 후 IPO 준비 중",
+    "totalFundingKrw": 150,
+    "latestRound": "Series C+",
+    "fundingSummary": "누적 최소 150억 원 (2026.10 Series C 150억, 이전 라운드 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 247,
+    "employeeYear": "2026",
+    "revenueKrw": 579.9,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-09",
+    "cohort": 2,
+    "year": 2023,
+    "name": "컨트로맥스",
+    "englishName": "Contromax",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "공중·드론",
+      "지상·기동",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "항공기·무인기 및 방산·로봇 분야에 적용되는 고신뢰성 전기식 서보 액추에이터(ServoMax)와 지능형 구동·제어 부품, 시험평가 장비(TestMax)를 개발·공급하는 대전 소재 구동장치 전문 기업이다.",
+    "keyProducts": [
+      "항공·방산용 전기식 서보 액추에이터(ServoMax)",
+      "지능형 구동부품 및 제어기",
+      "구동장치 시험평가 장비(TestMax)"
+    ],
+    "tags": [
+      "정밀모터·구동기",
+      "시험평가·인증",
+      "자율비행·주행",
+      "대전클러스터"
+    ],
+    "website": "https://www.contromax.com/",
+    "articles": [
+      {
+        "title": "방산 넘어 로봇까지…컨트로맥스, 코스닥 상장 도전",
+        "outlet": "헤럴드경제",
+        "date": "2026-11-23",
+        "url": "https://mbiz.heraldcorp.com/article/10946337"
+      },
+      {
+        "title": "방산혁신기업에 대전 소재 드론·로봇 기업 6곳",
+        "outlet": "드론매거진",
+        "date": "2023-11-07",
+        "url": "https://www.kdrm.kr/news/articleView.html?idxno=497631"
+      }
+    ],
+    "foundedYear": 2014,
+    "operatingStatus": "영업중",
+    "operatingNote": "삼성증권 주관사 선정, 2028년 코스닥 기술특례상장 추진 중",
+    "totalFundingKrw": 137,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 137억 원 (2026.01 Series B 85억 포함)",
+    "valuationSummary": "비공개 (향후 IPO 시 예상 기업가치 약 3,000억 원대 거론)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 37,
+    "employeeYear": "2026",
+    "revenueKrw": 19.9,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-10",
+    "cohort": 2,
+    "year": 2023,
+    "name": "링크플로우",
+    "englishName": "Linkflow",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 마포구",
+    "proposedTech": "",
+    "summary": "삼성전자 사내벤처(C-Lab) 스핀오프 기반의 온디바이스 AI 웨어러블 카메라 전문기업으로, 360도 바디캠과 실시간 한국형 상황인식(SAS) 토탈 솔루션을 개발해 방산혁신기업 100(로봇 분야)에 선정되었다. 2026년 11월 코스닥 상장예비심사를 청구하며 상장을 추진 중이다.",
+    "keyProducts": [
+      "한국형 상황인식(SAS) 솔루션",
+      "전술용 360도 웨어러블 카메라",
+      "온디바이스 AI 바디캠(NEXX360)"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "지휘통제·C4I",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "https://linkflow.co.kr/",
+    "articles": [
+      {
+        "title": "링크플로우, '방산혁신기업 100' 선정…'한국형 상황인식 솔루션' 주목",
+        "outlet": "데이터넷",
+        "date": "2023-10-19",
+        "url": "https://www.datanet.co.kr/news/articleView.html?idxno=188022"
+      },
+      {
+        "title": "링크플로우·트위니, 코스닥 상장예비심사 신청",
+        "outlet": "매일경제",
+        "date": "2026-11-30",
+        "url": "https://stock.mk.co.kr/news/view/1208374"
+      }
+    ],
+    "foundedYear": 2016,
+    "operatingStatus": "영업중",
+    "operatingNote": "삼성전자 C-Lab 스핀오프; 2026년 11월 말 코스닥 상장예비심사 청구(NH투자증권 주관, 기술특례상장 추진 중)",
+    "totalFundingKrw": 409,
+    "latestRound": "Series C+",
+    "fundingSummary": "누적 약 409억 원 (Series C 115억 포함, TheVC 기준)",
+    "valuationSummary": "상장 후 예상 기업가치 약 860억~870억 원대 (2026 예심 추진 보도 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 31,
+    "employeeYear": "2026",
+    "revenueKrw": 41.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-11",
+    "cohort": 2,
+    "year": 2023,
+    "name": "두타기술",
+    "englishName": "Duta Technology",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "전파탐지 및 전파방해(재밍) 원천기술을 바탕으로 휴대형 안티드론 건과 차량·건물 설치형 대드론 통합체계를 개발·공급하는 방산혁신기업 100(드론 분야) 선정 기업이다. 경찰특공대·해양경찰 납품과 군 전투실험 참여를 통해 안티드론 전력을 확대하고 있다.",
+    "keyProducts": [
+      "휴대용 안티드론 건(LEOPARD·WILDCAT)",
+      "드론 RF 탐지·식별·추적 시스템",
+      "무인기 전술 데이터링크"
+    ],
+    "tags": [
+      "안티드론",
+      "전자전·재밍",
+      "레이더·RF",
+      "대전클러스터"
+    ],
+    "website": "https://www.duta-rnd.com/",
+    "articles": [
+      {
+        "title": "[KCEF & DIF 2023] 두타기술, '방산부품·장비대전'서 첨단 안티드론 기술 뽐내",
+        "outlet": "뉴스투데이",
+        "date": "2023-06-23",
+        "url": "https://m.news2day.co.kr/article/20230623500075"
+      },
+      {
+        "title": "두타기술, 컨트로맥스 등 대전소재 6곳 방산혁신기업 선정",
+        "outlet": "KPI뉴스",
+        "date": "2023-11-07",
+        "url": "https://kpinews.kr/newsView/1065572994682079"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 및 국가 R&D 수행",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 17,
+    "employeeYear": "2026",
+    "revenueKrw": 17.3,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-12",
+    "cohort": 2,
+    "year": 2023,
+    "name": "니어스랩",
+    "englishName": "Nearthlab",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "417030",
+    "region": "서울",
+    "cityDetail": "서울 송파구",
+    "proposedTech": "",
+    "summary": "피지컬 AI 기반 자율비행 드론 기술로 고속 요격 대드론(KAiDEN)과 군집 정찰·타격 드론(XAiDEN) 등 국방 무인체계를 개발하는 방산혁신기업 100(드론 분야) 선정 기업이다. 2026년 8월 국내 드론기업 최초로 코스닥 시장에 상장했다.",
+    "keyProducts": [
+      "고속 요격 안티드론(KAiDEN)",
+      "군집 정찰·타격 드론(XAiDEN)",
+      "피지컬 AI 자율비행 드론 솔루션"
+    ],
+    "tags": [
+      "안티드론",
+      "군집드론",
+      "자율비행·주행",
+      "컴퓨터비전·AI감시",
+      "상장사"
+    ],
+    "website": "https://www.nearthlab.com/kr/investors",
+    "articles": [
+      {
+        "title": "드론 자율비행 솔루션 니어스랩, '방산혁신기업 100' 선정",
+        "outlet": "머니투데이",
+        "date": "2023-10-05",
+        "url": "https://www.mt.co.kr/future/2023/10/05/2023100509555469508"
+      },
+      {
+        "title": "니어스랩, 특허 126건 앞세워 24일 코스닥 상장…국내 첫 '피지컬 AI 드론' 입성",
+        "outlet": "매일경제",
+        "date": "2026-08-07",
+        "url": "https://luxmen.mk.co.kr/news/business/12119605"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 8월 24일 코스닥 기술특례상장 (종목코드 417030)",
+    "totalFundingKrw": 657,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2026.08, 공모 약 375억 / 상장 전 VC 누적 약 657억)",
+    "valuationSummary": "시총 약 530억~550억 원대 (2026.12 기준, 공모가 시총 약 2,367억~2,380억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 91,
+    "employeeYear": "2026",
+    "revenueKrw": 66.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-13",
+    "cohort": 2,
+    "year": 2023,
+    "name": "파블로항공",
+    "englishName": "Pablo Air",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "인천",
+    "cityDetail": "인천 연수구",
+    "proposedTech": "",
+    "summary": "자율 군집제어 AI 기술을 기반으로 정찰·공격·요격 드론전투 3축 체계 및 국방 브랜드 '파블로M'을 구축한 방산혁신기업 100(드론 분야) 선정 기업이다. 방산 제조기업 인수합병을 통해 무인기 양산 수직계열화를 확보하며 코스닥 상장 재도전을 준비 중이다.",
+    "keyProducts": [
+      "군집 자폭·정찰·요격 드론(파블로M)",
+      "군집 4단계 자율군집제어 SW",
+      "유·무인기 협업 지휘통제 플랫폼"
+    ],
+    "tags": [
+      "군집드론",
+      "유무인복합(MUM-T)",
+      "자율비행·주행",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://www.pabloair.com/kr/company/history.php",
+    "articles": [
+      {
+        "title": "파블로항공, '방산혁신기업 100' 선정....유·무인항공기 협업 시스템 개발한다",
+        "outlet": "AI타임스",
+        "date": "2023-10-10",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=154223"
+      },
+      {
+        "title": "'군집드론' 표준 세운 파블로항공, 연매출 400억대 가시권·코스닥 상장 재도전",
+        "outlet": "시사저널e",
+        "date": "2026-11-13",
+        "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425012"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "방산 제조사 볼크(Volk) 인수합병, 코스닥 기술특례상장(IPO) 추진 중",
+    "totalFundingKrw": 895,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 지분투자 895억 원 (Pre-IPO 브릿지 110억 포함, 보증 포함 조달 1,075억)",
+    "valuationSummary": "기업가치 약 1,200억 원 (2023 Pre-IPO 보도 기준, 이후 브릿지서 재조정)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 222,
+    "employeeYear": "2026",
+    "revenueKrw": 102.9,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-14",
+    "cohort": 2,
+    "year": 2023,
+    "name": "센서피아",
+    "englishName": "Sensorpia",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "해양·수중",
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "고정밀 자기센서와 3축 자력계 원천기술을 바탕으로 함정 탈자·항만감시 시스템, 기뢰·지뢰 탐지 센서, 인공위성용 자기토커 등을 국산화한 방산혁신기업 100(드론 분야) 선정 기업이다.",
+    "keyProducts": [
+      "3축 플럭스게이트 자력계(TAM)",
+      "인공위성 자세제어용 자기토커(MTQ)",
+      "함정 탈자·항만감시·기뢰용 자기센서"
+    ],
+    "tags": [
+      "음향·지뢰탐지",
+      "수중·해양무인",
+      "초소형위성",
+      "대전클러스터"
+    ],
+    "website": "https://www.sensorpia.co.kr/",
+    "articles": [
+      {
+        "title": "방산혁신기업에 대전 소재 드론·로봇 기업 6곳",
+        "outlet": "헬로디디",
+        "date": "2023-11-07",
+        "url": "https://www.hellodd.com/news/articleView.html?idxno=102384"
+      },
+      {
+        "title": "[방산 인물 탐구 (1)] '자기센서' 분야 국내표준 만든 손대락 '센서피아' 대표",
+        "outlet": "뉴스투데이",
+        "date": "2022-04-20",
+        "url": "https://www.news2day.co.kr/article/20220420500182"
+      }
+    ],
+    "foundedYear": 2006,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 및 정부 R&D 수행",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 9,
+    "employeeYear": "2026",
+    "revenueKrw": 29.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c2-15",
+    "cohort": 2,
+    "year": 2023,
+    "name": "디브레인",
+    "englishName": "Dbrain",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "충남대 비행역학 및 제어실험실 스핀오프 무인항공기 전문기업으로, 초소형 개인정찰 무인기(NH-77)와 수직이착륙 무인기 및 비행제어·항전시스템을 개발해 방산혁신기업 100(드론 분야) 선정과 KAI 전략적 투자(지분 37.04%)를 유치했다.",
+    "keyProducts": [
+      "초소형 개인정찰 무인기(NH-77)",
+      "수직이착륙(VTOL) 하이브리드 무인기",
+      "무인기 비행제어컴퓨터(FCC)·지상통제체계"
+    ],
+    "tags": [
+      "자율비행·주행",
+      "항법·자이로",
+      "지휘통제·C4I",
+      "대전클러스터"
+    ],
+    "website": "http://dbrainuas.com/history",
+    "articles": [
+      {
+        "title": "KAI, 소형 무인기 전문기업 '디브레인'에 투자",
+        "outlet": "디펜스투데이",
+        "date": "2025-06-12",
+        "url": "https://www.defensetoday.kr/news/articleView.html?idxno=9176"
+      },
+      {
+        "title": "디브레인, DSK 2025서 초소형 개인 정찰용 무인기 'NH-77' 선보여... 'EO/IR 센서 활용 실시간 감시와 정찰!'",
+        "outlet": "에이빙뉴스",
+        "date": "2025-02-26",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1797720"
+      }
+    ],
+    "foundedYear": 2013,
+    "operatingStatus": "영업중",
+    "operatingNote": "2013년 개인사업자 설립 후 2025년 3월 법인전환; 2025년 6월 KAI가 Series A 전략적 투자로 지분 37.04%(2대 주주) 취득",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "Series A 투자유치 금액 비공개 (2025.06 KAI 지분 37.04% 취득)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 34,
+    "employeeYear": "2026",
+    "revenueKrw": 24.2,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-16",
+    "cohort": 2,
+    "year": 2023,
+    "name": "아이디케이",
+    "englishName": "IDK",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "보안·신뢰성·시험평가",
+    "domains": [
+      "해양·수중",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "시험·보안·인프라",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "음향방출센서(AET) 기반 비파괴 결함 진단 및 함정용 센서·상태감시 시스템을 개발해 2023년 방산혁신기업 100(기타 분야)에 선정되었던 기업이나, 2026년 6월 폐업 처리되었다.",
+    "keyProducts": [
+      "음향방출시험(AET) 비파괴 진단 장비",
+      "함정 센서·결함 예측진단 시스템",
+      "초미세 균열 음향 탐지 센서"
+    ],
+    "tags": [
+      "시험평가·인증",
+      "음향·지뢰탐지",
+      "대전클러스터"
+    ],
+    "website": "",
+    "articles": [
+      {
+        "title": "AI·반도체 등 '방산혁신기업100 프로젝트' 제2기 업체 17곳 선정",
+        "outlet": "뉴스1",
+        "date": "2023-11-03",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/5219903"
+      },
+      {
+        "title": "아이디케이 '초미세 균열' 탐지기술 개발…'공장 폭발사고 방지'",
+        "outlet": "매일경제",
+        "date": "2022-03-03",
+        "url": "https://www.mk.co.kr/news/business/10239844"
+      }
+    ],
+    "note": "2023년 제2기 선정(음향방출센서·비파괴진단). 공개 기업 DB 기준 2026년 6월 폐업 처리되어 현재 공식 홈페이지는 운영되지 않습니다.",
+    "foundedYear": 2016,
+    "operatingStatus": "폐업",
+    "operatingNote": "2026년 6월 폐업 처리 (공개 기업 DB 기준)",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "Series A 투자유치 금액 비공개 (2021.11, TheVC 기준)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 9,
+    "employeeYear": "",
+    "revenueKrw": null,
+    "revenueYear": "",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c2-17",
+    "cohort": 2,
+    "year": 2023,
+    "name": "심네트",
+    "englishName": "SIMNET",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "워게임 모의논리, LVC 연동 합성전장훈련체계, 전투장비 전술훈련 시뮬레이터를 개발하는 국방 M&S 전문기업으로, 423억 원 규모 육군합성전장훈련체계(Build-I) 체계개발을 수행하고 방산혁신기업 100(기타 분야)에 선정되었다.",
+    "keyProducts": [
+      "육군합성전장훈련체계(Build-I)",
+      "교전급 전투모의엔진(SELS-ENGINE)",
+      "K-9 자주포·K1 전차 전술훈련 시뮬레이터"
+    ],
+    "tags": [
+      "합성데이터·M&S",
+      "XR·디지털트윈",
+      "지휘통제·C4I",
+      "대전클러스터"
+    ],
+    "website": "http://simnet.co.kr/",
+    "articles": [
+      {
+        "title": "심네트, 육군합성전장훈련체계(Build-Ⅰ) 체계개발 사업 착수",
+        "outlet": "전자신문",
+        "date": "2021-12-20",
+        "url": "https://www.etnews.com/20211220000209"
+      },
+      {
+        "title": "AI·반도체 등 '방산혁신기업100 프로젝트' 제2기 업체 17곳 선정",
+        "outlet": "뉴스1",
+        "date": "2023-11-03",
+        "url": "https://www.news1.kr/diplomacy/defense-diplomacy/5219903"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 및 국방 M&S 사업·정부 R&D 수행",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 162,
+    "employeeYear": "2026",
+    "revenueKrw": 237.5,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-01",
+    "cohort": 3,
+    "year": 2024,
+    "name": "솔탑",
+    "englishName": "SOLETOP",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)",
+      "공중·드론"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "인공위성 관제·지상국 운영 시스템과 우주용 태양전지 패널을 개발하는 우주·방산 전문기업입니다. 아리랑·천리안·군 정찰위성 관제 및 통합시험운영시스템과 무인기 지상통제체계 구축 역량을 보유하고 있습니다.",
+    "keyProducts": [
+      "인공위성 관제시스템",
+      "위성영상 수신·처리시스템",
+      "우주용 태양전지 패널",
+      "무인기 지상통제시스템"
+    ],
+    "tags": [
+      "초소형위성",
+      "위성영상·GEOINT",
+      "지휘통제·C4I",
+      "대전클러스터"
+    ],
+    "website": "http://soletop.co.kr/",
+    "articles": [
+      {
+        "title": "솔탑, 157억 규모 투자 유치 성공…우주 태양광 패널 신시장 개척 나선다",
+        "outlet": "전자신문",
+        "date": "2025-11-24",
+        "url": "https://www.etnews.com/20251124000157"
+      },
+      {
+        "title": "대전 솔탑, 에이유, 휴라 등 7곳 방산혁신 100대기업 선정",
+        "outlet": "KPI뉴스",
+        "date": "2024-09-26",
+        "url": "https://kpinews.kr/newsView/1065598879406418"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 187,
+    "latestRound": "Series A",
+    "fundingSummary": "약 187억 원 (2025 Series A, 초기 보도 157억에서 확대)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 112,
+    "employeeYear": "2026",
+    "revenueKrw": 253.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-02",
+    "cohort": 3,
+    "year": 2024,
+    "name": "두시텍",
+    "englishName": "DusiTech",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "우주",
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "저궤도·정지궤도 위성용 GNSS 수신기와 관성항법 결합 복합항법장치 및 항재밍 기술을 개발하는 우주·항법 전문기업입니다. 누리호 3차 탑재 실적에 이어 정지궤도 위성용 GNSS 복합항법수신기를 국산화해 천리안위성 5호 탑재 계약을 체결했습니다.",
+    "keyProducts": [
+      "정지궤도 위성용 GNSS 수신기",
+      "저궤도 위성용 GNSS 수신기",
+      "GNSS/INS 복합항법장치",
+      "항재밍 위성항법 시스템"
+    ],
+    "tags": [
+      "초소형위성",
+      "저궤도위성",
+      "항법·자이로",
+      "대전클러스터"
+    ],
+    "website": "http://www.dusi.co.kr/",
+    "articles": [
+      {
+        "title": "두시텍 항법기술 저궤도 넘어 천리안 5호로",
+        "outlet": "대전일보",
+        "date": "2026-10-20",
+        "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2308312"
+      },
+      {
+        "title": "2024 방산 혁신 기업 100에 대전 7개 기업 포함",
+        "outlet": "대전시티저널",
+        "date": "2024-09-26",
+        "url": "https://www.gocj.net/news/articleView.html?idxno=136294"
+      }
+    ],
+    "foundedYear": 1998,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 18,
+    "employeeYear": "2026",
+    "revenueKrw": 16.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-03",
+    "cohort": 3,
+    "year": 2024,
+    "name": "아이스펙",
+    "englishName": "i-SPEC",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "우주",
+      "전자전·사이버",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경남",
+    "cityDetail": "경남 창원시",
+    "proposedTech": "",
+    "summary": "고고도 전자기펄스(EMP)·HEMP 방호 필터와 서지보호장치(SPD)를 국산화한 전력전자·전자파 방호 전문기업입니다. 위성시스템용 EMP 방호장치 개발과 방산·국가 기간시설용 전자파 차단 솔루션을 공급하고 있습니다.",
+    "keyProducts": [
+      "EMP/HEMP 방호 필터",
+      "위성시스템 EMP 방호장치",
+      "서지보호장치(MOV/SPD)",
+      "EMC/EMI 필터"
+    ],
+    "tags": [
+      "전자전·재밍",
+      "시험평가·인증",
+      "EMP방호"
+    ],
+    "website": "http://www.i-spec.co.kr/",
+    "articles": [
+      {
+        "title": "방산기업 찾은 박완수 경남도지사 \"K-방산 지원 확대\"",
+        "outlet": "뉴시스",
+        "date": "2024-12-19",
+        "url": "https://mobile.newsis.com/view/NISX20241219_0003003749"
+      },
+      {
+        "title": "창원 아이스펙, EMP(강력한 전자기파) 차단 핵심기술 수출",
+        "outlet": "경남신문",
+        "date": "2019-03-05",
+        "url": "https://m.knnews.co.kr/mView.php?idxno=1279165"
+      }
+    ],
+    "foundedYear": 2003,
+    "operatingStatus": "영업중",
+    "operatingNote": "2003년 2월 창업, 2006년 1월 법인 전환",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 158,
+    "employeeYear": "2026",
+    "revenueKrw": 425,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-04",
+    "cohort": 3,
+    "year": 2024,
+    "name": "코모텍(주)",
+    "englishName": "COMOTECH",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)",
+      "전자전·사이버"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안양시",
+    "proposedTech": "",
+    "summary": "마이크로파·밀리미터파 및 Sub-THz 대역의 초고주파 RF 송수신기와 레이더 센서 모듈을 개발하는 전문기업입니다. 광대역 무선 브릿지, 주파수 변환기 및 위성·국방용 밀리미터파 RF·안테나 기술을 보유하고 있습니다.",
+    "keyProducts": [
+      "밀리미터파 무선 브릿지(E/V-band)",
+      "77GHz 레이더 센서 모듈",
+      "RF 송수신기 및 주파수 변환기",
+      "Sub-THz 안테나·RF 컴포넌트"
+    ],
+    "tags": [
+      "레이더·RF",
+      "위성통신·안테나",
+      "전술통신·5G/FANET"
+    ],
+    "website": "http://www.comotech.com/index/",
+    "articles": [
+      {
+        "title": "방산혁신기업 100 프로젝트 3기 선정",
+        "outlet": "코모텍(COMOTECH)",
+        "date": "2024-12-12",
+        "url": "http://www.comotech.com/index/bbs/board.php?bo_table=news&wr_id=27"
+      },
+      {
+        "title": "국립전파연구원, 코모텍에 5G 대역 전파측정용 안테나 설계기술 이전",
+        "outlet": "기계신문",
+        "date": "2022-12-16",
+        "url": "https://www.mtnews.net/news/articleView.html?idxno=15096"
+      }
+    ],
+    "note": "3기 우주 선정 마이크로파·밀리미터파 RF/레이더 전문 법인(COMOTECH). 1기 드론 (주)코모텍(KOMOTEK)과 별개 기업입니다.",
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "1기 드론 (주)코모텍(KOMOTEK)과 별개인 안양 소재 RF·밀리미터파 전문 법인(COMOTECH)",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부 VC 투자 미확인 (2000년 동아타이어공업 자본 유치 외 자체자금)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 8,
+    "employeeYear": "2026",
+    "revenueKrw": null,
+    "revenueYear": "",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-05",
+    "cohort": 3,
+    "year": 2024,
+    "name": "펀진",
+    "englishName": "FUNZIN",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "전자전·사이버"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 성동구",
+    "proposedTech": "",
+    "summary": "전장 상황을 실시간 분석해 표적 탐지와 최적 무기체계를 매칭하는 AI 지휘결심지원체계 '킬웹매칭(KWM)'을 개발한 국방 AI 전문기업입니다. 전자기스펙트럼 정찰, 합성데이터 생성 및 다중로봇 임무할당 솔루션을 공급하고 있습니다.",
+    "keyProducts": [
+      "AI 지휘결심지원체계(KWM)",
+      "전자기스펙트럼 정찰 시스템(KWM-Ocelot)",
+      "합성데이터 생성 플랫폼(EagleEye)",
+      "다중로봇 임무할당 솔루션(RANZA)"
+    ],
+    "tags": [
+      "지휘통제·C4I",
+      "유무인복합(MUM-T)",
+      "합성데이터·M&S",
+      "LLM·AI에이전트"
+    ],
+    "website": "https://funzin.co.kr/",
+    "articles": [
+      {
+        "title": "펀진, 기술신용평가 'TI-2' 획득…“기술력·사업화 역량 인정”",
+        "outlet": "블로터",
+        "date": "2026-06-05",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=664545"
+      },
+      {
+        "title": "\"국방 AI 표준 이끈다\"…펀진, '킬웹매칭'으로 기관장상 수상",
+        "outlet": "지디넷코리아",
+        "date": "2025-09-30",
+        "url": "https://zdnet.co.kr/view/?no=20250925095015"
+      }
+    ],
+    "foundedYear": 2006,
+    "operatingStatus": "영업중",
+    "operatingNote": "2024년 11월 KAI 지분 20.27% 확보(2대 주주), 코스닥 기술특례상장 추진 중",
+    "totalFundingKrw": 218,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 약 218억 원 (2021 Series A 20억, 2024 KAI Series B 133억, 2026 RCPS 65억)",
+    "valuationSummary": "비공개 (2024년 KAI 133억 투자·지분 20.27% 기준 약 656억 원 추산)",
+    "projectGrantAmountKrw": 66.7,
+    "projectGrantSummary": "국기연 전용 R&D 과제 약 66.7억 원 협약 (육군 아미타이거 AI 지휘결심체계)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 95,
+    "employeeYear": "2026",
+    "revenueKrw": 102.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-06",
+    "cohort": 3,
+    "year": 2024,
+    "name": "젠젠에이아이",
+    "englishName": "GenGenAI",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "공중·드론",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "",
+    "summary": "생성형 AI 기반으로 확보가 어려운 국방·전장 환경의 비전 AI 학습용 합성 데이터를 생성하는 전문기업입니다. 합성 데이터 플랫폼 '젠젠스튜디오'로 무기체계 및 AI 파일럿 고도화를 지원하며 KAI로부터 전략적 지분 투자를 유치했습니다.",
+    "keyProducts": [
+      "국방 AI 합성데이터 플랫폼(GenGenStudio)",
+      "전장·무기체계 가상 시나리오 데이터",
+      "AI 파일럿·비전인식 학습 데이터셋"
+    ],
+    "tags": [
+      "합성데이터·M&S",
+      "컴퓨터비전·AI감시",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "https://gengen.ai/",
+    "articles": [
+      {
+        "title": "AI 기술로 미래 국방력 강화를 이끌다!",
+        "outlet": "대한민국 정책브리핑",
+        "date": "2025-09-04",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148954379"
+      },
+      {
+        "title": "국방AI용 데이터 만들어 K방산 경쟁력 높입니다",
+        "outlet": "매일경제",
+        "date": "2026-03-25",
+        "url": "https://www.mk.co.kr/news/business/11998223"
+      }
+    ],
+    "foundedYear": 2022,
+    "operatingStatus": "영업중",
+    "operatingNote": "2025년 3월 KAI 지분 9.87% 확보(2대 주주)",
+    "totalFundingKrw": 173,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 173억 원 (2025.03 Series A 120억 등, KAI 전략적 투자 참여)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 35,
+    "employeeYear": "2026",
+    "revenueKrw": 6.8,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-07",
+    "cohort": 3,
+    "year": 2024,
+    "name": "모라이",
+    "englishName": "MORAI",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "군수·시험/인프라",
+      "지상·기동",
+      "공중·드론"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "",
+    "summary": "디지털 트윈 기반의 자율주행 및 국방 무인체계 시뮬레이션(M&S) 플랫폼을 개발하는 전문기업입니다. 다목적 무인차량과 군용 무인이동체의 센서·자율주행 검증 및 유무인복합체계(MUM-T) 가상 시험평가 솔루션을 공급하고 있습니다.",
+    "keyProducts": [
+      "국방 디지털 트윈 시뮬레이터(MORAI SIM)",
+      "유무인복합체계(MUM-T) M&S 플랫폼",
+      "군용 자율주행·센서 가상검증 솔루션"
+    ],
+    "tags": [
+      "XR·디지털트윈",
+      "합성데이터·M&S",
+      "자율비행·주행",
+      "유무인복합(MUM-T)",
+      "시험평가·인증"
+    ],
+    "website": "https://www.morai.ai/ko/ourlocations",
+    "articles": [
+      {
+        "title": "국방도 인공지능으로…'방산혁신기업 100'에 AI 기업 모라이",
+        "outlet": "서울경제",
+        "date": "2024-10-08",
+        "url": "https://www.sedaily.com/article/13961306"
+      },
+      {
+        "title": "[2026 코리아 디펜스 포럼] 국방 무인체계·피지컬 AI 시장 공략",
+        "outlet": "중앙일보",
+        "date": "2026-06-15",
+        "url": "https://www.joongang.co.kr/article/25437078"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 347,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 347억 원 (2022 Series B 250억 및 후속 투자 포함)",
+    "valuationSummary": "비공개 (2022 Series B 당시 업계 추정 약 840억 원대)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 65,
+    "employeeYear": "2026",
+    "revenueKrw": 26.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-08",
+    "cohort": 3,
+    "year": 2024,
+    "name": "코클",
+    "englishName": "Cochl",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "해양·수중",
+      "공중·드론"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "",
+    "summary": "비언어적 환경음을 실시간 인식·분석하는 사운드 AI 솔루션 '코클 센스(Cochl.Sense)'를 개발한 인공지능 기업입니다. 총성·드론·항공기·수중 음향 탐지를 통해 전장 상황 인식 및 해·공군 감시정찰 체계에 적용되고 있습니다.",
+    "keyProducts": [
+      "사운드 AI 소프트웨어(Cochl.Sense)",
+      "전장·드론 음향 위협 탐지 솔루션",
+      "해양·수중 음향 정찰 AI"
+    ],
+    "tags": [
+      "음향·지뢰탐지",
+      "수중·해양무인",
+      "안티드론"
+    ],
+    "website": "https://www.cochl.ai/",
+    "articles": [
+      {
+        "title": "코클, MADEX 2025서 소리 인식 AI 소프트웨어 '코클 센스' 선보인다... “산업별 환경·요구에 맞춘 맞춤형 제공”",
+        "outlet": "에이빙(AVING)",
+        "date": "2025-05-20",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1800262"
+      },
+      {
+        "title": "소리만 듣고 순식간에 적위치·무기종류 파악…해상전술도 척척 짜줘",
+        "outlet": "한국경제",
+        "date": "2024-11-13",
+        "url": "https://www.hankyung.com/article/2024111397311"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "구 코클리어닷에이아이(Cochlear.ai)에서 사명 변경",
+    "totalFundingKrw": 100,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 100억 원 (언론 보도 기준, THE VC 국내 공시 기준 약 26억)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 29,
+    "employeeYear": "2026",
+    "revenueKrw": 24.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-09",
+    "cohort": 3,
+    "year": 2024,
+    "name": "마키나락스",
+    "englishName": "MakinaRocks",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "해양·수중",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "477850",
+    "region": "서울",
+    "cityDetail": "서울 서초구",
+    "proposedTech": "",
+    "summary": "폐쇄망·온프레미스 환경에 최적화된 엔터프라이즈 AI OS '런웨이(Runway)'와 피지컬 AI 기술을 공급하는 코스닥 상장사입니다. 국방 무기체계용 AI 참모 에이전트, 해군 함정 탑재 온디바이스 AI, 국방 도면 분석 AI 등을 구축하고 있습니다.",
+    "keyProducts": [
+      "엔터프라이즈 AI 플랫폼(Runway)",
+      "국방 무기체계용 AI 에이전트",
+      "국방 도면 검색·분석 AI(DrawX)",
+      "함정 탑재 온디바이스 AI"
+    ],
+    "tags": [
+      "LLM·AI에이전트",
+      "지휘통제·C4I",
+      "암호·보안AI",
+      "상장사"
+    ],
+    "website": "https://www.makinarocks.ai/about/",
+    "articles": [
+      {
+        "title": "'따따블 상장' 마키나락스, 한 달 만에 공모가 하회…스톡옵션 물량도 부담",
+        "outlet": "이데일리",
+        "date": "2026-06-25",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=05635046645485328"
+      },
+      {
+        "title": "국방·전투 분야도 AI 전환…마키나락스, '방산혁신기업' 선정",
+        "outlet": "유니콘팩토리",
+        "date": "2024-09-27",
+        "url": "https://www.unicornfactory.co.kr/article/2024092617212194502"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 5월 20일 코스닥 상장 (종목코드 477850)",
+    "totalFundingKrw": 530,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2026.05 공모 약 395억, 상장 전 VC 누적 약 530억)",
+    "valuationSummary": "시총 약 3,000억 원대 (2026.12 보도 기준, 공모가 기준 약 2,631억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 186,
+    "employeeYear": "2026",
+    "revenueKrw": 112.2,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-10",
+    "cohort": 3,
+    "year": 2024,
+    "name": "퓨리오사에이아이",
+    "englishName": "FuriosaAI",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "전자전·사이버"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "",
+    "summary": "데이터센터 및 엣지용 고성능 AI 추론 반도체(NPU) '레니게이드(RNGD)'와 소프트웨어 스택을 설계하는 팹리스 기업으로, 고전력효율 국산 AI 반도체의 국방 지능화·감시정찰 체계 적용을 추진하고 있다.",
+    "keyProducts": [
+      "AI 추론 가속기 RNGD(레니게이드)",
+      "AI 반도체 WARBOY",
+      "Furiosa SDK 소프트웨어 스택"
+    ],
+    "tags": [
+      "AI반도체·NPU",
+      "LLM·AI에이전트",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://furiosa.ai/",
+    "articles": [
+      {
+        "title": "백준호 퓨리오사AI 대표 “2세대 AI 칩 레니게이드, 매출 1억달러 목표”",
+        "outlet": "조선비즈",
+        "date": "2024-10-06",
+        "url": "https://biz.chosun.com/it-science/ict/2024/10/06/RKIUZIHA7VGOFFBQPRWS3ECROA/"
+      },
+      {
+        "title": "“투자금까지 모았지만 함부로 못 들어가”…K반도체 대어들 IPO 속도조절",
+        "outlet": "매일경제",
+        "date": "2026-10-26",
+        "url": "https://stock.mk.co.kr/news/view/1181384"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 11565,
+    "latestRound": "Series C+",
+    "fundingSummary": "누적 약 1조 1,565억 원 (Series D, 2026.10 8,200억 유치)",
+    "valuationSummary": "기업가치 약 3조 8,000억 원 (2026.10 Series D 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 244,
+    "employeeYear": "2026",
+    "revenueKrw": 57.4,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-11",
+    "cohort": 3,
+    "year": 2024,
+    "name": "옵토웰",
+    "englishName": "Optowell",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "전자전·사이버",
+      "지휘통제·정보(ISR)",
+      "공중·드론"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "전북",
+    "cityDetail": "전북 전주시",
+    "proposedTech": "",
+    "summary": "국내 최초로 수직공진 표면방출 레이저(VCSEL) 상용화에 성공한 광반도체 전문기업으로, 고출력 레이저 다이오드(LD) 칩 및 광소자 기술을 바탕으로 국방 광통신·감시센서 분야로 사업을 확장하고 있다.",
+    "keyProducts": [
+      "수직공진 표면방출 레이저(VCSEL)",
+      "고출력 레이저 다이오드(LD) 칩·바",
+      "광통신·LiDAR용 포토다이오드"
+    ],
+    "tags": [
+      "광통신·레이저",
+      "LiDAR·광학",
+      "이미지·적외선센서"
+    ],
+    "website": "http://www.optowell.com/ko/company01.html?PHPSESSID=6a245420213ab7b87d4d92922636dc75",
+    "articles": [
+      {
+        "title": "원익투자, '옵토웰'에 방산펀드 마수걸이 투자",
+        "outlet": "더벨",
+        "date": "2024-09-19",
+        "url": "https://www.nextunicorn.kr/company/da2fc48fd7088618"
+      },
+      {
+        "title": "전주시, 국방벤처 협약기업과 함께 'K-방산' 경제 영토 확장 가속화",
+        "outlet": "아시아뉴스전북",
+        "date": "2026-02-25",
+        "url": "http://www.mjeonbuk.com/news/articleView.html?idxno=131246"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "투자액 비공개 (Series A, 2024.09 원익투자파트너스 등 참여)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 82,
+    "employeeYear": "2026",
+    "revenueKrw": 110.2,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-12",
+    "cohort": 3,
+    "year": 2024,
+    "name": "웨이브로드",
+    "englishName": "WaveLord",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "전자전·사이버",
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 화성시",
+    "proposedTech": "",
+    "summary": "차세대 화합물 반도체인 질화갈륨(GaN) 에피택시 웨이퍼 원천기술을 보유한 기업으로, 국방 레이더·위성통신·전자전용 고주파(RF) GaN-on-SiC 및 전력반도체용 에피웨이퍼 국산화를 추진하고 있다.",
+    "keyProducts": [
+      "RF용 GaN-on-SiC 에피웨이퍼",
+      "전력반도체용 GaN-on-Si 에피웨이퍼",
+      "LED·microLED 에피웨이퍼"
+    ],
+    "tags": [
+      "GaN·전력반도체",
+      "레이더·RF",
+      "위성통신·안테나"
+    ],
+    "website": "https://www.wavelord.co.kr/",
+    "articles": [
+      {
+        "title": "[현장취재] 화합물반도체 핵심 '에피웨이퍼' 국산화 나선 웨이브로드",
+        "outlet": "신동아",
+        "date": "2025-10-08",
+        "url": "https://shindonga.donga.com/economy/article/all/13/5881150/1"
+      },
+      {
+        "title": "웨이브로드, GaN 웨이퍼 국산화 속도…5개사 퀄 테스트",
+        "outlet": "전자신문",
+        "date": "2025-06-16",
+        "url": "https://www.etnews.com/20250616000212"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 130,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 130억 원 이상 (Series B, 2025년 하반기 130억 유치)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 45,
+    "employeeYear": "2026",
+    "revenueKrw": 36.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-13",
+    "cohort": 3,
+    "year": 2024,
+    "name": "에이유",
+    "englishName": "AU",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "공중·드론",
+      "지상·기동",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "독자적인 고주파 밀리미터파(mmWave) 이미징 레이더 센서 기술을 보유한 기업으로, 국방 드론 및 무인 로봇 체계의 장애물 회피·정밀 탐지용 W대역 레이더 솔루션을 개발·공급하고 있다.",
+    "keyProducts": [
+      "밀리미터파(mmWave) 이미징 레이더",
+      "드론·무인기용 W대역 레이더",
+      "차량용 인캐빈·익스테리어 레이더 센서"
+    ],
+    "tags": [
+      "레이더·RF",
+      "자율비행·주행",
+      "무인차량·UGV",
+      "대전클러스터"
+    ],
+    "website": "https://www.au-sensor.com/ko/",
+    "articles": [
+      {
+        "title": "라이다보다 1.5배 빠른 기술…독자적인 레이더로 국방 드론 기술 선도한다",
+        "outlet": "대전일보",
+        "date": "2024-11-25",
+        "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2168879"
+      },
+      {
+        "title": "대전시, '방산혁신기업 100' 기업 대표 간담회",
+        "outlet": "헬로디디",
+        "date": "2024-10-31",
+        "url": "https://www.hellodd.com/news/articleView.html?idxno=105867"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 투자액 비공개 (Series A, 2022년 서바이벌 투자 7.5억 확보)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 52,
+    "employeeYear": "2026",
+    "revenueKrw": 24.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-14",
+    "cohort": 3,
+    "year": 2024,
+    "name": "포멀웍스",
+    "englishName": "FormalWorks",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "전자전·사이버"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 서초구",
+    "proposedTech": "",
+    "summary": "고신뢰성 소프트웨어 검증 및 확장현실(XR)·디지털 트윈 기술 전문기업으로, 3차원 전장 가시화와 AI 의사결정 지원이 결합된 XR 기반 지능형 이동식 지휘통제 플랫폼을 개발하고 있다.",
+    "keyProducts": [
+      "XR 기반 지능형 이동식 지휘통제 플랫폼",
+      "AR 통합 지휘통제 시스템(HORUS EYE)",
+      "모바일 DID 기반 군부대 출입관리 시스템"
+    ],
+    "tags": [
+      "XR·디지털트윈",
+      "지휘통제·C4I",
+      "유무인복합(MUM-T)",
+      "암호·보안AI"
+    ],
+    "website": "https://www.formalworks.com/",
+    "articles": [
+      {
+        "title": "포멀웍스, 군부대 출입 모바일 신분증 시대 열다",
+        "outlet": "전자신문",
+        "date": "2025-09-16",
+        "url": "https://m.etnews.com/20250916000109?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtOO3M6NzoiZm9yd2FyZCI7czoxMzoid2ViIHRvIG1vYmlsZSI7fQ%3D%3D"
+      },
+      {
+        "title": "[현장+]홀로렌즈 쓰니 군사 작전 현장이 눈앞에…일상에 침투한 메타버스",
+        "outlet": "뉴스토마토",
+        "date": "2022-07-17",
+        "url": "https://www.newstomato.com/readNews.aspx?no=1135100"
+      }
+    ],
+    "foundedYear": 2007,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 31,
+    "employeeYear": "2026",
+    "revenueKrw": 63.5,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-15",
+    "cohort": 3,
+    "year": 2024,
+    "name": "유비파이",
+    "englishName": "UVify",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 관악구",
+    "proposedTech": "",
+    "summary": "자체 개발 비행제어기(FC)와 군집비행·자율비행 AI 기술을 보유한 드론 전문기업으로, 글로벌 드론쇼 기술을 넘어 전술용 군집드론 납품 및 대드론(안티드론) 요격 체계 등 국방 무인기 분야로 사업을 확장하고 있다.",
+    "keyProducts": [
+      "국방 전술용 군집 드론",
+      "대드론(안티드론) 요격 시스템",
+      "PX4 기반 자율비행 제어기·군집 SW"
+    ],
+    "tags": [
+      "군집드론",
+      "안티드론",
+      "자율비행·주행"
+    ],
+    "website": "https://www.uvify.com/ko/discover",
+    "articles": [
+      {
+        "title": "\"공연장서 전장으로\"…유비파이, 군용 드론 300대 납품",
+        "outlet": "이데일리",
+        "date": "2026-12-11",
+        "url": "https://ir.edaily.co.kr/News/Read?d=IN&k=02738806645677536"
+      },
+      {
+        "title": "전파 방해에도 드론 요격…유비파이, 대드론 경연 1위",
+        "outlet": "매일경제",
+        "date": "2026-11-20",
+        "url": "https://stock.mk.co.kr/news/view/1203026"
+      }
+    ],
+    "foundedYear": 2014,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 600,
+    "latestRound": "Series B",
+    "fundingSummary": "확인 투자 약 600억 원+ (Series B, 2026.02 600억·2026.06 네이버 추가 투자 비공개)",
+    "valuationSummary": "기업가치 약 2,000억 원대 (2026 Series B 기준, 약 1억 6,600만 달러)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 77,
+    "employeeYear": "2026",
+    "revenueKrw": 117.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-16",
+    "cohort": 3,
+    "year": 2024,
+    "name": "소나테크",
+    "englishName": "SonarTech",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "해양·수중",
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "부산",
+    "cityDetail": "부산 남구",
+    "proposedTech": "",
+    "summary": "수중 음향 및 소나(SONAR) 원천기술을 기반으로 대잠전용 '다중상태 소노부이'를 국산화한 해양 방산 전문기업으로, 대잠탐색 무인수상정(USV) 임무시스템 및 소해함 음탐기 등 해양 무인·감시 체계를 공급한다.",
+    "keyProducts": [
+      "다중상태 소노부이",
+      "대잠전 무인수상정(USV) 임무시스템",
+      "소해함 음탐기·수중 음향탐지 장비"
+    ],
+    "tags": [
+      "수중·해양무인",
+      "음향·지뢰탐지",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.sonartech.com/?param=company_vision",
+    "articles": [
+      {
+        "title": "소나테크, 잠수함 탐지용 '다중상태 소노부이' 국산화 성공",
+        "outlet": "전자신문",
+        "date": "2025-11-17",
+        "url": "https://www.etnews.com/20251117000107"
+      },
+      {
+        "title": "쿼드자산운용, 딥테크 4곳 한데 담았다...157억 프로젝트펀드 결성",
+        "outlet": "뉴스톱",
+        "date": "2026-09-23",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/47834"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Series A",
+    "fundingSummary": "투자액 비공개 (Series A, 2026 쿼드자산운용 참여)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 40,
+    "employeeYear": "2026",
+    "revenueKrw": 92.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-17",
+    "cohort": 3,
+    "year": 2024,
+    "name": "유뱃",
+    "englishName": "UBATT",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "공중·드론",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "독자적인 균일후막전극(TEP) 기술을 바탕으로 초고에너지밀도 리튬메탈 배터리를 개발하는 기업으로, 군용 드론과 유·무인 복합전투체계(MUM-T) 및 KF-21 전투기용 특수 배터리를 국산화·공급하고 있다.",
+    "keyProducts": [
+      "초고에너지밀도 리튬메탈 배터리",
+      "군용 드론·MUM-T용 특수 배터리",
+      "KF-21 항공기용 배터리"
+    ],
+    "tags": [
+      "고출력배터리",
+      "유무인복합(MUM-T)",
+      "대전클러스터"
+    ],
+    "website": "http://ubatt.co.kr/",
+    "articles": [
+      {
+        "title": "'KF-21' 배터리도 국산화...KAI, '유뱃' 선정",
+        "outlet": "디일렉",
+        "date": "2026-09-10",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=62097"
+      },
+      {
+        "title": "[일렉 스타트업] 유뱃, 방산·항공 배터리로 기업가치 퀀텀점프",
+        "outlet": "디일렉",
+        "date": "2025-08-26",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=39855"
+      }
+    ],
+    "foundedYear": 2016,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 162,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 162억 원 (Series B, 2025.01 90억 유치)",
+    "valuationSummary": "기업가치 600억 원 후반대 (2025 Series B 브릿지 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 57,
+    "employeeYear": "2026",
+    "revenueKrw": 37.5,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-18",
+    "cohort": 3,
+    "year": 2024,
+    "name": "아이티사이언스",
+    "englishName": "I.T.Science",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)",
+      "전자전·사이버"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안양시",
+    "proposedTech": "",
+    "summary": "유·무인 항공기용 항법·영상처리 및 항공전자 통합모듈을 개발하는 방산 전문기업으로, 드론용 보안 스마트 항공전자 슈트와 중고도·군단급 무인기 핵심 전자장비 및 항공기 상태감시시스템(HUMS)을 공급한다.",
+    "keyProducts": [
+      "드론용 보안 스마트 항공전자 슈트",
+      "무인기용 항법·영상처리 시스템",
+      "항공기 상태감시시스템(HUMS)"
+    ],
+    "tags": [
+      "항법·자이로",
+      "암호·보안AI",
+      "자율비행·주행"
+    ],
+    "website": "https://itse.co.kr/business/air.php",
+    "articles": [
+      {
+        "title": "GE에어로, 韓기업과 항공기 상태감시시스템 국내 생산 추진",
+        "outlet": "이데일리",
+        "date": "2025-10-22",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=02571526642335544&mediaCodeNo=257"
+      },
+      {
+        "title": "GE에어로, HUMS 아이티사이언스 통해 생산",
+        "outlet": "파이낸셜뉴스",
+        "date": "2025-10-22",
+        "url": "https://www.fnnews.com/news/202510220914204661"
+      }
+    ],
+    "foundedYear": 2002,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Seed",
+    "fundingSummary": "초기 투자액 비공개 (Seed, 2003.08)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 193,
+    "employeeYear": "2026",
+    "revenueKrw": 820.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-19",
+    "cohort": 3,
+    "year": 2024,
+    "name": "패리티",
+    "englishName": "PARITY",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안양시",
+    "proposedTech": "",
+    "summary": "액화수소 극저온 저장용기 및 연료전지 파워팩 기술을 기반으로 장시간 비행과 저소음 운용이 가능한 전술용 수소 드론 동력 시스템을 개발하는 기업이다. 2024년 액화수소 기업 최초로 방산혁신기업 100(드론 분야)에 선정되었다.",
+    "keyProducts": [
+      "액화수소 드론 파워팩",
+      "극저온 액화수소 드론용기",
+      "다목적 전술드론 추진시스템"
+    ],
+    "tags": [
+      "파워트레인·엔진",
+      "첨단소재·복합재",
+      "시험평가·인증"
+    ],
+    "website": "http://paritycryo.com/",
+    "articles": [
+      {
+        "title": "K-방산 미래 이끈다…패리티, 방산혁신기업 100 프로젝트 선정",
+        "outlet": "매일경제",
+        "date": "2024-09-19",
+        "url": "https://www.mk.co.kr/news/business/11119891"
+      },
+      {
+        "title": "액화수소 전문기업 패리티, '방산혁신기업 100 프로젝트' 선정",
+        "outlet": "머니투데이",
+        "date": "2024-09-19",
+        "url": "https://www.mt.co.kr/industry/2024/09/19/2024091915141652721"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 130,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 130억 원 (Series A 60억 포함)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 23,
+    "employeeYear": "2026",
+    "revenueKrw": 26.5,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-20",
+    "cohort": 3,
+    "year": 2024,
+    "name": "위플로",
+    "englishName": "WEFLO",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "시험·보안·인프라",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "전북",
+    "cityDetail": "전북 전주시",
+    "proposedTech": "",
+    "summary": "한화시스템 사내벤처에서 분사한 피지컬 AI 기반 무인기·모빌리티 비접촉 자동 점검 및 예지정비 플랫폼 기업이다. 2024년 방산혁신기업 100(드론 분야)에 선정되었으며 군 무인기 자동점검 플랫폼 시범사업에서 군사적 유용성 판정을 획득했다.",
+    "keyProducts": [
+      "드론 자동점검 시스템(verti-Pit)",
+      "피지컬 AI 예지정비 플랫폼(FloONE)",
+      "국방 무인기 스마트 기체점검 솔루션"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "시험평가·인증",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "https://weflo.ai/ko/",
+    "articles": [
+      {
+        "title": "위플로, 방산혁신기업 100 선정",
+        "outlet": "지디넷코리아",
+        "date": "2025-02-05",
+        "url": "https://zdnet.co.kr/view/?no=20250205091838"
+      },
+      {
+        "title": "위플로, 방산혁신기업 100 선정…드론 스마트 점검 시스템 개발",
+        "outlet": "AI타임스",
+        "date": "2025-02-05",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=167690"
+      }
+    ],
+    "foundedYear": 2022,
+    "operatingStatus": "영업중",
+    "operatingNote": "한화시스템 사내벤처 분사 설립 (2022)",
+    "totalFundingKrw": 118,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 118억 원 (Series A 55억 포함)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 36,
+    "employeeYear": "2026",
+    "revenueKrw": 26.1,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-21",
+    "cohort": 3,
+    "year": 2024,
+    "name": "삼정오토메이션",
+    "englishName": "Samjung Automation",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "지상·기동",
+      "공중·드론",
+      "우주"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 화성시",
+    "proposedTech": "",
+    "summary": "유도무기 발사대, 광학 짐벌, 위성통신 안테나 등에 적용되는 정밀 서보구동부·제어기 및 자세 안정화 알고리즘을 개발하는 모션 솔루션 기업이다. 2024년 방산혁신기업 100에 선정된 데 이어 2025년 K-휴머노이드 연합 및 2026년 경기국방벤처센터 협약기업으로 참여했다.",
+    "keyProducts": [
+      "방산용 정밀 구동시스템",
+      "서보모터·제어기·슬립링",
+      "광학짐벌·안테나 안정화 구동부"
+    ],
+    "tags": [
+      "정밀모터·구동기",
+      "휴머노이드",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "https://sjautomation.com/",
+    "articles": [
+      {
+        "title": "삼정오토메이션, '경기국방벤처센터' 협약 기업 선정 “K-방산 핵심 구동 기술 국산화 박차”",
+        "outlet": "헬로티",
+        "date": "2026-03-18",
+        "url": "https://www.hellot.net/news/article.html?no=111436"
+      }
+    ],
+    "foundedYear": 1987,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 99,
+    "employeeYear": "2026",
+    "revenueKrw": 207.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-22",
+    "cohort": 3,
+    "year": 2024,
+    "name": "인텔릭스",
+    "englishName": "INTELLICS",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "",
+    "summary": "KF-21 레이더 신호처리 컴퓨터 및 K2 전차·천무 등 핵심 무기체계에 탑재되는 고신뢰성 임베디드 컴퓨팅 시스템(SBC·화력제어·영상처리장치)을 개발·공급하는 기업이다. 2024년 방산혁신기업 100에 선정되었으며 2026년 독일 헨솔트 직수출 합의 및 코스닥 상장 예비심사를 청구했다.",
+    "keyProducts": [
+      "방산용 싱글보드컴퓨터(SBC)",
+      "레이더 신호처리·화력제어 컴퓨터",
+      "상황인식 중앙영상처리장치"
+    ],
+    "tags": [
+      "지휘통제·C4I",
+      "컴퓨터비전·AI감시",
+      "레이더·RF"
+    ],
+    "website": "https://www.intellics.co.kr/",
+    "articles": [
+      {
+        "title": "'방산혁신기업' 인텔릭스, 코스닥 상장 예비심사 신청",
+        "outlet": "중기이코노미",
+        "date": "2026-11-12",
+        "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38467"
+      },
+      {
+        "title": "방사청, 韓 인텔릭스-獨 방산 기업 우선 구매 합의서 체결",
+        "outlet": "SPN 서울평양뉴스",
+        "date": "2026-03-26",
+        "url": "https://www.spnews.co.kr/news/articleView.html?idxno=105748"
+      }
+    ],
+    "foundedYear": 2009,
+    "operatingStatus": "영업중",
+    "operatingNote": "코스닥 상장예비심사 청구 (2026.11)",
+    "totalFundingKrw": null,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "코스닥 상장예심 청구 (2026.11, 외부투자액 비공개)",
+    "valuationSummary": "비공개 (코스닥 상장예심 청구)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 207,
+    "employeeYear": "2026",
+    "revenueKrw": 620.2,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c3-23",
+    "cohort": 3,
+    "year": 2024,
+    "name": "덕산넵코어스",
+    "englishName": "DS Navcours",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "전자전·사이버",
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "266690",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "국방·우주항공 분야의 위성항법(PNT) 수신기, 통합항법시스템(EGI) 및 적 전파교란에 대응하는 항재밍(Anti-Jamming) 솔루션을 독자 개발·공급하는 기업이다. 2024년 방산혁신기업 100에 선정되었으며 2026년 9월 코스닥 시장에 상장했다.",
+    "keyProducts": [
+      "항재밍(Anti-Jamming) 장치",
+      "국방 위성항법수신기(GPS/GNSS)",
+      "통합항법시스템(EGI)"
+    ],
+    "tags": [
+      "항법·자이로",
+      "전자전·재밍",
+      "대전클러스터",
+      "상장사"
+    ],
+    "website": "https://www.navcours.com/kr/sub/ir/pr.php",
+    "articles": [
+      {
+        "title": "항재밍 솔루션기업 덕산넵코어스, 30일 코스닥 신규 상장",
+        "outlet": "매일경제",
+        "date": "2026-09-28",
+        "url": "https://stock.mk.co.kr/news/view/1165935"
+      },
+      {
+        "title": "덕산넵코어스, '방산혁신기업 100'에 선정",
+        "outlet": "가스신문",
+        "date": "2024-09-27",
+        "url": "https://www.gasnews.com/news/articleView.html?idxno=117043"
+      }
+    ],
+    "foundedYear": 2012,
+    "operatingStatus": "피인수/자회사",
+    "operatingNote": "덕산하이메탈 자회사 편입 (2021, 구 넵코어스), 코스닥 상장 (2026.09)",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2026.09, 공모 약 438억)",
+    "valuationSummary": "시총 약 1,250억 원대 (2026.12 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 183,
+    "employeeYear": "2026",
+    "revenueKrw": 485,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c3-24",
+    "cohort": 3,
+    "year": 2024,
+    "name": "버넥트",
+    "englishName": "VIRNECT",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "군수·시험/인프라",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "438700",
+    "region": "서울",
+    "cityDetail": "서울 용산구",
+    "proposedTech": "",
+    "summary": "산업용 확장현실(XR), 디지털 트윈 및 피지컬 AI 기반 원격협업·정비·교육훈련 솔루션을 제공하는 코스닥 상장사다. 2024년 XR·디지털트윈 분야 최초로 방산혁신기업 100(3기)에 선정되어 국방 MRO 및 훈련 체계를 고도화하고 있다.",
+    "keyProducts": [
+      "국방 XR 정비·교육훈련 솔루션",
+      "산업용 디지털 트윈 플랫폼",
+      "AI·AR 기반 원격협업 솔루션(VIRNECT Remote)"
+    ],
+    "tags": [
+      "XR·디지털트윈",
+      "합성데이터·M&S",
+      "상장사"
+    ],
+    "website": "https://virnect.com/en/news/2026-1000-579",
+    "articles": [
+      {
+        "title": "버넥트, XR·디지털트윈 기술로 '방산혁신기업 100' 선정",
+        "outlet": "헬로티",
+        "date": "2024-09-23",
+        "url": "https://www.hellot.net/mobile/article.html?no=93763"
+      },
+      {
+        "title": "버넥트, VR·AR 기술로 '방산혁신기업 100 프로젝트' 선정",
+        "outlet": "디지털투데이",
+        "date": "2024-09-23",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=534500"
+      }
+    ],
+    "foundedYear": 2016,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 400,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2023.07, 상장전 VC 누적 약 400억 / 공모 약 307억)",
+    "valuationSummary": "시총 약 210억 원대 (2026.12 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 88,
+    "employeeYear": "2026",
+    "revenueKrw": 31,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-25",
+    "cohort": 3,
+    "year": 2024,
+    "name": "이오시스템",
+    "englishName": "EOSystem",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "공중·드론"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "인천",
+    "cityDetail": "인천 서구",
+    "proposedTech": "",
+    "summary": "야간투시경·열영상관측장비 및 무인플랫폼용 지능형 3축 안정화 전자광학·적외선(EO/IR) 통합시스템을 개발·생산하는 방산 광학 전문기업(2026년 1월 이오에스티로 사명 변경)이다. 2024년 방산혁신기업 100(소부장 분야)에 선정되었다.",
+    "keyProducts": [
+      "3축 안정화 EO/IR 통합시스템",
+      "야간투시경·열영상관측장비",
+      "무인체계용 지능형 영상획득장치"
+    ],
+    "tags": [
+      "이미지·적외선센서",
+      "LiDAR·광학",
+      "유무인복합(MUM-T)"
+    ],
+    "website": "http://www.eosystem.com/eng/",
+    "articles": [
+      {
+        "title": "이오시스템, 소·부·장 분야의 잠재력 뛰어나 '방산혁신기업 100' 선정",
+        "outlet": "뉴스투데이",
+        "date": "2024-12-12",
+        "url": "https://www.news2day.co.kr/article/20241212500117"
+      },
+      {
+        "title": "이오시스템, '이오에스티(EOST)'로 사명 변경…글로벌 시장 향한 성장 전략 본격화",
+        "outlet": "뉴스투데이",
+        "date": "2026-01-06",
+        "url": "https://m.news2day.co.kr/article/20260106500286"
+      }
+    ],
+    "foundedYear": 1979,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 1월 '(주)이오에스티(EOST)'로 사명 변경",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 246,
+    "employeeYear": "2026",
+    "revenueKrw": 1056.5,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c3-26",
+    "cohort": 3,
+    "year": 2024,
+    "name": "휴라",
+    "englishName": "HURA",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "전자전·사이버",
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "",
+    "summary": "ETRI 출신 연구진이 주축이 되어 설립한 전파 감시·방향탐지·GNSS 교란 감시 및 AI 기반 전자기 스펙트럼 관리 전문기업이다. 2024년 방산혁신기업 100에 선정되어 전파·AI 융합 대드론 및 전자전 대응 사업을 확대하고 있다.",
+    "keyProducts": [
+      "전파감시·방향탐지 시스템",
+      "AI 전자기 스펙트럼 관리 솔루션",
+      "전파·AI 기반 대드론(Anti-Drone) 시스템"
+    ],
+    "tags": [
+      "레이더·RF",
+      "안티드론",
+      "전자전·재밍",
+      "대전클러스터"
+    ],
+    "website": "https://www.hura.co.kr/",
+    "articles": [
+      {
+        "title": "대전 솔탑, 에이유, 휴라 등 7곳 방산혁신 100대기업 선정",
+        "outlet": "KPI뉴스",
+        "date": "2024-09-26",
+        "url": "https://kpinews.kr/newsView/1065598879406418"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": 63.3,
+    "projectGrantSummary": "방산혁신기업 100 전용지원사업 협약 (총사업비 약 63.3억 원, 2025.12~2030.11)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 38,
+    "employeeYear": "2026",
+    "revenueKrw": 30.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c3-27",
+    "cohort": 3,
+    "year": 2024,
+    "name": "삼영기계",
+    "englishName": "Samyoung Machinery",
+    "officialField": "기타",
+    "inferredField": "기타",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "지상·기동",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "충남",
+    "cityDetail": "충남 공주시",
+    "proposedTech": "",
+    "summary": "국내 최초로 바인더 분사 방식 샌드 3D 프린터를 국산화하고 상륙돌격장갑차용 엔진 블록·실린더 헤드 등 방산 특수목적 엔진 부품을 제조하는 기업이다. 2024년 제3기 방산혁신기업 100에 선정되었다.",
+    "keyProducts": [
+      "방산 특수엔진 실린더 헤드·블록",
+      "바인더젯 샌드 3D 프린터",
+      "금속·사형 주조 방산부품"
+    ],
+    "tags": [
+      "파워트레인·엔진",
+      "첨단소재·복합재",
+      "3D프린팅·주조"
+    ],
+    "website": "https://www.sym.co.kr/sub/sub05_01.php?mode=view&idx=28&category=",
+    "articles": [
+      {
+        "title": "[인터몰드 2025] 삼영기계, 방위산업 분야 신사업 확대",
+        "outlet": "철강금속신문",
+        "date": "2025-03-12",
+        "url": "https://www.snmnews.com/news/articleView.html?idxno=549333"
+      },
+      {
+        "title": "[인터뷰] 삼영기계, 주조에 '3D프린팅'…다품종 소량 생산 시대 해법",
+        "outlet": "페로타임즈",
+        "date": "2026-03-24",
+        "url": "https://www.ferrotimes.com/news/articleView.html?idxno=46998"
+      }
+    ],
+    "foundedYear": 1993,
+    "operatingStatus": "영업중",
+    "operatingNote": "1975년 삼영기계공업사 창업 (1993년 법인 설립)",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 59,
+    "employeeYear": "2026",
+    "revenueKrw": 230,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-01",
+    "cohort": 4,
+    "year": 2025,
+    "name": "스텝랩",
+    "englishName": "STEPLab",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "국방위성 임무 성능향상을 위한 발사 진동/충격 완화 및 궤도 미소진동 저감 핵심장치 기술개발",
+    "summary": "우주용 메커니즘 전문 딥테크 기업으로, 인공위성 발사 시 극심한 진동·충격을 완화하고 궤도상 미소진동을 억제하는 핵심 진동저감 및 분리장치를 개발·공급한다. 다목적실용위성 7호와 군정찰위성 1호 등에 기술을 적용하며 차세대 국방위성의 임무 성능 향상에 기여하고 있다.",
+    "keyProducts": [
+      "위성 발사 진동·충격 완화 장치",
+      "궤도 미소진동 저감 장치",
+      "진동저감형 위성 분리·사출장치"
+    ],
+    "tags": [
+      "초소형위성",
+      "우주추진·발사체",
+      "첨단소재·복합재",
+      "대전클러스터"
+    ],
+    "website": "https://www.steplab.co.kr/",
+    "articles": [
+      {
+        "title": "스텝랩, '방산혁신기업 100' 선정···우주 진동저감 기술 인정",
+        "outlet": "헬로디디",
+        "date": "2025-12-04",
+        "url": "https://www.hellodd.com/news/articleView.html?idxno=110135"
+      },
+      {
+        "title": "스텝랩, 2025년 4기 방산혁신기업 100에 최종 선정",
+        "outlet": "고양신문",
+        "date": "2025-12-04",
+        "url": "https://www.mygoyang.com/news/articleView.html?idxno=86848"
+      }
+    ],
+    "foundedYear": 2021,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 110,
+    "latestRound": "Series A",
+    "fundingSummary": "시리즈 A 총 110억 원 유치 (2026.07 클로징, 초기 시드 금액 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 31,
+    "employeeYear": "2026",
+    "revenueKrw": 24.1,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-02",
+    "cohort": 4,
+    "year": 2025,
+    "name": "극동통신",
+    "englishName": "KDT Inc.",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주",
+      "해양·수중",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "충남",
+    "cityDetail": "충남 논산시",
+    "proposedTech": "위성용 초경량 3단 전개형 메쉬 안테나 기술 개발",
+    "summary": "초고주파(RF) 및 안테나 원천기술을 바탕으로 해상·지상·위성용 레이더 및 전자전 안테나를 개발·생산하는 방산 강소기업이다. 해외 의존도가 높았던 위성용 초경량 3단 전개형 메쉬 안테나 및 우주급 금도금 메쉬 원단의 국산화를 추진하고 있다.",
+    "keyProducts": [
+      "위성용 초경량 전개형 메쉬 안테나",
+      "함정·해안감시 레이더 안테나",
+      "지상감시 및 저고도 탐지 레이더 안테나",
+      "군위성통신(ANASIS-II) 단말 안테나"
+    ],
+    "tags": [
+      "위성통신·안테나",
+      "레이더·RF",
+      "저궤도위성",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.kdtinc.co.kr/kr/main.php",
+    "articles": [
+      {
+        "title": "논산 강소기업 극동통신, '방산혁신기업 100' 선정",
+        "outlet": "아시아경제",
+        "date": "2025-12-16",
+        "url": "https://view.asiae.co.kr/article/2025121615243378001"
+      },
+      {
+        "title": "논산시 강소기업 '극동통신', 2025 '방산혁신기업 100' 선정",
+        "outlet": "굿모닝경제",
+        "date": "2025-12-17",
+        "url": "https://www.goodkyung.com/news/articleView.html?idxno=278859"
+      }
+    ],
+    "foundedYear": 1993,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 95,
+    "employeeYear": "2026",
+    "revenueKrw": 229.3,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-03",
+    "cohort": 4,
+    "year": 2025,
+    "name": "나라스페이스테크놀로지",
+    "englishName": "Nara Space Technology",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "478340",
+    "region": "서울",
+    "cityDetail": "서울 영등포구",
+    "proposedTech": "초소형위성을 이용한 우주 자산 모니터링 및 보호 기술 개발",
+    "summary": "초소형 인공위성의 설계·제작부터 발사, 관제, 위성영상 분석까지 수직계열화한 뉴스페이스 풀스택 기업이다. 궤도상에서 아군 위성을 보호하고 비정상 접근 위협을 감시·대응하는 초소형위성 기반 우주자산 모니터링 기술을 개발하고 있다.",
+    "keyProducts": [
+      "옵저버(Observer) 초소형 지구관측 위성",
+      "나르샤(NarSha) 초분광 위성",
+      "초소형위성 표준 플랫폼(6U·12U·16U)",
+      "자율 근접운용 우주자산 모니터링 체계"
+    ],
+    "tags": [
+      "초소형위성",
+      "저궤도위성",
+      "위성영상·GEOINT",
+      "상장사"
+    ],
+    "website": "https://naraspace.com/ko/contact",
+    "articles": [
+      {
+        "title": "나라스페이스, '방산혁신기업 100' 우주 분야 선정",
+        "outlet": "파이낸셜뉴스",
+        "date": "2025-12-16",
+        "url": "https://busan.fnnews.com/news/202512161312014982"
+      },
+      {
+        "title": "'코스닥 데뷔' 나라스페이스테크놀로지, 상장 첫날 '따블' 찍었다",
+        "outlet": "매일경제",
+        "date": "2025-12-17",
+        "url": "https://www.mk.co.kr/news/stock/11493965"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "2025년 12월 17일 코스닥 기술특례상장",
+    "totalFundingKrw": 335,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2025.12, 공모 약 284억 / 상장 전 VC 누적 약 335억)",
+    "valuationSummary": "상장사(KOSDAQ, 공모 시총 약 1,900억 / 시세 1,000억 원대)",
+    "projectGrantAmountKrw": 50,
+    "projectGrantSummary": "국비 50억 원 (총사업비 약 67억, 2026.09~2030.12 초소형위성 우주자산 보호)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 113,
+    "employeeYear": "2026",
+    "revenueKrw": 132.4,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-04",
+    "cohort": 4,
+    "year": 2025,
+    "name": "스페이스맵",
+    "englishName": "SpaceMAP",
+    "officialField": "우주",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 마포구",
+    "proposedTech": "AI 기반 적대적 위성 조기 탐지 및 신속대응 시스템 기술 개발",
+    "summary": "보로노이 다이어그램 기반 시공간 AI 추론 엔진을 바탕으로 실시간 우주상황인식(SSA) 및 우주교통관리(STM) 솔루션을 제공하는 기업이다. AI 기반 적대적 위성 조기 탐지 및 신속대응 시스템을 통해 국방 우주영역인식 역량을 고도화하고 있다.",
+    "keyProducts": [
+      "AstroOne 우주교통관리(STM) 플랫폼",
+      "AI 적대적 위성 조기 탐지·신속대응 시스템",
+      "보로노이 시공간 AI 추론 엔진"
+    ],
+    "tags": [
+      "저궤도위성",
+      "위성영상·GEOINT",
+      "지휘통제·C4I",
+      "LLM·AI에이전트"
+    ],
+    "website": "https://www.spacemap42.com/",
+    "articles": [
+      {
+        "title": "'우주영역인식' 스페이스맵, 방산혁신기업 100 선정",
+        "outlet": "지디넷코리아",
+        "date": "2025-12-18",
+        "url": "https://zdnet.co.kr/view/?no=20251218105331"
+      },
+      {
+        "title": "방산혁신기업100, 미래 전장을 이끌 21개 기업 선정",
+        "outlet": "굿모닝충청",
+        "date": "2025-12-17",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=436790"
+      }
+    ],
+    "foundedYear": 2021,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Seed",
+    "fundingSummary": "Seed 투자 유치 (2023.09, 금액 비공개 / 딥테크 팁스 선정)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 18,
+    "employeeYear": "2026",
+    "revenueKrw": 3.4,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-05",
+    "cohort": 4,
+    "year": 2025,
+    "name": "텔레픽스",
+    "englishName": "TelePIX",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 영등포구",
+    "proposedTech": "국방 의사결정 지원을 위한 위성영상 및 멀티모달 데이터 분석용 AI 챗봇 시스템 (SatCHAT)",
+    "summary": "인공위성 광학 탑재체 개발부터 위성영상 특화 AI 분석 솔루션까지 통합 제공하는 우주 AI 기업이다. 멀티 에이전트 오케스트레이션 기반의 SatCHAT을 통해 국방 의사결정을 지원하는 위성영상·멀티모달 데이터 분석 AI 챗봇 체계를 구축하고 있다.",
+    "keyProducts": [
+      "SatCHAT(샛챗) 위성영상 에이전틱 AI 플랫폼",
+      "PIXIE(픽시) 위성 전용 AI 검색 모델",
+      "초고해상도 위성 광학 탑재체"
+    ],
+    "tags": [
+      "위성영상·GEOINT",
+      "초소형위성",
+      "LLM·AI에이전트",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.telepix.ai/ko/",
+    "articles": [
+      {
+        "title": "텔레픽스, '방산혁신기업 100' 선정… \"위성 기반 국방 AI 고도화\"",
+        "outlet": "유니콘팩토리",
+        "date": "2025-12-05",
+        "url": "https://www.unicornfactory.co.kr/article/2025120510204461424"
+      },
+      {
+        "title": "하늘을 넘어 우주를 지키는 우주의 파수꾼, 텔레픽스",
+        "outlet": "대한민국 정책브리핑",
+        "date": "2026-06-10",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148966232"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "2026년 4월 코스닥 상장 예비심사 청구 후 2026년 8월 자진 철회",
+    "totalFundingKrw": 500,
+    "latestRound": "Pre-IPO",
+    "fundingSummary": "누적 약 500억 원 (2026.03 Pre-IPO 150억 원 포함)",
+    "valuationSummary": "기업가치 약 1,600억~2,500억 원대 거론 (2026 Pre-IPO 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 103,
+    "employeeYear": "2026",
+    "revenueKrw": 49,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-06",
+    "cohort": 4,
+    "year": 2025,
+    "name": "인텔리빅스",
+    "englishName": "IntelliVIX",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "420610",
+    "region": "서울",
+    "cityDetail": "서울 서초구",
+    "proposedTech": "악시정 및 오감지 극복을 위한 게이티드 이미징 기술과 생성형 AI(VLM) 기술이 융합된 영상감시 기술",
+    "summary": "컴퓨터 비전과 생성형 AI(VLM) 기반의 지능형 영상분석 및 관제 전문 코스닥 상장사다. 안개·폭우 등 악시정에서도 선명한 영상을 획득하는 게이티드 이미징과 VLM을 융합해 GOP·해안 경계용 전천후 AI 영상감시 기술을 개발하고 있다.",
+    "keyProducts": [
+      "Gen AMS 차세대 AI 영상관제 솔루션",
+      "게이티드 이미징·VLM 융합 감시시스템",
+      "VIXcam/VIXone 엣지 AI 영상분석 단말"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "LLM·AI에이전트",
+      "지휘통제·C4I",
+      "상장사"
+    ],
+    "website": "https://www.intellivix.ai/company/inquiry/location",
+    "articles": [
+      {
+        "title": "인텔리빅스, '방산혁신기업 100' 선정… \"국방AI 선도할것\"",
+        "outlet": "뉴시스",
+        "date": "2025-12-16",
+        "url": "https://mobile.newsis.com/view/NISX20251216_0003443446"
+      },
+      {
+        "title": "인텔리빅스, 30일 코스닥 상장…13년 연속 흑자",
+        "outlet": "연합뉴스TV",
+        "date": "2026-10-16",
+        "url": "https://www.yonhapnewstv.co.kr/news/AKR20261016150833XRb"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "구 사명 일리시스(2017년 사명 변경), 2026년 10월 30일 코스닥 상장",
+    "totalFundingKrw": 89,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2026.10, 공모 225억 / 상장 전 Pre-IPO 약 89억 확인)",
+    "valuationSummary": "상장사(KOSDAQ, 공모가 기준 시총 약 1,020억 원)",
+    "projectGrantAmountKrw": 62,
+    "projectGrantSummary": "총 연구비 62억 원 (2026.09~2029.08 차세대 국방 AI 영상감시 플랫폼)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 153,
+    "employeeYear": "2026",
+    "revenueKrw": 466.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-07",
+    "cohort": 4,
+    "year": 2025,
+    "name": "데이터메이커",
+    "englishName": "datamaker",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "공중·드론"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "온디바이스 멀티모달 비학습 객체인식 기술 및 AI기반 감시정찰 & 전투피해평가 지원 시스템",
+    "summary": "AI 학습 데이터 구축 및 MLOps 플랫폼 '시냅스'를 보유한 대전 소재 국방 AI 전문 기업이다. 사전 학습 없이도 표적을 식별하는 온디바이스 멀티모달 객체인식 기술과 드론 연동 전장 감시정찰·전투피해평가 지원 시스템을 개발하고 있다.",
+    "keyProducts": [
+      "시냅스(Synapse) AI 데이터·MLOps 플랫폼",
+      "온디바이스 멀티모달 비학습 객체인식 모듈",
+      "AI 기반 감시정찰·전투피해평가 지원 시스템"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "합성데이터·M&S",
+      "지휘통제·C4I",
+      "대전클러스터"
+    ],
+    "website": "https://www.datamaker.io/ko/company/about",
+    "articles": [
+      {
+        "title": "데이터메이커, '2025 방산혁신기업 100' 선정",
+        "outlet": "전자신문",
+        "date": "2025-12-08",
+        "url": "https://www.etnews.com/20251208000157"
+      },
+      {
+        "title": "데이터메이커, '2025 방산혁신기업 100' 선정… 최대 50억 원 규모 국방 R&D 지원",
+        "outlet": "디지털타임스",
+        "date": "2025-12-08",
+        "url": "https://www.dt.co.kr/article/12033857"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Seed",
+    "fundingSummary": "초기 Seed 투자 유치 (금액 비공개, 100억 원대 투자유치 및 IPO 추진)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 56,
+    "employeeYear": "2026",
+    "revenueKrw": 56.6,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-08",
+    "cohort": 4,
+    "year": 2025,
+    "name": "부전전자",
+    "englishName": "Bujeon",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안산시",
+    "proposedTech": "저공비행 드론 탐지를 위한 AI 음향영상추적 기술개발",
+    "summary": "초소형 정밀 음향 부품 제조 역량에 청각 지능 AI(AI-Ear) 기술을 접목해 안티드론 솔루션을 개발하는 기업이다. 소형·저공비행 드론의 음향을 실시간으로 탐지·식별하고 위치를 추정해 영상 추적과 연동하는 대드론 체계를 구축하고 있다.",
+    "keyProducts": [
+      "AI-Ear 지능형 음향 드론 탐지 시스템",
+      "저공비행 드론 음향영상추적 솔루션",
+      "초소형 정밀 음향·진동 부품"
+    ],
+    "tags": [
+      "안티드론",
+      "음향·지뢰탐지",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://www.bujeon.com/",
+    "articles": [
+      {
+        "title": "방사청, 스텝랩·텔레픽스 등 방산혁신기업 21곳 추가 선정",
+        "outlet": "뉴시스",
+        "date": "2025-12-16",
+        "url": "https://mobile.newsis.com/view/NISX20251216_0003442938"
+      },
+      {
+        "title": "[장병철 칼럼] 지능형 음향센서의 대드론 가치와 진화 - 전장의 귀, 드론 탐지를 위한 음향영상추적 기술",
+        "outlet": "조선일보(BEMIL)",
+        "date": "2026-01-28",
+        "url": "https://bemil.chosun.com/nbrd/bbs/view.html?b_bbs_id=10158&branch=&pn=1&num=6882"
+      }
+    ],
+    "foundedYear": 1994,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 144,
+    "employeeYear": "2026",
+    "revenueKrw": 2769,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c4-09",
+    "cohort": 4,
+    "year": 2025,
+    "name": "마크애니",
+    "englishName": "MarkAny",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "전자전·사이버"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 중구",
+    "proposedTech": "통합 정보 지휘결심을 위한 군영상 기반 상황분석 및 고속 상황 검색 기술 \"SEEKER\"",
+    "summary": "정보보안 및 AI 영상분석 전문 소프트웨어 기업으로, 군 C4I 체계 정보보안과 지능형 전장 영상 분석 솔루션을 공급한다. 방대한 군 감시 영상에서 작전 상황을 실시간 분석하고 특정 객체와 장면을 초고속 검색해 지휘결심을 지원하는 'SEEKER' 기술을 개발하고 있다.",
+    "keyProducts": [
+      "SEEKER 군영상 상황분석·고속검색 AI",
+      "스크린 트레이서(Screen Tracer) 국방 보안 솔루션",
+      "AI 기반 지능형 영상관제 및 워터마킹"
+    ],
+    "tags": [
+      "컴퓨터비전·AI감시",
+      "암호·보안AI",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.markany.com/markanynews/?bmode=view&idx=169145940",
+    "articles": [
+      {
+        "title": "마크애니, '방산혁신기업 100' 선정...\"국방 AI 선도\"",
+        "outlet": "지디넷코리아",
+        "date": "2025-12-19",
+        "url": "https://zdnet.co.kr/view/?no=20251219173608"
+      },
+      {
+        "title": "마크애니, 국방 C4I체계 고도화 발전 세미나 참가…'스크린 트레이서'로 군 정보보안 기술력 입증",
+        "outlet": "마크애니",
+        "date": "2025-05-13",
+        "url": "https://www.markany.com/markanynews/?bmode=view&idx=163758306"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "2024년 3월 세토피아 DLP·보안USB 사업부 인수",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부 VC 누적 비공개 / 자체매출 운영 (2001년 약 100억 원 외자유치 이력)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 179,
+    "employeeYear": "2026",
+    "revenueKrw": 227.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-10",
+    "cohort": 4,
+    "year": 2025,
+    "name": "써로마인드",
+    "englishName": "Surromind",
+    "officialField": "인공지능",
+    "inferredField": "인공지능",
+    "productCategory": "국방 AI·지휘통제(C4ISR)",
+    "domains": [
+      "군수·시험/인프라",
+      "지상·기동"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 관악구",
+    "proposedTech": "LLM 기반 군수 및 전투 차량 AI 정비시스템 개발",
+    "summary": "제조·엔터프라이즈 특화 AI 기술을 국방 MRO 영역으로 확장한 인공지능 전문 기업이다. LLM과 멀티 AI 에이전트를 결합해 군수·전투차량의 고장 원인을 진단하고 잔여수명 예측 및 정비 가이드를 제공하는 예측 정비 시스템을 개발하고 있다.",
+    "keyProducts": [
+      "LLM 기반 군수·전투차량 AI 정비시스템",
+      "예지정비 4대 AI 에이전트(분석·진단·예측·가이드)",
+      "제조·국방 MRO 특화 AI 플랫폼"
+    ],
+    "tags": [
+      "LLM·AI에이전트",
+      "지휘통제·C4I",
+      "시험평가·인증"
+    ],
+    "website": "https://surromind.ai/",
+    "articles": [
+      {
+        "title": "써로마인드 '방산혁신기업 100' 선정… AI가 전차 소리 듣고 수리법 알려준다",
+        "outlet": "뉴스와이어",
+        "date": "2025-12-17",
+        "url": "https://www.newswire.co.kr/newsRead.php?no=1025594"
+      },
+      {
+        "title": "방산혁신기업100, 미래 전장을 이끌 21개 기업 선정",
+        "outlet": "굿모닝충청",
+        "date": "2025-12-17",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=436790"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "2020년 '써로마인드로보틱스'에서 '써로마인드'로 사명 변경",
+    "totalFundingKrw": 60,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 60억 원 (2024.11 Series A 50억 포함)",
+    "valuationSummary": "비공개 (2027년 코스닥 상장 추진)",
+    "projectGrantAmountKrw": 40,
+    "projectGrantSummary": "총사업비 약 40억 원 (2026.09~2028.12 AI Agent 기반 차량 예측 정비 시스템)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 70,
+    "employeeYear": "2026",
+    "revenueKrw": 23.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-11",
+    "cohort": 4,
+    "year": 2025,
+    "name": "아이쓰리시스템",
+    "englishName": "i3system",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "지상·기동",
+      "우주"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "214430",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "환경적 비가시성 극복을 위한 근적외선 게이트 모드 AI 기반 영상장비 기술",
+    "summary": "국내 유일의 냉각형·비냉각형 적외선 영상센서 양산 역량을 갖춘 국방 센서·반도체 전문 코스닥 상장사다. K2 전차와 현궁 등에 핵심 검출기를 공급하며, 악천후 비가시성을 극복하는 근적외선 게이트 모드 AI 기반 영상장비 기술을 개발하고 있다.",
+    "keyProducts": [
+      "냉각형·비냉각형 적외선 영상센서(검출기)",
+      "근적외선 게이트 모드 AI 영상장비",
+      "방산용 열상조준경 및 유도무기 탐색기용 검출기"
+    ],
+    "tags": [
+      "이미지·적외선센서",
+      "컴퓨터비전·AI감시",
+      "대전클러스터",
+      "상장사"
+    ],
+    "website": "http://i3system.com/",
+    "articles": [
+      {
+        "title": "대전방산기업 7개사, 2025년 '방산혁신기업 100' 선정",
+        "outlet": "스트레이트뉴스",
+        "date": "2025-12-05",
+        "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=288535"
+      },
+      {
+        "title": "아이쓰리시스템, 해외 방산업체와 618억1992만원 규모 적외선 검출기 조립체 공급계약",
+        "outlet": "디지털투데이",
+        "date": "2026-10-01",
+        "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=704436"
+      }
+    ],
+    "foundedYear": 1998,
+    "operatingStatus": "영업중",
+    "operatingNote": "2015년 7월 30일 코스닥 상장",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2015.07, 공모 약 180억)",
+    "valuationSummary": "시총 약 3,800억~3,950억 원대 (KOSDAQ 시세 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 507,
+    "employeeYear": "2025",
+    "revenueKrw": 1242.8,
+    "revenueYear": "2025",
+    "companyScale": "중견기업"
+  },
+  {
+    "id": "c4-12",
+    "cohort": 4,
+    "year": 2025,
+    "name": "딥엑스",
+    "englishName": "DEEPX",
+    "officialField": "반도체",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "지휘통제·정보(ISR)",
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "고정밀 초저전력 AI 반도체를 활용한 국방 혁신기술 개발 및 국산화",
+    "summary": "초저전력·고성능 엣지 AI 반도체(NPU) 설계 팹리스 기업으로, 온디바이스 AI 칩 'DX-M1'과 차세대 'DX-M2'를 개발하고 있습니다. 방산혁신기업 100(반도체 분야)에 선정되어 초저전력 AI 반도체를 활용한 국방 감시정찰 및 무인체계 국산화를 추진하고 있습니다.",
+    "keyProducts": [
+      "DX-M1 NPU 모듈",
+      "DX-M2 차세대 AI 반도체",
+      "초저전력 온디바이스 AI 솔루션"
+    ],
+    "tags": [
+      "AI반도체·NPU",
+      "컴퓨터비전·AI감시",
+      "유무인복합(MUM-T)",
+      "자율비행·주행"
+    ],
+    "website": "https://challenge.deepx.ai/",
+    "articles": [
+      {
+        "title": "딥엑스, '방산 혁신기업 100' 선정",
+        "outlet": "전자신문",
+        "date": "2025-12-15",
+        "url": "https://www.etnews.com/20251215000219"
+      },
+      {
+        "title": "수출입은행, 딥엑스에 200억원 직접투자…“피지컬 AI로 보폭 넓힌다”",
+        "outlet": "헤럴드경제",
+        "date": "2026-12-14",
+        "url": "https://biz.heraldcorp.com/article/10968994"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 3430,
+    "latestRound": "Series C+",
+    "fundingSummary": "누적 약 3,430억 원 이상 (Series A~C 1,360억 + 2026 Series D 멀티클로징 2,070억+)",
+    "valuationSummary": "기업가치 약 2조 8,500억 원 (2026 Series D 프리머니)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 139,
+    "employeeYear": "2026",
+    "revenueKrw": 33.2,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-13",
+    "cohort": 4,
+    "year": 2025,
+    "name": "라이온로보틱스",
+    "englishName": "Raion Robotics",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "지상·휴머노이드 로봇",
+    "domains": [
+      "지상·기동",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "군집 정보 수집 및 AI를 이용한 통합형 사족보행 로봇 통솔 시스템 구축",
+    "summary": "KAIST 교원 창업 기업으로 강화학습 기반 고기동 사족보행 로봇 '라이보(RAIBO)' 시리즈를 개발하고 있습니다. 방산혁신기업 100에 선정되어 군집 정보 수집 및 AI 기반 통합 사족보행 로봇 통솔 시스템을 구축하고 있습니다.",
+    "keyProducts": [
+      "사족보행 로봇 라이보2(RAIBO2)",
+      "차세대 사족보행 로봇 라이보3",
+      "AI 군집 로봇 통솔 시스템"
+    ],
+    "tags": [
+      "사족보행",
+      "유무인복합(MUM-T)",
+      "자율비행·주행",
+      "대전클러스터"
+    ],
+    "website": "https://raionrobotics.com/",
+    "articles": [
+      {
+        "title": "방사청, 스텝랩·텔레픽스·라이온로보틱스·센서뷰 등 방산혁신기업 21곳 추가 선정",
+        "outlet": "문화일보",
+        "date": "2025-12-16",
+        "url": "https://www.munhwa.com/article/11554602"
+      },
+      {
+        "title": "라이온로보틱스 \"사족로봇 200대 목표…한화와 협력 지속\"",
+        "outlet": "이데일리",
+        "date": "2026-12-09",
+        "url": "https://ir.edaily.co.kr/News/Read?d=IN&k=03444006645677208"
+      }
+    ],
+    "foundedYear": 2023,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 230,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 230억 원 이상 (2025.09 Series A 230억, 2026 Series B 추진 중)",
+    "valuationSummary": "기업가치 약 1,000억 원 (2025 Series A, 2026 Series B 희망밸류 6,000억대)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 69,
+    "employeeYear": "2026",
+    "revenueKrw": 10.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-14",
+    "cohort": 4,
+    "year": 2025,
+    "name": "삼현",
+    "englishName": "Samhyun",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "지상·기동",
+      "공중·드론",
+      "해양·수중"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "437730",
+    "region": "경남",
+    "cityDetail": "경남 창원시",
+    "proposedTech": "AI 원격진단(예측) 솔루션이 적용된 일체형 Dual 3-IN-1 전동식 파워트레인(EPT) 기술",
+    "summary": "모터·제어기·감속기를 통합한 3-in-1 모션 컨트롤 전문기업으로 천궁-Ⅱ 레이더 구동유니트 및 EOTS 구동 모듈 등 핵심 방산 부품을 공급하고 있습니다. 방산혁신기업 100에 선정되어 AI 원격진단 기반 일체형 Dual 3-in-1 전동식 파워트레인(EPT)과 무인차량 공용 플랫폼 '호플론'을 고도화하고 있습니다.",
+    "keyProducts": [
+      "Dual 3-in-1 전동식 파워트레인(EPT)",
+      "무인차량 공용 플랫폼 호플론(HOPLON)",
+      "천궁-Ⅱ 다기능레이더 구동유니트"
+    ],
+    "tags": [
+      "파워트레인·엔진",
+      "정밀모터·구동기",
+      "무인차량·UGV",
+      "상장사"
+    ],
+    "website": "https://www.samhyun.co.kr/communication/directions",
+    "articles": [
+      {
+        "title": "삼현, '방산혁신기업 100' 4기 로봇 분야 선정",
+        "outlet": "뉴스핌",
+        "date": "2025-12-12",
+        "url": "https://www.newspim.com/news/view/20251212000112"
+      },
+      {
+        "title": "삼현, 이라크향 '천궁-Ⅱ' 핵심 구동 모듈 수주",
+        "outlet": "이데일리",
+        "date": "2026-03-31",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03319366645388896"
+      }
+    ],
+    "foundedYear": 1988,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2024.03, 공모 600억 / 2025.10 CB 485억 발행)",
+    "valuationSummary": "시총 약 2조 6,000억 원대 (2026.12 시장 기준, 상장시 3,171억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 316,
+    "employeeYear": "2025",
+    "revenueKrw": 950.4,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-15",
+    "cohort": 4,
+    "year": 2025,
+    "name": "케이알엠",
+    "englishName": "KRM",
+    "officialField": "로봇",
+    "inferredField": "로봇",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "지상·기동",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "093640",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "다족형로봇의 고기동성 확보를 위한 고토크밀도 구동기 기술",
+    "summary": "로봇용 직구동 액추에이터(구동기)와 사족보행 로봇 플랫폼을 개발·제조하며 구미 공장을 기반으로 방산 무인체계 부품을 공급하고 있습니다. 방산혁신기업 100에 선정되어 다족형 로봇의 고기동성 확보를 위한 고토크밀도 구동기 기술 국산화를 추진하고 있습니다.",
+    "keyProducts": [
+      "고토크밀도 직구동 액추에이터",
+      "로봇·드론용 정밀 모터 및 제어기",
+      "사족보행 로봇 플랫폼"
+    ],
+    "tags": [
+      "정밀모터·구동기",
+      "사족보행",
+      "무인차량·UGV",
+      "상장사"
+    ],
+    "website": "https://www.krm.co.kr/kor/investor/stock.php",
+    "articles": [
+      {
+        "title": "케이알엠, 로봇 구동기 기술력으로 '방산혁신기업 100' 선정",
+        "outlet": "로봇신문",
+        "date": "2025-12-04",
+        "url": "https://www.irobotnews.com/news/articleView.html?idxno=43738"
+      },
+      {
+        "title": "'로봇개' 만드는 구미 KRM, 방산혁신기업 100 선정…국방 무인체계 핵심 기업 도약",
+        "outlet": "매일신문",
+        "date": "2025-12-04",
+        "url": "https://www.imaeil.com/page/view/2025120415294042012"
+      }
+    ],
+    "foundedYear": 1998,
+    "operatingStatus": "영업중",
+    "operatingNote": "2023년 다믈멀티미디어에서 케이알엠으로 사명 변경(최대주주 고스트로보틱스테크놀로지), 2026년 부동산 자회사 매각 등 구조조정",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2007 상장, 전환사채 발행 약 1,000억 원)",
+    "valuationSummary": "시총 약 1,140억~1,180억 원대 (2026 시장 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 65,
+    "employeeYear": "2025",
+    "revenueKrw": 90.3,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-16",
+    "cohort": 4,
+    "year": 2025,
+    "name": "센서뷰",
+    "englishName": "SensorView",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "321370",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "전파(RF)방식의 비행 유도 기술이 적용된 對드론 방어시스템 개발",
+    "summary": "고주파 RF 연결 솔루션 및 X-대역 AESA 레이다 안테나 전문기업으로, 재밍-프리(Jamming-Free) RF 비행 유도 기술을 적용한 차세대 대드론 방어시스템을 개발하고 있습니다.",
+    "keyProducts": [
+      "AESA 레이다 기반 대드론 방어시스템",
+      "X-대역 AESA 레이다 안테나",
+      "초고주파 RF 케이블·커넥터"
+    ],
+    "tags": [
+      "안티드론",
+      "레이더·RF",
+      "전자전·재밍",
+      "상장사"
+    ],
+    "website": "https://www.sensor-view.com/kr/mobile/company/media/news/?v=80",
+    "articles": [
+      {
+        "title": "센서뷰, '방산혁신기업 100' 4기 선정…차세대 대드론 방어 시스템 제안",
+        "outlet": "이데일리",
+        "date": "2025-12-04",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=03066806642395240"
+      },
+      {
+        "title": "센서뷰, 방사청 대드론 방어 과제 선정…AESA 기술 시스템으로 확장",
+        "outlet": "뉴스프라임",
+        "date": "2026-08-07",
+        "url": "https://m.newsprime.co.kr/section_view.html?no=743060"
+      }
+    ],
+    "foundedYear": 2015,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2023.07, 공모 약 176억 / 상장 전 VC 투자 약 4건, 누적액 미공개)",
+    "valuationSummary": "시총 약 905억 원대 (2026.12 시장 기준, 상장시 1,167억)",
+    "projectGrantAmountKrw": 26.9,
+    "projectGrantSummary": "협약 확인: 방산혁신기업 지원사업 총국비 48억 중 센서뷰 배분 국비 약 26.85억 원 (총사업비 63.1억, 2026.11 공시)",
+    "projectGrantConfirmed": true,
+    "employeeCount": 97,
+    "employeeYear": "2025",
+    "revenueKrw": 190.2,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-17",
+    "cohort": 4,
+    "year": 2025,
+    "name": "유큐브",
+    "englishName": "Ucube",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "저고도 소형드론(대대급 이하)용 데이터링크 개발",
+    "summary": "항재밍 SDR 기술과 양자난수 암호화 보안 기술을 보유한 ICT 전문기업으로, 20km 이상 비가시권 통신이 가능한 저고도 소형드론용 데이터링크 '큐브링크(CUBE Link)' 국산화를 추진하고 있습니다.",
+    "keyProducts": [
+      "소형드론용 데이터링크 큐브링크(CUBE Link)",
+      "양자암호 키 분배 시스템 큐브아이 Q-KDS",
+      "항재밍 SDR 통신 모듈"
+    ],
+    "tags": [
+      "전술통신·5G/FANET",
+      "전자전·재밍",
+      "암호·보안AI",
+      "자율비행·주행"
+    ],
+    "website": "https://www.u-cube.kr/",
+    "articles": [
+      {
+        "title": "유큐브, 국방 분야 미래를 이끌 '방산혁신기업 100' 선정",
+        "outlet": "전자신문",
+        "date": "2025-12-17",
+        "url": "https://www.etnews.com/20251217000371"
+      },
+      {
+        "title": "유큐브, '방산혁신기업 100' 선정… “소형 드론 통신 모듈 완전 국산화”",
+        "outlet": "플래텀",
+        "date": "2025-12-17",
+        "url": "https://platum.kr/archives/277451"
+      }
+    ],
+    "foundedYear": 2020,
+    "operatingStatus": "영업중",
+    "operatingNote": "KB증권·BNK투자증권 등 상장 주관사 선정, IPO 준비 중",
+    "totalFundingKrw": 20,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 20억 원 (2025.07 Series A, 첫 외부 기관투자)",
+    "valuationSummary": "목표 포스트 밸류 약 400억 원 (2025 Series A 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 330,
+    "employeeYear": "2025",
+    "revenueKrw": 508.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-18",
+    "cohort": 4,
+    "year": 2025,
+    "name": "비이아이랩",
+    "englishName": "BEI Lab",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "핵심 소부장·구동/에너지",
+    "domains": [
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안산시",
+    "proposedTech": "극한 환경 및 전천후 작전용 초경량 고출력 리튬 단전지(LMB) 및 전지 팩",
+    "summary": "무음극 리튬메탈배터리(LMB) 원천 기술을 보유한 차세대 이차전지 제조 기업(현 사명 비이아이)으로, 극한·극저온 작전 환경에서 군용 드론의 체공 시간을 획기적으로 늘리는 초경량 고출력 단전지 및 전지 팩을 양산·공급하고 있습니다.",
+    "keyProducts": [
+      "무음극 리튬메탈 단전지(LMB)",
+      "군용 드론용 고출력 배터리 팩",
+      "극저온·전천후 특수목적 전지"
+    ],
+    "tags": [
+      "고출력배터리",
+      "군집드론",
+      "첨단소재·복합재",
+      "자율비행·주행"
+    ],
+    "website": "https://beilab.ai/",
+    "articles": [
+      {
+        "title": "비이아이, '2025년 공급망 안정화 선도기업' 및 '방산혁신기업 100' 동시 선정… 국방 드론 배터리 초격차 입증",
+        "outlet": "드론저널",
+        "date": "2026-01-29",
+        "url": "https://www.dronejournal.net/news/articleView.html?idxno=41"
+      },
+      {
+        "title": "美안보가 찍은 韓배터리…현대전 핵심 드론 뚫는다",
+        "outlet": "딜사이트",
+        "date": "2026-12-11",
+        "url": "https://dealsite.co.kr/articles/174246"
+      }
+    ],
+    "foundedYear": 2020,
+    "operatingStatus": "영업중",
+    "operatingNote": "2025년 3월 사명을 '비이아이랩'에서 '비이아이(BEI)'로 변경",
+    "totalFundingKrw": 300,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 300억 원 이상 (Series B 300억 완료, 인큐텔·산업은행 등 참여)",
+    "valuationSummary": "기업가치 약 1,040억 원 이상 (프리 밸류 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 47,
+    "employeeYear": "2026",
+    "revenueKrw": 47,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c4-19",
+    "cohort": 4,
+    "year": 2025,
+    "name": "모아컴코리아",
+    "englishName": "RF Morecom Corea",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 용인시",
+    "proposedTech": "ORAN 기반 전자전 대응형 안티 재밍 드론 통신 시스템",
+    "summary": "군수·항공우주 및 5G용 고성능 RF 필터, 스위치 필터 뱅크, 증폭기 모듈 전문기업으로, 방산혁신기업 100(드론 분야)에 선정되어 ORAN 기반 전자전 대응형 안티 재밍 드론 통신 시스템을 개발하고 있습니다.",
+    "keyProducts": [
+      "ORAN 기반 안티재밍 드론 통신 시스템",
+      "군수용 고성능 RF 필터·스위치 뱅크",
+      "전력증폭기(PA) 및 RF 서브모듈"
+    ],
+    "tags": [
+      "전자전·재밍",
+      "레이더·RF",
+      "전술통신·5G/FANET"
+    ],
+    "website": "https://rfmkorea.com/?module=Html&action=SiteComp&sSubNo=1",
+    "articles": [
+      {
+        "title": "방사청, 스텝랩·텔레픽스 등 방산혁신기업 21곳 추가 선정",
+        "outlet": "뉴시스",
+        "date": "2025-12-16",
+        "url": "https://mobile.newsis.com/view/NISX20251216_0003442938"
+      },
+      {
+        "title": "방산혁신기업100, 미래 전장을 이끌 21개 기업 선정",
+        "outlet": "굿모닝충청",
+        "date": "2025-12-17",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=436790"
+      }
+    ],
+    "foundedYear": 2006,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 26,
+    "employeeYear": "2025",
+    "revenueKrw": 1161.9,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-20",
+    "cohort": 4,
+    "year": 2025,
+    "name": "이루온",
+    "englishName": "ELUON",
+    "officialField": "드론",
+    "inferredField": "드론",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "065440",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "유/무인복합전투체계 환경을 위한 All-In-One 5G 전술 버블 BOX",
+    "summary": "5G 특화망 코어 장비 원천기술을 보유한 통신 솔루션 상장사로, 유·무인복합전투체계(MUM-T) 및 야전지휘소 환경에 기동형 전술 통신망을 즉각 구축하는 All-In-One 5G 전술 버블 BOX를 개발하고 있습니다.",
+    "keyProducts": [
+      "All-In-One 5G 전술 버블 BOX",
+      "국방·공공 5G 특화망 코어 장비",
+      "야전지휘소용 무선네트워크 시스템"
+    ],
+    "tags": [
+      "전술통신·5G/FANET",
+      "유무인복합(MUM-T)",
+      "지휘통제·C4I",
+      "상장사"
+    ],
+    "website": "http://www.eluon.com/mNoti/?bmode=view&idx=18183601",
+    "articles": [
+      {
+        "title": "방산혁신기업100, 미래 전장을 이끌 21개 기업 선정",
+        "outlet": "굿모닝충청",
+        "date": "2025-12-17",
+        "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=436790"
+      },
+      {
+        "title": "중기부, '이루온' 외산·대기업 제품이 독점하던 5G 특화망 핵심 장비 원천기술 개발",
+        "outlet": "보안뉴스",
+        "date": "2023-02-22",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=114448"
+      }
+    ],
+    "foundedYear": 1998,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2003.01 상장)",
+    "valuationSummary": "시총 약 300억~400억 원대 (2026 시장 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 84,
+    "employeeYear": "2025",
+    "revenueKrw": 612.9,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c4-21",
+    "cohort": 4,
+    "year": 2025,
+    "name": "유저스",
+    "englishName": "USERS",
+    "officialField": "센서",
+    "inferredField": "센서",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "지상·기동",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "중성자, 전자기파 기반 차세대 무인 지뢰탐지시스템 기술 개발",
+    "summary": "원자력 계측제어 및 중성자 측정 기술을 보유한 대전 소재 정밀 센서 기업으로, 방산혁신기업 100에 선정되어 비금속 지뢰까지 정밀 식별하는 중성자·전자기파 기반 차세대 무인 지뢰탐지시스템을 개발하고 있습니다.",
+    "keyProducts": [
+      "중성자·전자기파 기반 무인 지뢰탐지시스템",
+      "즉발 감마선 검출기",
+      "디지털 반응도계산기(DRCS)"
+    ],
+    "tags": [
+      "음향·지뢰탐지",
+      "무인차량·UGV",
+      "대전클러스터"
+    ],
+    "website": "http://www.users.co.kr/",
+    "articles": [
+      {
+        "title": "[강소기업이 간다] 상용 원전 기술 글로벌 도약과 국방기술 혁신 도전하는 유저스",
+        "outlet": "한스경제",
+        "date": "2025-06-02",
+        "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=752641"
+      },
+      {
+        "title": "“K-방산 심장, 대전”… '방산혁신기업 100'에 7곳 선정",
+        "outlet": "밥상뉴스",
+        "date": "2025-12-05",
+        "url": "http://www.bsnews.kr/news/articleView.html?idxno=78227"
+      }
+    ],
+    "foundedYear": 2005,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 17,
+    "employeeYear": "2025",
+    "revenueKrw": 20.6,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-01",
+    "cohort": 5,
+    "year": 2026,
+    "name": "글로벌코넷",
+    "englishName": "Global Konet",
+    "officialField": "미표기",
+    "inferredField": "우주",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "우주",
+      "공중·드론"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 군포시",
+    "proposedTech": "드론 탑재 전자식 빔포밍(ESA)기반 초소형/초경량 위성통신 안테나 시스템개발",
+    "summary": "전자식 빔 조향(ESA) 위상배열 위성통신 안테나 전문 기업으로, 드론·무인기·항공기·기동체계용 초소형·초경량 위성통신 안테나 시스템을 개발하고 저궤도(LEO)·정지궤도(GEO) 전술 위성통신 솔루션을 공급한다.",
+    "keyProducts": [
+      "드론·무인기용 초경량 ESA 위성통신 안테나",
+      "항공·모빌리티용 Ku/Ka밴드 평판형 안테나",
+      "맨팩 휴대형 위성통신 단말 시스템"
+    ],
+    "tags": [
+      "위성통신·안테나",
+      "저궤도위성",
+      "레이더·RF",
+      "전술통신·5G/FANET"
+    ],
+    "website": "https://globalkonet.com/",
+    "articles": [
+      {
+        "title": "글로벌코넷, 국내 최초 '해외 ESA 안테나 개발' 계약",
+        "outlet": "정보통신신문",
+        "date": "2025-08-20",
+        "url": "https://www.koit.co.kr/news/articleView.html?idxno=201452"
+      },
+      {
+        "title": "글로벌코넷, KRS 2025 참가... 휴대형 및 전술 모빌리티용 고성능 안테나 솔루션 대거 출품한다",
+        "outlet": "에이빙뉴스",
+        "date": "2025-11-03",
+        "url": "https://kr.aving.net/news/articleView.html?idxno=1805615"
+      }
+    ],
+    "foundedYear": 2016,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 (2025년 매출 28.7억·흑자 경영)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 11,
+    "employeeYear": "2026",
+    "revenueKrw": 28.7,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-02",
+    "cohort": 5,
+    "year": 2026,
+    "name": "넥스윌",
+    "englishName": "Nexwill",
+    "officialField": "미표기",
+    "inferredField": "센서",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "전자전·사이버",
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "기동형 유무인체계 생존성 향상을 위한 ‘레이다+재머’ 소형경량화 융합 및 융합센서(레이다+재머) 네트워크 협력 처리 기술",
+    "summary": "천궁-II 레이다 송수신 제어모듈과 AESA 레이다 시험장비 등 국방 RF·신호처리 핵심 부품을 공급하는 대전 소재 방산 기업으로, 기동형 유무인체계용 소형경량 레이다+재머 융합센서 및 대드론 전자전 기술을 개발한다.",
+    "keyProducts": [
+      "레이다·재머 소형경량화 융합센서 시스템",
+      "천궁-II/III 레이다 송수신 제어모듈 및 시험장비",
+      "무인기 탑재용 대드론 디지털 재머"
+    ],
+    "tags": [
+      "레이더·RF",
+      "전자전·재밍",
+      "안티드론",
+      "유무인복합(MUM-T)",
+      "대전클러스터"
+    ],
+    "website": "http://www.nextwill.com/bbs/board.php?bo_table=news&wr_id=4",
+    "articles": [
+      {
+        "title": "넥스윌, '제5기 방산혁신기업 100' 선정…레이다·전자전 융합 기술력 입증",
+        "outlet": "뉴스투데이",
+        "date": "2026-12-18",
+        "url": "https://www.news2day.co.kr/article/20261218500199"
+      },
+      {
+        "title": "천궁Ⅱ레이다 모듈 생산 … K방산 품질 세계 알릴것",
+        "outlet": "매일경제",
+        "date": "2026-04-01",
+        "url": "https://www.mk.co.kr/news/business/12005199"
+      }
+    ],
+    "foundedYear": 2005,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 100,
+    "latestRound": "Series B",
+    "fundingSummary": "누적 약 100억 원 (Series B, 2026.04)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 87,
+    "employeeYear": "2026",
+    "revenueKrw": 240,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-03",
+    "cohort": 5,
+    "year": 2026,
+    "name": "노바코스",
+    "englishName": "NOVACOS",
+    "officialField": "미표기",
+    "inferredField": "센서",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "지상·기동",
+      "지휘통제·정보(ISR)",
+      "공중·드론"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안양시",
+    "proposedTech": "AI 스테레오비전 연동 무인전투차량용 소형 레이더 개발",
+    "summary": "스마트 레이더 센서와 AI 영상융합 기술을 결합한 국방 감시정찰 전문 기업으로, 육군·해병대 납품 실적을 갖춘 기동형 통합경계 시스템(AMIGS)과 무인전투차량·대드론용 소형 레이더를 개발한다.",
+    "keyProducts": [
+      "무인전투차량용 AI 스테레오비전 연동 소형 레이더",
+      "AI 융합 기동형 통합경계 시스템(AMIGS)",
+      "RCWS 및 다목적 무인차량용 대드론 레이더"
+    ],
+    "tags": [
+      "레이더·RF",
+      "무인차량·UGV",
+      "컴퓨터비전·AI감시",
+      "안티드론"
+    ],
+    "website": "https://www.novacos.co.kr/",
+    "articles": [
+      {
+        "title": "[대드론 박람회 2026] 노바코스, 해병대에 자사 기술력 소개",
+        "outlet": "KDRM",
+        "date": "2026-12-01",
+        "url": "https://www.kdrm.kr/news/articleView.html?idxno=604388"
+      },
+      {
+        "title": "동국대, '국방 반도체·센서 융합학과' 신설…방위산업 계약학과 운영",
+        "outlet": "뉴스티앤티",
+        "date": "2026-06-25",
+        "url": "https://www.newstnt.com/news/articleView.html?idxno=707744"
+      }
+    ],
+    "foundedYear": 2010,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Pre-A",
+    "fundingSummary": "Pre-A 투자유치 (2025.10, 위벤처스·BNK투자증권 등 / 금액 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 33,
+    "employeeYear": "2025",
+    "revenueKrw": 43,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-04",
+    "cohort": 5,
+    "year": 2026,
+    "name": "니나노컴퍼니",
+    "englishName": "NINANO COMPANY",
+    "officialField": "미표기",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경북",
+    "cityDetail": "경북 김천시",
+    "proposedTech": "대대급 화력지원 극대화를 위한 AI 군집 직타격 드론 운용 기술 개발",
+    "summary": "독자적인 테일시터 수직이착륙(VTOL) 기체 설계와 핵심 부품 국산화 역량을 갖춘 무인항공시스템 기업으로, AI 군집 직타격·요격 드론(GOSHAWK) 및 감시정찰·전투지원 드론을 개발한다.",
+    "keyProducts": [
+      "GOSHAWK 직타격·요격용 드론",
+      "테일시터형 VTOL 무인항공기(BUBO·PELICAN)",
+      "국산 비행제어장치(FC) 및 군집 운용 시스템"
+    ],
+    "tags": [
+      "군집드론",
+      "자율비행·주행",
+      "유무인복합(MUM-T)",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://www.ninano.company/kr/",
+    "articles": [
+      {
+        "title": "국립금오공대, 기업 12곳과 드론 핵심 부품 국산화 나선다",
+        "outlet": "경북일보",
+        "date": "2026-12-14",
+        "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094149"
+      },
+      {
+        "title": "니나노컴퍼니, 2026 경상북도 스타트업 혁신대상 수상",
+        "outlet": "데일리대구경북뉴스",
+        "date": "2026-10-15",
+        "url": "https://www.dailydgnews.com/news/article.html?no=265892"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 30,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 30억 원 (Series A, 2025.12)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 28,
+    "employeeYear": "2026",
+    "revenueKrw": 19.9,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-05",
+    "cohort": 5,
+    "year": 2026,
+    "name": "모빌린트",
+    "englishName": "Mobilint",
+    "officialField": "미표기",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "지상·기동",
+      "해양·수중",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "GOP 과학화 경계체계의 지능형 표적식별을 위한 내충격 하드닝 NPU 및 가속기 모듈 개발",
+    "summary": "자체 설계 AI 반도체(NPU)와 풀스택 SDK를 보유한 팹리스 기업으로, 해군 함정 50척 영상감시체계 공급을 비롯해 GOP 과학화 경계체계용 내충격 하드닝 NPU 가속기 모듈을 개발한다.",
+    "keyProducts": [
+      "고성능 국산 AI 반도체(ARIES·REGULUS)",
+      "내충격·저전력 NPU 가속기 모듈(MLA100/MLA400)",
+      "국방 엣지 AI 영상감시 추론 플랫폼"
+    ],
+    "tags": [
+      "AI반도체·NPU",
+      "컴퓨터비전·AI감시",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.mobilint.com/?lang=ko",
+    "articles": [
+      {
+        "title": "모빌린트, 해군 함정 50척에 국산 NPU 공급",
+        "outlet": "조선일보",
+        "date": "2026-08-19",
+        "url": "https://biz.chosun.com/it-science/ict/2026/08/19/P6477CFTDFCF5CMHTIBVVWBOCY/"
+      },
+      {
+        "title": "모빌린트, 700억원 규모 시리즈 C 투자 유치 완료",
+        "outlet": "지디넷코리아",
+        "date": "2026-04-01",
+        "url": "https://zdnet.co.kr/view/?no=20260401163509"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 1018,
+    "latestRound": "Series C+",
+    "fundingSummary": "누적 약 1,018억 원 (Series C 700억, 2026.04)",
+    "valuationSummary": "기업가치 약 4,000억 원대 거론 (2025 하반기 프리IPO 추진 기준)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 138,
+    "employeeYear": "2026",
+    "revenueKrw": 5,
+    "revenueYear": "2024",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-06",
+    "cohort": 5,
+    "year": 2026,
+    "name": "스마트레이더시스템",
+    "englishName": "Smart Radar System",
+    "officialField": "미표기",
+    "inferredField": "센서",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)",
+      "지상·기동"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "424960",
+    "region": "서울",
+    "cityDetail": "서울 강남구",
+    "proposedTech": "소부대용 근거리 대드론 탐지 및 지휘통제 통합 기술 개발",
+    "summary": "고해상도 4D 이미징 레이더 기술 기반의 코스닥 상장사로, 미국 방산 스타트업 및 국내 광학기업과의 협력을 통해 소부대·주요시설 방호용 근거리 대드론 탐지 및 지휘통제 통합 레이더 시스템을 공급한다.",
+    "keyProducts": [
+      "4D 이미징 레이더(RETINA 시리즈)",
+      "360도 공역 보안 안티드론 레이더(AirRing)",
+      "근거리 대드론 탐지·지휘통제 통합 솔루션"
+    ],
+    "tags": [
+      "레이더·RF",
+      "안티드론",
+      "지휘통제·C4I",
+      "상장사"
+    ],
+    "website": "https://smartradarsystem.com/en/",
+    "articles": [
+      {
+        "title": "[특징주] 스마트레이더시스템, 올해 방산용 레이더 공급 100% 이상 증가 소식에 11%대 급등",
+        "outlet": "와이드데일리",
+        "date": "2026-12-18",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=306675"
+      },
+      {
+        "title": "스마트레이더시스템, 대드론 박람회서 '스파이크' 공개…글로벌 협력 확대",
+        "outlet": "이데일리",
+        "date": "2026-11-30",
+        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02148406645650968"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 190,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2023.08, 공모 약 178억 / 상장 전 VC 누적 약 190억)",
+    "valuationSummary": "시총 약 610억~640억 원대 (2026.12 보도·시장 기준 / 공모 시총 1,186억)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 58,
+    "employeeYear": "2025",
+    "revenueKrw": 94,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-07",
+    "cohort": 5,
+    "year": 2026,
+    "name": "스카이오토넷",
+    "englishName": "SkyAutoNet",
+    "officialField": "미표기",
+    "inferredField": "로봇",
+    "productCategory": "지상·휴머노이드 로봇",
+    "domains": [
+      "지상·기동",
+      "공중·드론",
+      "전자전·사이버"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 서초구",
+    "proposedTech": "AI 기반 군집제어형 소형 전술로봇 및 스마트 디지털 조준기 복합 무기체계 기술",
+    "summary": "자율주행 및 AI 비전 원천 기술을 국방 무인화 체계에 접목한 기업으로, 모듈형 소형 전술로봇 '스카이헌터'와 AI 디지털 조준경 'AIRYS'를 연동한 군집제어 복합 무기체계를 개발한다.",
+    "keyProducts": [
+      "분대 단위 소형 전술로봇(스카이헌터)",
+      "차세대 AI 디지털 조준경(AIRYS)",
+      "AI 전술 코파일럿 군집제어 플랫폼"
+    ],
+    "tags": [
+      "무인차량·UGV",
+      "자율비행·주행",
+      "안티드론",
+      "유무인복합(MUM-T)",
+      "컴퓨터비전·AI감시"
+    ],
+    "website": "https://skyautonet.com/",
+    "articles": [
+      {
+        "title": "스카이오토넷, AI 전술로봇·요격드론 개발 추진…첨단 방산시장 공략",
+        "outlet": "전자신문",
+        "date": "2026-12-04",
+        "url": "https://www.etnews.com/20261204000055"
+      },
+      {
+        "title": "스카이오토넷, 차세대 AI 디지털 조준경 'AIRYS' 개발… K-DEX 2026서 선보인다",
+        "outlet": "전자신문",
+        "date": "2026-12-01",
+        "url": "https://www.etnews.com/20261201000079"
+      }
+    ],
+    "foundedYear": 2013,
+    "operatingStatus": "영업중",
+    "operatingNote": "2025년 7월 차량관제·위치추적기(DTG/LBS) 사업부를 크레스트인볼브먼트에 매각 후 AI·자율주행·안전솔루션 집중",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 (정부 R&D 등)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 45,
+    "employeeYear": "2025",
+    "revenueKrw": 44,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-08",
+    "cohort": 5,
+    "year": 2026,
+    "name": "스페이스솔루션",
+    "englishName": "Space Solutions",
+    "officialField": "미표기",
+    "inferredField": "우주",
+    "productCategory": "위성·우주체계",
+    "domains": [
+      "우주"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "친환경 접촉점화성 이원추진제 추진시스템 구성품 개발",
+    "summary": "누리호 추진제 탱크와 위성 추력기·유체제어 부품을 공급해 온 대전 소재 우주·방산 기업으로, 독성 연료를 대체하는 친환경 접촉점화성 이원추진제 추진시스템 구성품을 국산화하고 있다.",
+    "keyProducts": [
+      "친환경 이원추진제 추진시스템 구성품",
+      "위성·발사체용 추력기 및 유체제어 밸브",
+      "군집위성 전기·화학 추진 모듈"
+    ],
+    "tags": [
+      "우주추진·발사체",
+      "초소형위성",
+      "저궤도위성",
+      "대전클러스터"
+    ],
+    "website": "https://www.spacesolutions.co.kr/",
+    "articles": [
+      {
+        "title": "방산혁신기업 100곳 중 32곳 대전…올해 6곳 추가 선정",
+        "outlet": "대전일보",
+        "date": "2026-10-15",
+        "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2307084"
+      },
+      {
+        "title": "스페이스솔루션, 유럽 우주기업 아리안그룹과 '군집위성 추진시스템' 공략",
+        "outlet": "헬로디디",
+        "date": "2026-10-12",
+        "url": "https://www.hellodd.com/news/articleView.html?idxno=113453"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 80,
+    "latestRound": "Series B",
+    "fundingSummary": "최소 약 80억 원+ (2023.12 뉴스페이스펀드 등 80억 / 2025.02 Series B 금액 비공개)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 233,
+    "employeeYear": "2025",
+    "revenueKrw": 561,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-09",
+    "cohort": 5,
+    "year": 2026,
+    "name": "심스리얼리티",
+    "englishName": "SIMS Reality",
+    "officialField": "미표기",
+    "inferredField": "인공지능",
+    "productCategory": "보안·신뢰성·시험평가",
+    "domains": [
+      "군수·시험/인프라",
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "시험·보안·인프라",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "AI 에이전트 ROC 시험평가 및 실패 원인 분석 플랫폼 기술 개발",
+    "summary": "XR·디지털 트윈 및 AI 기반 M&S 전문 기업으로, 공중 유무인복합(MUM-T) 가상 전장 환경에서 국방 AI 에이전트의 작전요구성능(ROC) 시험평가와 오작동 원인 분석을 수행하는 플랫폼을 개발한다.",
+    "keyProducts": [
+      "국방 AI 에이전트 ROC 시험평가 플랫폼",
+      "공중 MUM-T 디지털 트윈 전장 샌드박스",
+      "AI 신뢰 포렌식·실패 원인 분석 시스템"
+    ],
+    "tags": [
+      "시험평가·인증",
+      "합성데이터·M&S",
+      "XR·디지털트윈",
+      "LLM·AI에이전트",
+      "유무인복합(MUM-T)",
+      "대전클러스터"
+    ],
+    "website": "https://www.simsreality.com/contact/location.php",
+    "articles": [
+      {
+        "title": "유로보틱스·심스리얼리티 등 대전 6개사 '방산혁신기업' 선정",
+        "outlet": "불교공뉴스",
+        "date": "2026-10-15",
+        "url": "https://www.bzeronews.com/news/articleView.html?idxno=823880"
+      },
+      {
+        "title": "심스리얼리티-에이트원, 국방 메타버스 수출 손잡았다",
+        "outlet": "국방뉴스",
+        "date": "2023-02-08",
+        "url": "https://www.gukbangnews.com/news/articleView.html?idxno=5245"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금 (2025년 매출 46.3억·흑자 경영)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 41,
+    "employeeYear": "2025",
+    "revenueKrw": 46.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-10",
+    "cohort": 5,
+    "year": 2026,
+    "name": "아이원랩",
+    "englishName": "i1Lab",
+    "officialField": "미표기",
+    "inferredField": "드론",
+    "productCategory": "드론·무인기/안티드론",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)",
+      "해양·수중"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 금천구",
+    "proposedTech": "AI 지휘결심 지원 기반 드론 경계감시 시스템",
+    "summary": "드론 기체·비행제어장치(FC)·지상통제체계(GCS)와 온보드 AI 소프트웨어를 자체 통합 개발하는 기업으로, 군 시설·해안 경계용 전천후 감시 드론과 AI 지휘결심 지원 경계감시 시스템을 구축한다.",
+    "keyProducts": [
+      "전술 드론 통합 운용체계(사이페론)",
+      "AI 지휘결심 지원 드론 경계감시 시스템",
+      "군납 보안형 비행제어보드(FC) 및 GCS"
+    ],
+    "tags": [
+      "자율비행·주행",
+      "컴퓨터비전·AI감시",
+      "지휘통제·C4I",
+      "암호·보안AI"
+    ],
+    "website": "https://www.i1lab.com/",
+    "articles": [
+      {
+        "title": "아이원랩, 폼랩스 SLS 3D 프린팅 기반 군용 드론 개발·생산 체계 구축",
+        "outlet": "산업일보",
+        "date": "2026-07-04",
+        "url": "https://kidd.co.kr/news/246598"
+      },
+      {
+        "title": "아이원랩, 경기혁신센터 투자 유치..'군사 드론' 상용화 속도",
+        "outlet": "머니투데이",
+        "date": "2025-01-02",
+        "url": "https://www.mt.co.kr/industry/2025/01/02/2025010212581256315"
+      }
+    ],
+    "foundedYear": 2019,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "Seed",
+    "fundingSummary": "Seed 투자유치 (2025.01, 경기창조경제혁신센터 등 / 금액 비공개, TIPS 선정)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 4,
+    "employeeYear": "2026",
+    "revenueKrw": 3.3,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-11",
+    "cohort": 5,
+    "year": 2026,
+    "name": "알에프코어",
+    "englishName": "RFcore",
+    "officialField": "미표기",
+    "inferredField": "센서",
+    "productCategory": "레이더·전자전·센서",
+    "domains": [
+      "공중·드론",
+      "전자전·사이버",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 성남시",
+    "proposedTech": "소형 드론 탐지 및 식별을 위한 센서/융합 기술",
+    "summary": "자체 개발 빔포밍칩과 MMIC, 고출력 증폭기 기술을 기반으로 소형 드론 탐지·식별용 AESA 레이더 및 대드론(C-UAS) 센서·융합 솔루션을 공급하는 RF·레이더 전문기업입니다.",
+    "keyProducts": [
+      "안티드론 AESA 레이더",
+      "고출력 전력증폭기(HPA)",
+      "빔포밍 MMIC"
+    ],
+    "tags": [
+      "안티드론",
+      "레이더·RF",
+      "전자전·재밍"
+    ],
+    "website": "https://www.rfcore.com/product-services/",
+    "articles": [
+      {
+        "title": "알에프코어, 한화시스템 통해 안티드론 AESA 레이다 공급",
+        "outlet": "중앙일보",
+        "date": "2024-01-18",
+        "url": "https://www.joongang.co.kr/article/25222936"
+      },
+      {
+        "title": "[韓대드론 박람회] 설명하는 RFcore 전계익 대표",
+        "outlet": "드론매거진",
+        "date": "2025-11-19",
+        "url": "https://www.kdrm.kr/news/articleView.html?idxno=601485"
+      }
+    ],
+    "foundedYear": 1999,
+    "operatingStatus": "영업중",
+    "operatingNote": "1999년 6월 설립(2000년 알에프코어 사명 변경), 2025년 12월 네블라기술그룹 내 물적분할 재편",
+    "totalFundingKrw": null,
+    "latestRound": "비공개/자체자금",
+    "fundingSummary": "외부투자 비공개 / 자체자금",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 181,
+    "employeeYear": "2026",
+    "revenueKrw": 41.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-12",
+    "cohort": 5,
+    "year": 2026,
+    "name": "에이로봇",
+    "englishName": "AeiROBOT",
+    "officialField": "미표기",
+    "inferredField": "로봇",
+    "productCategory": "지상·휴머노이드 로봇",
+    "domains": [
+      "지상·기동",
+      "군수·시험/인프라"
+    ],
+    "valueChain": "완제품·체계",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "경기",
+    "cityDetail": "경기 안산시",
+    "proposedTech": "병력자원 감소 대응을 위한 유·무인 전력구조 혁신형 피지컬AI기반 휴머노이드 로봇 플랫폼 개발",
+    "summary": "자체 개발 액추에이터 등 70% 이상 국산화 부품 기반의 이족보행 휴머노이드 로봇 '앨리스(ALICE)'를 통해 병력자원 감소에 대응하는 국방 피지컬 AI 유·무인 복합 전력 플랫폼을 개발합니다.",
+    "keyProducts": [
+      "휴머노이드 로봇 ALICE 5",
+      "선형 액추에이터",
+      "피지컬 AI 자율기동 플랫폼"
+    ],
+    "tags": [
+      "휴머노이드",
+      "유무인복합(MUM-T)",
+      "정밀모터·구동기",
+      "자율비행·주행"
+    ],
+    "website": "http://eng.arobot4all.com/43",
+    "articles": [
+      {
+        "title": "에이로봇, 방사청 '방산혁신기업 5기' 선정…휴머노이드 국방 상용화 추진",
+        "outlet": "디지털투데이",
+        "date": "2026-10-06",
+        "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=705327"
+      },
+      {
+        "title": "에이로봇, 방산혁신기업 선정…휴머노이드 군 시범운용 추진",
+        "outlet": "이데일리",
+        "date": "2026-10-06",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=07058566645610296&mediaCodeNo=257"
+      }
+    ],
+    "foundedYear": 2018,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 135,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 135억 원 (Series A)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 59,
+    "employeeYear": "2026",
+    "revenueKrw": 4,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-13",
+    "cohort": 5,
+    "year": 2026,
+    "name": "오이솔루션",
+    "englishName": "OE Solutions",
+    "officialField": "미표기",
+    "inferredField": "우주",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "우주",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "138080",
+    "region": "광주",
+    "cityDetail": "광주 북구",
+    "proposedTech": "저궤도 위성 레이저 통신용 10Gb/s 급 레이저 광원 및 트랜시버 기술개발",
+    "summary": "광트랜시버 및 레이저 다이오드 원천기술을 바탕으로 저궤도 위성 간 10Gb/s급 레이저 광통신 광원 및 트랜시버를 개발하며 우주·국방 고속 광통신 핵심 부품을 국산화하고 있습니다.",
+    "keyProducts": [
+      "광트랜시버",
+      "100G EML 레이저다이오드",
+      "저궤도 위성용 레이저 광원"
+    ],
+    "tags": [
+      "저궤도위성",
+      "광통신·레이저",
+      "위성통신·안테나",
+      "상장사"
+    ],
+    "website": "https://oesolutions.com/ko/about-us/",
+    "articles": [
+      {
+        "title": "오이솔루션, OFC 2026서 1.6Tbps 광트랜시버 공개…AI 데이터센터 시장 공략",
+        "outlet": "머니투데이",
+        "date": "2026-03-13",
+        "url": "https://www.mt.co.kr/stock/2026/03/13/2026031310501067782"
+      },
+      {
+        "title": "오이솔루션, AI 데이터센터용 광트랜시버 핵심 부품 국산화",
+        "outlet": "뉴시스",
+        "date": "2025-10-27",
+        "url": "https://mobile.newsis.com/view/NISX20251027_0003377843"
+      }
+    ],
+    "foundedYear": 2003,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2014, 공모 약 77.6억)",
+    "valuationSummary": "상장사(KOSDAQ, 시총 약 3,200억~3,300억 원대)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 283,
+    "employeeYear": "2025",
+    "revenueKrw": 573.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-14",
+    "cohort": 5,
+    "year": 2026,
+    "name": "유로보틱스",
+    "englishName": "URobotics",
+    "officialField": "미표기",
+    "inferredField": "로봇",
+    "productCategory": "지상·휴머노이드 로봇",
+    "domains": [
+      "지상·기동",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "불완전한 환경에서 경유지 지정 없이 인간 인프라를 활용한 다중 휴머노이드 자율 침투 및 표적 확보 기술 개발",
+    "summary": "KAIST 미래도시로봇연구실 출신 연구진이 창업한 자율보행 피지컬 AI 기업으로, GPS·통신이 불완전한 환경에서 인간 인프라를 활용해 다중 휴머노이드가 자율 침투·표적 확보를 수행하는 기술을 개발합니다.",
+    "keyProducts": [
+      "다중 휴머노이드 자율침투 AI",
+      "험지·산악 자율보행 SW",
+      "유·무인 로봇 협력 제어"
+    ],
+    "tags": [
+      "휴머노이드",
+      "자율비행·주행",
+      "유무인복합(MUM-T)",
+      "대전클러스터"
+    ],
+    "website": "https://urobotics.ai/en/",
+    "articles": [
+      {
+        "title": "유로보틱스 등 대전기업 6곳, '방산혁신기업 100'에 선정",
+        "outlet": "뉴스메디온",
+        "date": "2026-10-15",
+        "url": "https://www.newsmedion.com/news/articleView.html?idxno=6372"
+      },
+      {
+        "title": "사람 대신 위험한 현장 누빈다…유로보틱스, 방산·조선·원전 공략",
+        "outlet": "이데일리",
+        "date": "2026-11-11",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=04044246645644736&mediaCodeNo=257"
+      }
+    ],
+    "foundedYear": 2024,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 430,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 430억 원 (Series A)",
+    "valuationSummary": "기업가치 약 1,500억 원 (2026)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 21,
+    "employeeYear": "2026",
+    "revenueKrw": 0,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-15",
+    "cohort": 5,
+    "year": 2026,
+    "name": "유브릿지",
+    "englishName": "UBridge",
+    "officialField": "미표기",
+    "inferredField": "드론",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 영등포구",
+    "proposedTech": "드론탑재용 다중대역 FANET 장거리 통신 기술 개발",
+    "summary": "군용 전술다기능단말기(TMFT)와 전술정보통신체계(TICN) 단말 등 국방 통신 장비를 개발·공급해 왔으며, 드론 탑재용 다중대역 FANET(비행 애드혹 네트워크) 장거리 전술통신 기술을 고도화하고 있습니다.",
+    "keyProducts": [
+      "드론용 다중대역 FANET 통신모듈",
+      "전술다기능단말기(TMFT)",
+      "군용 MANET 통신 솔루션"
+    ],
+    "tags": [
+      "전술통신·5G/FANET",
+      "군집드론",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.ubridge.co.kr/",
+    "articles": [
+      {
+        "title": "유브릿지, 군용 TICN 단말기 공급으로 방위산업 본격 진출",
+        "outlet": "IT조선",
+        "date": "2016-01-06",
+        "url": "https://it.chosun.com/news/articleView.html?idxno=2016010685048"
+      },
+      {
+        "title": "車·軍통신 양날개로 뜬 유브릿지",
+        "outlet": "매일경제",
+        "date": "2017-01-31",
+        "url": "https://www.mk.co.kr/news/business/7695934"
+      }
+    ],
+    "foundedYear": 2004,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 100,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 100억 원 (Series A)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 63,
+    "employeeYear": "2026",
+    "revenueKrw": 163.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-16",
+    "cohort": 5,
+    "year": 2026,
+    "name": "크립토랩",
+    "englishName": "CryptoLab",
+    "officialField": "미표기",
+    "inferredField": "인공지능",
+    "productCategory": "보안·신뢰성·시험평가",
+    "domains": [
+      "전자전·사이버",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "SW·AI 플랫폼",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "서울",
+    "cityDetail": "서울 관악구",
+    "proposedTech": "군 기밀 데이터 보호를 위한 Zero-Trust Secure AI 플랫폼 기술 개발",
+    "summary": "4.5세대 동형암호(HEaaN)와 양자내성암호(PQC) 원천기술을 보유한 보안 AI 기업으로, 군 기밀 데이터를 복호화 없이 연산·검색(암호화 RAG)할 수 있는 Zero-Trust Secure AI 플랫폼을 개발합니다.",
+    "keyProducts": [
+      "HEaaN 동형암호 라이브러리",
+      "HEaaN Private AI",
+      "암호화 RAG·Zero-Trust AI 플랫폼",
+      "양자내성암호(SMAUG-T/HAETAE)"
+    ],
+    "tags": [
+      "암호·보안AI",
+      "LLM·AI에이전트",
+      "지휘통제·C4I"
+    ],
+    "website": "https://www.cryptolab.co.kr/",
+    "articles": [
+      {
+        "title": "크립토랩, '암호화 RAG'로 국방부 장관 표창 수상",
+        "outlet": "지디넷코리아",
+        "date": "2026-01-15",
+        "url": "https://zdnet.co.kr/view/?no=20260115232549"
+      },
+      {
+        "title": "크립토랩, '암호화 RAG' 기술로 국방부 장관 표창 수상",
+        "outlet": "조선비즈",
+        "date": "2026-01-15",
+        "url": "https://biz.chosun.com/it-science/ict/2026/01/15/PKR4QJSB6FG6FJGCX4QJBPOPNQ/"
+      }
+    ],
+    "foundedYear": 2017,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 280,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 280억 원 (Series A)",
+    "valuationSummary": "비공개",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 62,
+    "employeeYear": "2026",
+    "revenueKrw": 14.5,
+    "revenueYear": "2025",
+    "companyScale": "스타트업·벤처"
+  },
+  {
+    "id": "c5-17",
+    "cohort": 5,
+    "year": 2026,
+    "name": "파이버프로",
+    "englishName": "FIBERPRO",
+    "officialField": "미표기",
+    "inferredField": "우주",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "우주",
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "핵심부품·소부장",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "368770",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "저궤도 위성용 3축 광학형 자이로 기술개발",
+    "summary": "국내 유일의 우주급 광섬유 자이로스코프(FOG) 개발·양산 기업으로, 누리호·천궁-II 등에 관성항법장치를 공급해 왔으며 저궤도 위성용 3축 광학형 자이로 기술을 고도화하고 있습니다.",
+    "keyProducts": [
+      "광섬유 자이로스코프(FOG)",
+      "관성항법장치(INS)·IMU",
+      "항재밍 GNSS 수신기",
+      "분포형 광섬유 센서"
+    ],
+    "tags": [
+      "저궤도위성",
+      "항법·자이로",
+      "LiDAR·광학",
+      "대전클러스터",
+      "상장사"
+    ],
+    "website": "https://fiberpro.com/",
+    "articles": [
+      {
+        "title": "파이버프로, 저궤도 위성용 광섬유 자이로스코프 '우주신기술' 지정",
+        "outlet": "뉴시스",
+        "date": "2026-06-18",
+        "url": "https://nwww.newsis.com/view/NISX20260618_0003673581"
+      },
+      {
+        "title": "로봇부터 위성 센서까지…대전기업 6곳, 방산혁신기업 선정",
+        "outlet": "뉴스메디온",
+        "date": "2026-10-15",
+        "url": "https://www.newsmedion.com/news/articleView.html?idxno=6372"
+      }
+    ],
+    "foundedYear": 1997,
+    "operatingStatus": "영업중",
+    "operatingNote": "1995년 KAIST 광섬유 실험실 모태, 1997년 5월 법인 설립",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2022, 한국제9호스팩 합병)",
+    "valuationSummary": "상장사(KOSDAQ, 시총 약 3,900억~4,000억 원대)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 151,
+    "employeeYear": "2025",
+    "revenueKrw": 434.7,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-18",
+    "cohort": 5,
+    "year": 2026,
+    "name": "파인에스엔에스",
+    "englishName": "FineSNS",
+    "officialField": "미표기",
+    "inferredField": "센서",
+    "productCategory": "항법·통신·데이터링크",
+    "domains": [
+      "공중·드론",
+      "지상·기동"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "비상장",
+    "stockCode": "",
+    "region": "대전",
+    "cityDetail": "대전 유성구",
+    "proposedTech": "제어·전술·항법용 쿼츠 펜듈럼기반 서보형 가속도계",
+    "summary": "유도무기 및 방산 체계의 정밀 항법·제어를 위한 핵심 관성센서 전문기업으로, 제어·전술·항법용 쿼츠 펜듈럼 기반 서보형 가속도계 국산화를 추진하고 있습니다.",
+    "keyProducts": [
+      "쿼츠 펜듈럼 서보형 가속도계",
+      "유도무기용 관성센서",
+      "항법·제어용 가속도계 모듈"
+    ],
+    "tags": [
+      "항법·자이로",
+      "자율비행·주행",
+      "대전클러스터"
+    ],
+    "website": "https://www.pinesns.co.kr/",
+    "articles": [
+      {
+        "title": "대전기업 6곳, 방산혁신기업 100 선정…누적 32곳으로 전국의 32%",
+        "outlet": "충청매일",
+        "date": "2026-10-15",
+        "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1104881"
+      },
+      {
+        "title": "방산 질주에 쑥쑥 커가는 스타트업",
+        "outlet": "중소기업신문",
+        "date": "2026-02-24",
+        "url": "https://www.smedaily.co.kr/news/articleView.html?idxno=352049"
+      }
+    ],
+    "foundedYear": 2011,
+    "operatingStatus": "영업중",
+    "operatingNote": "",
+    "totalFundingKrw": 220,
+    "latestRound": "Series A",
+    "fundingSummary": "누적 약 220억 원 (Series A)",
+    "valuationSummary": "기업가치 약 500억 원 이상 (2025)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 50,
+    "employeeYear": "2026",
+    "revenueKrw": 24.8,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  },
+  {
+    "id": "c5-19",
+    "cohort": 5,
+    "year": 2026,
+    "name": "픽셀플러스",
+    "englishName": "Pixelplus",
+    "officialField": "미표기",
+    "inferredField": "반도체",
+    "productCategory": "국방 반도체·RF/광소자",
+    "domains": [
+      "공중·드론",
+      "지휘통제·정보(ISR)"
+    ],
+    "valueChain": "반도체·센서",
+    "listingStatus": "KOSDAQ",
+    "stockCode": "087600",
+    "region": "경기",
+    "cityDetail": "경기 수원시",
+    "proposedTech": "소형 드론 탑재형 탐지 및 실시간 FPV 영상 전송을 위한 고감도·HDR·저지연 이미지센서 반도체 기술 개발",
+    "summary": "CMOS 이미지센서(CIS) 및 영상처리 반도체 설계 전문 팹리스 기업으로, 소형 드론 탑재형 고감도·140dB HDR·저지연 이미지센서를 공급·개발하며 국방 드론 영상센서 국산화를 선도합니다.",
+    "keyProducts": [
+      "드론용 고감도·HDR 이미지센서(PKB210K)",
+      "글로벌셔터 CMOS 이미지센서",
+      "영상신호처리 IC(ISP)"
+    ],
+    "tags": [
+      "이미지·적외선센서",
+      "컴퓨터비전·AI감시",
+      "상장사"
+    ],
+    "website": "https://www.pixelplus.com/application/industry",
+    "articles": [
+      {
+        "title": "픽셀플러스, 방산혁신기업 100 5기 선정… 드론용 센서 국산화",
+        "outlet": "한스경제",
+        "date": "2026-12-18",
+        "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=896156"
+      },
+      {
+        "title": "픽셀플러스, 방위사업청 주관 '방산혁신기업 100' 선정",
+        "outlet": "뉴시스",
+        "date": "2026-12-18",
+        "url": "https://mobile.newsis.com/view/NISX20261218_0003914736"
+      }
+    ],
+    "foundedYear": 2000,
+    "operatingStatus": "영업중",
+    "operatingNote": "2005년 미국 나스닥 상장 후 2009년 자진 상장폐지, 2015년 코스닥 상장",
+    "totalFundingKrw": null,
+    "latestRound": "상장(IPO)",
+    "fundingSummary": "KOSDAQ 상장 (2015, 공모 약 240억)",
+    "valuationSummary": "상장사(KOSDAQ, 시총 약 300억 원대)",
+    "projectGrantAmountKrw": null,
+    "projectGrantSummary": "최대 50억 한도 (개별액 비공개)",
+    "projectGrantConfirmed": false,
+    "employeeCount": 113,
+    "employeeYear": "2025",
+    "revenueKrw": 427.1,
+    "revenueYear": "2025",
+    "companyScale": "중소기업"
+  }
+]
