@@ -56,6 +56,7 @@ export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>('explorer');
   const [filters, setFilters] = useState<FilterState>(INITIAL_FILTERS);
   const [selectedCompany, setSelectedCompany] = useState<Company | null>(null);
+  const [homeResetKey, setHomeResetKey] = useState(0);
 
   const filtered = useMemo(() => {
     const q = filters.search.trim().toLowerCase();
@@ -157,6 +158,14 @@ export function App() {
 
   const resetFilters = () => setFilters(INITIAL_FILTERS);
 
+  const handleGoHome = () => {
+    setActiveTab('explorer');
+    setFilters(INITIAL_FILTERS);
+    setSelectedCompany(null);
+    setHomeResetKey((k) => k + 1);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const handleApplyAnalyticsFilter = (patch: {
     cohort?: CohortNumber;
     field?: DefenseField;
@@ -205,6 +214,7 @@ export function App() {
       <HeaderNav
         activeTab={activeTab}
         onChangeTab={setActiveTab}
+        onGoHome={handleGoHome}
         filteredCount={filtered.length}
         totalCount={COMPANIES.length}
       />
@@ -212,6 +222,7 @@ export function App() {
       <main className="mx-auto max-w-[1440px] px-4 py-6 sm:px-6 sm:py-8">
         {activeTab === 'explorer' && (
           <CompanyExplorer
+            key={homeResetKey}
             companies={COMPANIES}
             filtered={filtered}
             filters={filters}

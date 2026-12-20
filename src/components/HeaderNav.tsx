@@ -1,10 +1,11 @@
-import { BarChart3, BookOpen, History, MapPin, Search, ShieldCheck } from 'lucide-react';
+import { BarChart3, BookOpen, History, Home, MapPin, Search, ShieldCheck } from 'lucide-react';
 import type { ActiveTab } from '../types/company';
 import { PROGRAM_KPI } from '../data/programMeta';
 
 interface HeaderNavProps {
   activeTab: ActiveTab;
   onChangeTab: (tab: ActiveTab) => void;
+  onGoHome: () => void;
   filteredCount: number;
   totalCount: number;
 }
@@ -20,6 +21,7 @@ const TABS: { id: ActiveTab; label: string; icon: typeof Search }[] = [
 export function HeaderNav({
   activeTab,
   onChangeTab,
+  onGoHome,
   filteredCount,
   totalCount,
 }: HeaderNavProps) {
@@ -28,8 +30,14 @@ export function HeaderNav({
       {/* Top navy briefing bar */}
       <div className="bg-navy-900 text-white">
         <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-4 py-3.5 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex items-start gap-3 sm:items-center">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-navy-800 ring-1 ring-white/15">
+          <button
+            type="button"
+            onClick={onGoHome}
+            title="홈으로 이동 (필터·정렬 초기화)"
+            aria-label="방산혁신기업 100 총합 조회 포털 홈으로 이동"
+            className="group flex items-start gap-3 text-left transition sm:items-center cursor-pointer focus:outline-none"
+          >
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-navy-800 ring-1 ring-white/15 transition group-hover:bg-sky-500/20 group-hover:ring-sky-400/40">
               <ShieldCheck className="h-5 w-5 text-sky-300" />
             </div>
             <div>
@@ -37,7 +45,7 @@ export function HeaderNav({
                 <span className="rounded bg-sky-500/20 px-1.5 py-0.5 text-[11px] font-semibold tracking-wide text-sky-200 ring-1 ring-sky-400/30">
                   DAPA ARCHIVE
                 </span>
-                <h1 className="text-base font-bold tracking-tight sm:text-lg">
+                <h1 className="text-base font-bold tracking-tight transition group-hover:text-sky-200 sm:text-lg">
                   방산혁신기업 100 총합 조회 포털
                 </h1>
               </div>
@@ -45,7 +53,7 @@ export function HeaderNav({
                 방위사업청 1~5기(2022–2026) 공식 공고 원문 기반 전수조사 · 제품군/도메인/멀티 태그 · 공식 사이트·주요 기사 Outlink
               </p>
             </div>
-          </div>
+          </button>
 
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:gap-3">
             {PROGRAM_KPI.map((kpi) => (
@@ -64,26 +72,38 @@ export function HeaderNav({
 
       {/* Navigation tabs */}
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3 px-4 sm:px-6">
-        <nav className="flex items-center gap-1 overflow-x-auto py-1" aria-label="주요 메뉴">
-          {TABS.map(({ id, label, icon: Icon }) => {
-            const active = activeTab === id;
-            return (
-              <button
-                key={id}
-                type="button"
-                onClick={() => onChangeTab(id)}
-                className={`inline-flex shrink-0 items-center gap-1.5 border-b-2 px-3.5 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
-                  active
-                    ? 'border-navy-800 text-navy-900'
-                    : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-800'
-                }`}
-              >
-                <Icon className="h-4 w-4" />
-                <span>{label}</span>
-              </button>
-            );
-          })}
-        </nav>
+        <div className="flex min-w-0 items-center gap-2">
+          <button
+            type="button"
+            onClick={onGoHome}
+            title="홈으로 이동 (필터·정렬 초기화)"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-bold text-navy-900 transition hover:border-navy-800 hover:bg-navy-900 hover:text-white cursor-pointer"
+          >
+            <Home className="h-3.5 w-3.5" />
+            <span>홈</span>
+          </button>
+          <span className="h-4 w-px shrink-0 bg-slate-200" aria-hidden="true" />
+          <nav className="flex items-center gap-1 overflow-x-auto py-1" aria-label="주요 메뉴">
+            {TABS.map(({ id, label, icon: Icon }) => {
+              const active = activeTab === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => onChangeTab(id)}
+                  className={`inline-flex shrink-0 items-center gap-1.5 border-b-2 px-3.5 py-2.5 text-sm font-semibold transition-colors cursor-pointer ${
+                    active
+                      ? 'border-navy-800 text-navy-900'
+                      : 'border-transparent text-slate-500 hover:border-slate-300 hover:text-slate-800'
+                  }`}
+                >
+                  <Icon className="h-4 w-4" />
+                  <span>{label}</span>
+                </button>
+              );
+            })}
+          </nav>
+        </div>
 
         <div className="hidden shrink-0 items-center gap-2 text-xs text-slate-500 md:flex">
           <span>
