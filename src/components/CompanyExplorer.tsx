@@ -153,7 +153,7 @@ export function CompanyExplorer({
 }: CompanyExplorerProps) {
   const [viewMode, setViewMode] = useState<'table' | 'card'>('table');
   const [sortBy, setSortBy] = useState<SortKey>(() =>
-    filters.cohorts.length > 0 ? 'founded-desc' : 'cohort-asc'
+    filters.cohorts.length > 0 ? 'founded-desc' : 'cohort-desc'
   );
   // Default expanded per user request
   const [showAdvanced, setShowAdvanced] = useState(true);
@@ -262,7 +262,7 @@ export function CompanyExplorer({
         case 'name-asc':
           return a.name.localeCompare(b.name, 'ko');
         case 'field':
-          return a.inferredField.localeCompare(b.inferredField, 'ko') || a.cohort - b.cohort;
+          return a.inferredField.localeCompare(b.inferredField, 'ko') || b.cohort - a.cohort;
         case 'region':
           return a.region.localeCompare(b.region, 'ko') || a.name.localeCompare(b.name, 'ko');
         case 'listing': {
@@ -450,8 +450,8 @@ export function CompanyExplorer({
                 onChange={(e) => setSortBy(e.target.value as SortKey)}
                 className="bg-transparent py-1 text-xs font-semibold text-slate-700 focus:outline-none cursor-pointer"
               >
+                <option value="cohort-desc">기수 최신순 (5→1기)</option>
                 <option value="cohort-asc">기수 오름차순 (1→5기)</option>
-                <option value="cohort-desc">기수 내림차순 (5→1기)</option>
                 <option value="name-asc">기업명 가나다순</option>
                 <option value="revenue-desc">매출액 높은순</option>
                 <option value="revenue-asc">매출액 낮은순</option>

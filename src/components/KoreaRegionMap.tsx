@@ -258,7 +258,7 @@ export function KoreaRegionMap({
 
   const activeList = useMemo(() => {
     const arr = byRegion.get(selectedRegion) ?? [];
-    return [...arr].sort((a, b) => a.cohort - b.cohort || a.name.localeCompare(b.name, 'ko'));
+    return [...arr].sort((a, b) => b.cohort - a.cohort || a.name.localeCompare(b.name, 'ko'));
   }, [byRegion, selectedRegion]);
 
   const activeFieldBreakdown = useMemo(() => {
